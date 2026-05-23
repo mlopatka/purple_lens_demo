@@ -1,0 +1,86 @@
+[MKS Consulting — Technical Interview Transcript]
+Role: AI Engineer / Data Scientist
+Interviewer: Dr. Marcus Vance, Principal Data Scientist
+Candidate: Mark Bowren
+Date: 8 May 2026
+
+---
+
+DR. VANCE: Good morning, Mark. Before we get going — this session is being recorded for our internal review process, just so you're aware of that. And I want to check the name: it's Bow-ren, correct? Like the word "bower"?
+
+MARK: That's right, Bow-ren. You've got it.
+
+DR. VANCE: Good. So, here's how I'd like to run today: roughly an hour, conversational style. There'll be technical questions, some scenario-based discussion, and I'm as interested in how you reason through problems as in whether you land on the exact answer. The goal is to find a genuine fit. I'll give you a chance to ask questions at the end as well.
+
+MARK: Sounds good.
+
+DR. VANCE: Quick overview of MKS Consulting: we're a data science and AI services firm. Three practice areas — predictive analytics, things like fraud detection and churn on tabular data; personalisation and recommender systems; and unstructured data work including NLP and deep learning. We're software-agnostic, matrix-structured, and we do both strategy and hands-on implementation. With that context — can you give me a four-to-five-minute overview of your professional journey?
+
+MARK: Sure. I've spent over thirty years in enterprise software engineering, primarily on the Java and Oracle stack. I started in electronics — I was a lab technician working on fibre-optic and electro-optical systems — and then moved into software in the early nineties. I spent a long stretch at Office Depot building and leading development of Oracle ADF applications for the merchandising organisation, and then moved into contract work with some significant clients: the Federal Reserve Bank of Kansas City through OTSI, and most recently I've been at NASA's Jet Propulsion Laboratory for the better part of eight years, first as a contractor through BIAS Corporation and then as a direct employee. At JPL I lead development of custom enterprise applications on Oracle WebLogic, build web services on the Oracle SOA platform using BPEL, OSB and Java EJB with JPA, and I design database models — tables, views, stored procedures. I've also mentored junior staff and created architecture documentation. I have a master's in computer science from Florida Atlantic University with a thesis on software frameworks for prognostic health monitoring — ocean-based power generation systems — and a 3.95 GPA. So my background is very much in the enterprise Java and Oracle world rather than data science proper.
+
+DR. VANCE: Right. And that's an impressive and consistent career in enterprise engineering. The JPL context is obviously quite distinctive — I imagine working with NASA organisations has its own pace and rigour. Let me ask you directly: how do you position yourself — more DS, more engineering, or more strategy?
+
+MARK: Engineering. Without question. I'm a software engineer at heart. I've built reliable, maintainable production systems for decades. The data science and machine learning side is not where I've been operating — I've been building the infrastructure that organisations use, not building predictive models. I'm transparent about that.
+
+DR. VANCE: That transparency is useful. We have significant engineering needs at MKS — model deployment, pipeline development, data infrastructure — so let's see how the fundamentals map. Python question: what's the difference between a class method and a static method?
+
+MARK: I'll flag upfront that my day-to-day language is Java rather than Python, but the OOP concepts map across. In Java terms — and Python is similar — a static method belongs to the class and doesn't have access to any instance or class state. It's essentially a utility function scoped to the class namespace. A class method — Python's classmethod decorator — receives the class itself as the first argument, so it can access class-level attributes or instantiate the class. Factory patterns are the typical use case. In Java you'd achieve similar things with static factory methods, though the syntax is different. The key distinction in Python specifically is the cls parameter versus the absence of any implicit parameter in a static method.
+
+DR. VANCE: That's a precise answer — and the Java analogy is apt. The cls parameter is exactly the key. Do you write unit tests? What's your preferred approach in Python?
+
+MARK: In Java I live in JUnit — test-driven development is something I've practiced in enterprise Java for years. In Python, I've worked with pytest and I prefer it to unittest for its cleaner syntax and better fixture handling. At JPL our development standards require unit test coverage for all production code, so yes, testing is part of how I work, not an afterthought. I'd say my coverage rates are typically in the 80-90% range for new code. I've also worked with Selenium for integration and UI testing.
+
+DR. VANCE: Strong answer — the culture of testing at JPL-level work is exactly what we'd hope to see. GenAI in software development — most helpful where, and what are the risks?
+
+MARK: In my day-to-day work I've found it genuinely useful for three things: first, boilerplate generation — Java is verbose, and having AI generate scaffolding for JPA entities or web service stubs saves significant time. Second, cross-language translation — I've been upskilling in Python and having a model explain Java concepts in Python equivalents has been useful. Third, documentation drafting — I write a lot of architecture documentation and AI tools help accelerate the first pass. The risks I'd flag: the main one in an enterprise context is code quality and security. Generated code can look syntactically correct but have logic errors or security vulnerabilities — SQL injection exposure, improper exception handling. In a JPL context you can't ship code that hasn't been reviewed by a human engineer, regardless of source. The second risk is IP and confidentiality: feeding proprietary system code into external AI tools creates questions about IP ownership and potential exposure. We've had explicit policy conversations about that at JPL.
+
+DR. VANCE: The security vulnerability angle is one that experienced engineers raise and junior ones often miss. Good. Let me go into your technology background more specifically. Your CV is very strong on Oracle, PL/SQL, WebLogic, SOA. One thing I notice is the relative absence of cloud platforms or Python data tooling. How current are you on the cloud side?
+
+MARK: That's a fair observation. My work at JPL has been on-premise and hybrid — we use Oracle on-premise infrastructure, and the cloud exposure I have is more incidental than deep. I've worked with some AWS services in exploratory contexts — S3 for storage, some Lambda functions — but I wouldn't claim deep cloud architecture expertise. It's an acknowledged gap and one I've been working on.
+
+DR. VANCE: And what about version control — git, branching strategies?
+
+MARK: Git is very much part of my workflow — feature branching, pull requests, merge reviews. At JPL we follow a fairly strict GitFlow-like model with code review gates before anything merges to main. I've also worked with SVN in earlier parts of my career but git has been the standard for many years now.
+
+DR. VANCE: Good. Let me give you a data science scenario. It's one we use as a standard probe. You have 300,000 transaction records, approximately 1% of which are fraudulent, and 300 features — mixed numerical and categorical. How do you think about approaching that from an engineering standpoint, setting the data science aside?
+
+MARK: From a pure engineering perspective, a dataset of that scale is very manageable. 300,000 rows with 300 features is not big data — that fits comfortably in memory and doesn't require a distributed computing solution. I'd think about the data pipeline first: how is the data ingested, cleaned, and stored? For the mixed feature types, you need preprocessing — categorical encoding, normalisation for numerical features. The imbalance at 1% is something I understand conceptually as a problem — you'd need to address it in how you sample and train. For the infrastructure, I'd probably build this as a batch processing pipeline with clear staging layers: raw, cleaned, feature-engineered, model-ready. On the engineering side I'd want to instrument it with logging, error handling, and unit tests on each transformation step. The ML choices themselves I'd defer to a data scientist, but I can build the surrounding infrastructure reliably.
+
+DR. VANCE: That's exactly the right answer from an engineering-first candidate — you've scoped your lane correctly. Let me ask about the SQL one-hot encoding pattern. Suppose someone shows you a pivot query that turns a keyword table into a binary feature matrix — one row per product, one column per keyword. What does it accomplish and why would someone do it?
+
+MARK: That's feature engineering for machine learning — converting categorical data into numerical indicator columns. From a SQL perspective, that's a PIVOT operation or achieved with conditional aggregation using CASE WHEN statements. I've written variations of that in Oracle PL/SQL when preparing data extracts for reporting — though in my case it was usually for dashboard aggregations rather than ML input. The technique is standard; the output is a wide, sparse matrix when the number of distinct categories is large. If the keyword cardinality is high, you might want to think about truncating to top-N categories rather than encoding all of them.
+
+DR. VANCE: The top-N truncation point is a practical one that a lot of people miss. Good. Evaluation metrics — stakeholders want both precision and recall to be high. How do you handle that?
+
+MARK: I'd approach it as a product and requirements conversation first. In engineering, conflicting requirements need to be resolved before you design the system, not after. I'd facilitate a conversation to quantify the cost of each type of error — missing fraud versus flagging good transactions — and get agreement on the trade-off. Then I'd make sure the model evaluation infrastructure is set up to report both metrics and show the precision-recall curve, so stakeholders can see the trade-off visually and make an informed threshold decision. The engineering side is making sure the evaluation framework is robust and the results are reproducible.
+
+DR. VANCE: Good. Random forest versus XGBoost — binary classification, what's your engineering intuition?
+
+MARK: My honest answer is that I know these exist and I understand at a high level that they're ensemble tree methods — random forest builds trees independently in parallel, XGBoost builds them sequentially to correct errors. The engineering question I'd ask is: what are the deployment and maintenance characteristics? Is the model serialisation and serving infrastructure well-supported? How long does training take, and does it fit the retraining schedule? Random forest feels more like a solid, understandable default; XGBoost sounds like it has more knobs to tune, which means more to maintain. But I'd defer to a data scientist on which one is actually better for the task.
+
+DR. VANCE: The deployment and maintenance framing — that's genuinely an engineering-first way to think about model choice, and it's a perspective data scientists sometimes undervalue. Explainability in ML — why does it matter?
+
+MARK: From an engineering standpoint, a system you can't explain is a system you can't maintain, audit, or debug. If a fraud flag fires and a human reviewer asks why, the system needs to be able to provide a reason — both for the customer's sake and for the analyst trying to validate the model's behaviour. I've seen analogous challenges in JPL systems where algorithm outputs needed to be interpretable by domain scientists who weren't software engineers. SHAP values and similar approaches are essentially providing a structured audit trail for model decisions, which from an engineering perspective is just good design.
+
+DR. VANCE: And GenAI in production — have you been involved in any project with deployed GenAI components?
+
+MARK: Not in a data science or ML sense. At JPL we're very conservative about adopting new technologies without thorough validation — the testing cycles are long and the reliability standards are high. I've experimented with LLM APIs in personal projects — integrating ChatGPT into a local utility application as a learning exercise — but nothing I'd characterise as production GenAI work. I'm aware of the architecture patterns: retrieval-augmented generation, fine-tuning versus prompting, context window management — but my hands-on experience is limited.
+
+DR. VANCE: Honest and fair. Do you have questions for me?
+
+MARK: Yes — I'm curious about where an engineer with my profile would actually fit in your delivery teams. You mentioned data engineers alongside data scientists. What does the engineering scope look like? Is it mostly pipeline work, or does it extend into model serving and MLOps?
+
+DR. VANCE: Both. The pipeline and data infrastructure side is substantial, especially on larger engagements. MLOps — model versioning, serving, monitoring, retraining pipelines — is an area where we're always looking for strong engineers. The gap I'd flag for your profile is that much of our infrastructure is cloud-native — Azure ML, SageMaker, Vertex AI — rather than on-premise Oracle. That's the upskilling area we'd want to see before placing you on a delivery team.
+
+MARK: That's clear. And is there a preferred cloud platform at MKS?
+
+DR. VANCE: We're genuinely agnostic — it depends entirely on the client's cloud. We've run significant engagements on all three major providers. We'd expect someone to be fluent on at least one and adaptable to the others.
+
+DR. VANCE: Good questions. Next steps: our talent team will be in touch within about a week. If we move forward, there's a second-stage assessment that includes a technical exercise — typically a pipeline-building task. I want to be candid with you: your engineering rigour and testing discipline are strong, and your JPL background gives you credibility in high-reliability environments. The gaps are cloud-native tooling and ML-specific infrastructure. We'd want evidence of those being addressed before a delivery role. Thank you for a solid conversation, Mark.
+
+MARK: Thank you, Dr. Vance. I appreciate the directness.
+
+DR. VANCE: Good luck. Take care.
+
+---
+[END OF TRANSCRIPT]

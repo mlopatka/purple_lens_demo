@@ -1,0 +1,9 @@
+{
+  "_comment": "Map real names → anonymised tokens. Longer forms MUST appear before shorter ones so multi-word names are replaced first. Delete this _comment key before use.",
+  "Jane Smith":    "CANDIDATE_A",
+  "Jane":          "CANDIDATE_A",
+  "John Doe":      "CANDIDATE_B",
+  "John":          "CANDIDATE_B",
+  "Maria Garcia":  "CANDIDATE_C",
+  "Maria":         "CANDIDATE_C"
+}

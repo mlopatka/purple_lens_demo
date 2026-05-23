@@ -1,0 +1,19 @@
+[MKS Consulting — Interviewer Notes]
+Candidate:
+Interviewer: Dr. Marcus Vance
+Date:
+
+--- SCORES (1 = poor  ·  3 = acceptable  ·  5 = excellent) ---
+Technical depth:    /5
+Communication:      /5
+Problem solving:    /5
+Culture fit:        /5
+GenAI readiness:    /5
+
+--- RECOMMENDATION ---
+[ ] Proceed to next round
+[ ] Hold for consideration
+[ ] Do not proceed
+
+--- NOTES ---
+

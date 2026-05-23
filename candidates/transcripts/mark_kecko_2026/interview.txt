@@ -1,0 +1,84 @@
+[MKS Consulting — Technical Interview Transcript]
+Role: AI Engineer / Data Scientist
+Interviewer: Dr. Marcus Vance, Principal Data Scientist
+Candidate: Mark Kecko
+Date: 8 May 2026
+
+---
+
+DR. VANCE: Mark, good afternoon. Thanks for joining. Quick housekeeping first — this session is being recorded for internal review purposes. If at any point you'd like me to pause it, just say so. And before we dive in: how do you pronounce your surname? I want to make sure I've got it right.
+
+MARK: It's KEH-tsko — or actually most people just say KECK-oh and I've stopped correcting them. Either is fine.
+
+DR. VANCE: I'll go with KEH-tsko out of respect. Right. So today's structure: I'll give you a quick overview of MKS, we'll go through a mix of technical depth questions and experience-based discussion, and I want this to be a genuine conversation. If something's unclear or you want to push back on a framing, do. We learn more that way. Sound reasonable?
+
+MARK: Absolutely, yes.
+
+DR. VANCE: Good. MKS Consulting — we operate across three main practices. Predictive analytics: churn, fraud, tabular modelling. Personalisation: recommendation systems, ranking, discovery. Unstructured data: image, video, text, deep learning. We describe ourselves as engineers' engineers — software-agnostic, best tool for the job, no framework dogma. Matrix team structure, so people tend to be both deep specialists and capable generalists. We do technology strategy, platform development, and direct client delivery across verticals. Any questions on that before we proceed?
+
+MARK: No, that's clear. The software-agnostic point is interesting — I've seen a lot of shops where the stack is fixed before the problem is understood.
+
+DR. VANCE: Exactly the problem we try to avoid. So — Mark, give me a four to five minute overview of your profile and professional journey.
+
+MARK: Sure. I've been in software engineering for about fifteen years, and the common thread throughout has been building and scaling data-driven web platforms, primarily in Python and Django. I started out at Fadner Media Enterprises in 2003 and stayed there almost eighteen years — I know that sounds unusual, but the scope kept growing. I built and maintained a shared Django publishing platform that powered multiple media brands: MediaPost, SoccerAmerica, AI-AP, IllustrationSource. Over time I took on infrastructure management, led migrations — notably a large MS SQL Server to MySQL migration — managed ad server transitions, brought large-scale email delivery in-house at the millions-per-day level in partnership with MessageSystems and Dell. It was genuinely full-stack engineering at scale. After that I moved through a few shorter engagements. IBM, where I worked on the CIO and cybersecurity side — reskinned a compliance application using IBM's design system, upgraded data ingestion pipelines using Django, Celery, and RabbitMQ, built management commands for production data repair. Then Collaborative Solutions, a Cognizant company, where I migrated a desktop payroll reconciliation system to a cloud-based Django application on Azure. I defined development standards, built ETL workflows, Docker-based dev environments. A brief stint at Pratt and Whitney doing aftermarket analytics consulting — API integrations, automated alerting for missing data. Then DataStream Insurance for system availability and product workflow improvements. And currently at Oneil Interactive, where I'm engineering a multi-tenant Django CMS powering over a hundred homebuilder websites — complex CRM integrations with HubSpot and Salesforce, XML export pipelines for real estate portals, polygon-based geographic search. I've also used PySpark for distributed data processing and have worked across AWS, Azure, and GCP.
+
+DR. VANCE: That's a substantial breadth. Now — are you more data science, more engineering, or more strategy?
+
+MARK: Engineering, clearly. That's where my depth is. I touch data science patterns — ETL, analytics pipelines, some Pandas and PySpark work — but I wouldn't claim a data scientist's modelling depth. Strategy I've done through technical leadership and architecture decisions, but not at a consulting strategy level. I'm an engineer who understands data systems well.
+
+DR. VANCE: And I think that's a fair read of your CV, actually. Let me ask a Python question: what's the distinction between a class method and a static method, and when would you choose one over the other?
+
+MARK: A class method receives the class as its first argument — cls — and can access or modify class-level state. You'd typically use it for alternative constructors: think datetime.fromtimestamp, that pattern. A static method doesn't receive any implicit argument — it's just a function scoped to the class namespace. You'd use it when the logic is conceptually related to the class but doesn't need access to class or instance state. In practice I reach for static methods for pure utility functions that would feel odd as module-level functions but don't belong to an instance.
+
+DR. VANCE: Right. Do you write unit tests? What's your go-to testing stack in Python?
+
+MARK: Yes, consistently. At IBM I was specifically writing Django unit tests with mocks and flake8 for linting — that's in my CV. My preferred setup is pytest with Django's test client for integration-level tests and unittest.mock for isolating external dependencies. I've also used factory_boy for test data generation when models get complex. In the multi-tenant CMS work, testing is particularly important because a change to shared logic can affect a hundred sites.
+
+DR. VANCE: Agreed — multi-tenancy and testing are close friends, or should be. Where do you find generative AI most helpful in software development, and what concerns you about it?
+
+MARK: Most helpful: accelerating the boring parts. Writing repetitive boilerplate — migration scripts, management commands, test fixtures. Also code review assistance — I'll paste a block and ask for edge cases I might have missed. And documentation generation, which I always mean to do properly and rarely have time for. What concerns me: confident incorrectness. LLMs are very good at sounding right while being wrong about library versions, deprecated APIs, or nuanced ORM behaviour. In Django specifically, the ORM has subtleties around query evaluation and caching that models often get wrong. Mitigation: treat it as a first draft, not a final answer. Verify against docs. And I'm careful about pasting anything production-sensitive into an external model — we have client data obligations.
+
+DR. VANCE: The ORM subtlety point is a real one — lazy evaluation in Django querysets has bitten a lot of people. Since you mentioned it, talk to me about your database experience. You've worked across MySQL, SQL Server, PostgreSQL — how do you think about query optimisation?
+
+MARK: The fundamentals apply everywhere: understand your execution plan, add indices on columns you're filtering or joining on, avoid N+1 queries. In Django, the N+1 problem is particularly sneaky — I've built custom query middleware at Fadner specifically to catch queries that were firing in loops. select_related and prefetch_related are your tools there. The MS SQL to MySQL migration I led was partly a performance play — MySQL with proper indexing and connection pooling outperformed our SQL Server setup at the time given our workload. I've used Django Debug Toolbar and OpenTelemetry for profiling in production. Window functions I use for ranking and running totals — row_number and rank come up in reporting pipelines regularly.
+
+DR. VANCE: Good. Your CV mentions PySpark — what context did that come up in?
+
+MARK: Distributed data processing for larger datasets, primarily at Fadner and in subsequent ETL work. Not deep Spark engineering — I was using it for parallelising data normalisation and transformation jobs where Pandas would have been memory-constrained. I wouldn't claim to be a Spark specialist, but I'm comfortable with the RDD and DataFrame APIs for standard transformation workloads.
+
+DR. VANCE: Appreciated. Let me move to the ML section. Imagine a fraud detection problem: three hundred thousand rows, one percent fraud rate, three hundred mixed features. How do you approach it?
+
+MARK: First, understand the data. EDA — distributions, nulls, correlations, whether the features are actually what they claim to be. The class imbalance is significant — one percent means three thousand positives. I wouldn't just throw SMOTE at it blindly; I'd first check whether the model I'm using can handle imbalance through class weighting — XGBoost and most tree-based models have scale_pos_weight or class_weight parameters that are usually sufficient and introduce less distortion than synthetic oversampling. Feature reduction: at three hundred dimensions I'd run a quick random forest or gradient boosted tree and use feature importance to prune, then verify with permutation importance to catch spurious correlations. For the actual model: gradient boosted trees — XGBoost or LightGBM. LightGBM is faster on high-dimensional data. Evaluation: I'd use precision-recall AUC rather than ROC-AUC, because ROC flatters you with imbalanced classes.
+
+DR. VANCE: Good point on LightGBM — it often gets overlooked in favour of XGBoost but the histogram-based approach is considerably faster with many features. Here's a SQL puzzle. I have a table: item_id and keyword, one row per keyword per item. I show you a query that pivots to a wide table, one column per keyword, one row per item, with 1s and 0s. What's that doing and why would someone want it?
+
+MARK: That's one-hot encoding the keyword column in SQL — or more precisely a sparse binary feature matrix. You're going from a normalised relational structure to a denormalised feature matrix suitable for ML ingestion. The motivation is that most ML frameworks expect a two-dimensional feature table where columns are features. If your features live in a many-to-many relationship, you have to pivot before you can model. Doing it in SQL rather than application code can be more efficient when the dataset is large — push the transformation closer to the data.
+
+DR. VANCE: Exactly. And in a real project you'd want to be careful about cardinality — if you have ten thousand unique keywords, one-hot encoding becomes unwieldy.
+
+MARK: Right — you'd want to either cap on frequency, use hashing tricks, or consider embeddings.
+
+DR. VANCE: Good. Evaluation metrics: a stakeholder says they want both high precision and high recall. How do you handle that?
+
+MARK: You're honest with them that there's a trade-off. Precision and recall move in opposite directions as you adjust your classification threshold. What I'd do: show them the precision-recall curve, explain what it means in business terms — missed fraud versus false alarms. Then work with them to understand which failure mode is more costly. If they genuinely can't choose, you optimise F1, which is the harmonic mean, and you flag that it's a compromise. In production you can also implement a tiered system — high-confidence fraud gets blocked, medium-confidence gets flagged for review — which effectively buys you high recall without all the false positive cost hitting customers directly.
+
+DR. VANCE: The tiered approach is exactly what we implemented for a financial services client. Works well. On model architecture: when you're tuning a random forest versus an XGBoost model, what feels different about the process?
+
+MARK: Random forests are more forgiving — the main lever is number of trees and max depth, and they plateau reasonably gracefully. Adding more trees rarely hurts, just adds compute. XGBoost has a more complex hyperparameter surface — learning rate, max depth, min child weight, subsample, colsample_bytree, regularisation terms. The interaction between learning rate and number of estimators is particularly important — you want a small learning rate with many trees, which means early stopping becomes essential. XGBoost can overfit more aggressively than random forests on small datasets but tends to outperform on structured data when tuned properly.
+
+DR. VANCE: Do you have production experience with generative AI components in a deployed pipeline?
+
+MARK: Not in a GenAI-specific production pipeline. I've used LLM APIs for development tooling and built some internal proof-of-concept integrations, but I haven't shipped a system where an LLM is in the production inference path. That's genuinely a gap relative to where the industry is heading, and it's one of the reasons I'm interested in MKS — the exposure to that work at scale.
+
+DR. VANCE: Honest. Do you have questions for me?
+
+MARK: A couple, yes. Given that my background is more engineering than pure DS, where do you see the primary fit within MKS — which practice area? And how does the consulting model work in terms of continuity — do you typically stay on a client engagement for its full duration, or is there a lot of rotation?
+
+DR. VANCE: Fair questions. For your profile I'd likely see you fitting into the predictive analytics and platform development side first — your data infrastructure background is genuinely strong. On continuity: it varies. Some engagements run six to twelve months, others are sprint-based. We try to balance depth on one project against breadth of experience across different clients. You'd have a home practice lead who manages that balance. In terms of next steps: we'll consolidate this week's interview feedback, and you'd expect to hear by the end of next week — either a follow-up technical case or an offer discussion. Any final questions?
+
+MARK: No, that's very helpful. Thank you for the time.
+
+DR. VANCE: Thank you, Mark. You're a strong engineer with real data platform depth — the conversation was easy to have. We'll be in touch shortly.
+
+---
+[END OF TRANSCRIPT]

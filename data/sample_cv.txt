@@ -1,0 +1,20 @@
+Alex Chen
+Senior Backend Engineer
+
+Summary
+Backend engineer with 8 years building Python services, REST APIs, and data-heavy workflows.
+Strong focus on reliability, automated testing, and code review culture.
+
+Experience
+• Acme Corp — Staff Engineer (2020–present)
+  Python, FastAPI, PostgreSQL, Docker, GitHub Actions CI.
+  Led migration to structured logging and improved incident response.
+
+• Beta Labs — Backend Engineer (2016–2020)
+  Django, MySQL, pytest, internal REST APIs for analytics teams.
+
+Skills
+Python, SQL, Git, API design, pytest, PostgreSQL, Kubernetes (basics), AWS (EC2/S3).
+
+Education
+M.S. Computer Science

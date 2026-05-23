@@ -1,0 +1,96 @@
+Introduction of the context of the interview. 
+
+** Recording reminder
+** pronunciation of candidate’s name
+
+Outline the flow of the interview for the candidate.
+Emphasis on the dialogue and intention of finding a good match between the candidates experience and projects and what MKS Consulting is looking for.
+
+Brief overview of MKS Consulting. We are a service company across a wide range of verticals/industries.
+
+Predictive analytics: churn detection, fraud detection, tabular data 
+Personalization: recorder systems, ranking algorithms, discovery and sales applications.
+Analysis of unstructured data: image, video, large document/textual corpora. Neural networks usually, Deep learning.
+
+Engineer’s engineers: Software agnostic. Best tool for the job, specialists and generalists, dynamic team structure, matrix model meaning that we fit the right people to the task, including not only the software solution but also data and technology strategy consulting and platform development.
+
+Section:
+Please give me a 4-5 minute description of your profile and professional journey.
+
+Section: help me understand your profile and interests a bit better.
+More DS, More ENG, more strategy?
+
+Example topic: “I will discuss with you some technology-specific questions, then we will talk about technology”
+Tell me about OOP or Procedural programming/functional?
+Example topic: “What is the difference between a class method and a static method in Python”
+Example topic: “Do you write unit testing on the code that you produce”, “what is your preferred testing package for python”?
+
+Where are the areas that you find Generative AI to be most helpful in Software development? What are risk areas and how do you mitigate those?
+
+Section: Technology specific competences (these are just examples)
+Dig into the Candidate’s own CV specifically, at the SKILL level, not the job level.
+Example topic: “Tell me about your experience with SQL”, “how is that different from a beginner in SQL”.
+Example topic: “difference between WHERE and HAVING clauses in SQL”
+Example topic: “you list git on your CV, how do you coordinate with other Data scientists to avoid conflicts”
+Example topic: “Lets talk about cloud, what would you prefer GCP or AWS?” 
+Example topic: “Who was responsible for model deployment”
+
+Section: Machine Learning / DS competence.
+Example question: “I propose we discuss this in the context of a simple use case: Fraud detection. We have a historical data set from many years… your task is to design and build a fraud detection engine. We know that the expected rate of attempted fraudulent transactions is likely well below 1% and we have a sample of 300000 rows to get started"
+1- How do you proceed?
+2- What are the most significant challenges that we expect in this case, and how can your expertise help us with solving this.
+3- Why do these challenges present problems in the space, solutions are widely known. What is this an actual challenge?
+4- What is your approach for feature selection? Let’s assume 300 dimensional, mixed data types (categorical, text, numerical). How will you address this problem?
+
+Optional Technical question, (more junior candidate fit)
+Maybe insert SQL data OHE task, if it feels like a good fit?
++---------+--------+
+| keyword | color  |
++---------+--------+
+| foo     | red    |
+| bar     | yellow |
+| fobar   | red    |
+| baz     | blue   |
+| bazbaz  | green  |
++---------+--------+
+
+SELECT keyword,
+count(case when color = 'red' then 1 end) as red,
+count(case when color = 'yellow' then 1 end) as yellow,
+count(case when color = ‘blue’ then 1 end) as blue
+-- This can be extended to other *known* color categories here
+from t
+group by keyword
+
+What is this process accomplishing?
+What will the data look like after the query has been executed?
+Why would someone aim to do this in a data processing pipeline?
+
++---------+-----+--------+-------+------+
+| keyword | red | yellow | green | blue |
++---------+-----+--------+-------+------+
+| foo     |   1 |      0 |     0 |    0 |
+| bar     |   0 |      1 |     0 |    0 |
+| fobar   |   1 |      0 |     0 |    0 |
+| baz     |   0 |      0 |     0 |    1 |
+| bazbaz  |   0 |      0 |     1 |    0 |
++---------+-----+--------+-------+------+
+
+Example topic: Metrics or deeper conversation about One Hot Encoding (OHE).
+Example topic: Some people believe that choosing an evaluation metric is crucial to success. Do you believe in this philosophy?
+Example topic: Business use case stakeholders demand that both metrics are important. How do you handle that conversation?
+Example topic: what are the hyper parameters that are available for tuning a Random Forest and would it be more or less difficult to tune than XGboost?
+Example topic: Describe the relationship between Number of trees to performance metric in a Random Forest.
+
+Example topic: Tell me about explainability in ML, applied to your experience in drop-out prediction in your job#2.
+
+Example Topic: How would you evaluate your experience with Generative AI? Can you walk through. Production project that you have worked on that includes AI GenAI components, please?
+What risk management approach did you use when making critical implementation decisions?
+
+-- questions concluded close out interview-- 
+
+** Ask Candidate for their questions **
+
+** Explain the next steps in the process **
+Explain the process from now. We will write a summary of feedback and the hiring manager will determine fit and progress to next steps.
+** Sign off **

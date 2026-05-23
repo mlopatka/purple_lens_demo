@@ -1,0 +1,90 @@
+[MKS Consulting — Technical Interview Transcript]
+Role: AI Engineer / Data Scientist
+Interviewer: Dr. Marcus Vance, Principal Data Scientist
+Candidate: Mark Clancy
+Date: 8 May 2026
+
+---
+
+DR. VANCE: Good morning, Mark. A couple of things before we start — this session is being recorded for internal review purposes, just so you know that going in. And quick name check: it's Clan-cee, correct? No unusual pronunciation?
+
+MARK: That's right, Clan-cee. You're good.
+
+DR. VANCE: Perfect. So here's how today runs: roughly an hour, conversational style. I'm as interested in how you reason as in the specific answers you give. There'll be technical questions, scenarios, and I'll leave room for you to ask questions at the end. We're trying to assess genuine fit on both sides — no gotcha agenda.
+
+MARK: That sounds good to me.
+
+DR. VANCE: Quick context on MKS: we're a data science and AI consulting firm. Three practice areas — predictive analytics on tabular data, including fraud and churn; personalisation and recommendation systems; and unstructured data, so NLP, image processing, deep learning. We're software-agnostic, matrix-structured, and we do both technology strategy and hands-on platform work. That's the thirty-second overview. Anything you want to clarify before we proceed?
+
+MARK: No, I'm familiar with that kind of model. It maps to how IGENO works — I've operated similarly for twenty-five-plus years.
+
+DR. VANCE: Right, so you're coming in with both sides of the table experience, which is interesting. Let's start with the overview — can you give me a four-to-five-minute summary of your professional profile and journey?
+
+MARK: Sure. I started as a software engineer in the early nineties — I've got a B.Eng. in Electrical from the University of Victoria and an MBA from Ivey at Western Ontario. I started my consulting career at Accenture, where I worked on large client-server systems across utilities, telco, and retail. I left to join TELUS as a manager of their corporate web presence, then founded IGENO in 2000. IGENO is my consulting practice, and for twenty-five years I've been working primarily in data engineering, analytics, and business intelligence across a wide range of industries — healthcare with PHSA, financial services with Canaccord, automotive with HGregoire, hospitality, e-commerce, tourism. My most significant current engagement is with the Provincial Health Services Authority in Vancouver — I designed and led the implementation of a multi-tenant analytics capability for their PRISM clinical registry system. We're talking terabyte-scale storage, over 100 million records, using Microsoft Fabric, Lakehouse, Apache Spark, Python notebooks, and Power BI. I also served as an Adjunct Professor at UBC teaching data analytics to graduate students. And I've spoken at MongoDB World in New York and at a few other events. My technical sweet spots are Microsoft Fabric, MongoDB, AWS serverless architectures, and SQL — I also have Python and some ML exposure, though I'd describe myself primarily as a data engineer and solutions architect rather than a machine learning practitioner.
+
+DR. VANCE: That's a genuinely impressive range of experience — both the breadth of verticals and the depth on the data engineering side. The PHSA work sounds particularly substantial. How would you characterise yourself — more DS, more engineering, or more strategy?
+
+MARK: Engineering and strategy equally, data science third. I can build robust data platforms, I can advise clients on technology roadmaps, and I can do analytical work. But when it comes to building and tuning predictive models — deep ML work — I'm not going to pretend that's my primary strength. I use Python and I understand the ML landscape reasonably well, but I'm not the person you'd put in charge of a deep learning project.
+
+DR. VANCE: Honest framing. Let me test the Python fundamentals. What's the difference between a class method and a static method?
+
+MARK: A static method is a function that lives inside a class but has no access to instance or class state — no self, no cls. You'd use it when the function logically belongs to the class but doesn't need to touch any instance data. A class method receives the class itself as the first argument via the cls parameter — so it can access or modify class-level attributes, and it's the standard pattern for factory methods where you want to create instances in different ways without calling the constructor directly. The practical distinction I reach for most often: static for pure utility functions, class method when I'm doing something like creating an object from a data source — a from_dict or from_json factory.
+
+DR. VANCE: That's a textbook answer and you gave a concrete usage example unprompted, which is the mark of someone who actually uses the concepts rather than just recalling the theory. Do you write unit tests?
+
+MARK: Yes, routinely. On the JavaScript and TypeScript side I've used Jest extensively — you'll see it on my CV from the Realtor.com engagement. On the Python side I use pytest. At PHSA the codebase has meaningful test coverage — we run tests as part of the CI/CD pipeline in the Azure DevOps environment. I've also used Selenium for integration testing of web applications. I'm a firm believer that testing is non-negotiable if you want a maintainable system — I've inherited too many legacy codebases without tests to feel any other way about it.
+
+DR. VANCE: Jest and pytest — that's a polyglot testing background. Good. Where does GenAI fit into your software development practice, and what risks do you manage around it?
+
+MARK: In my current work it's become part of the toolkit in a few ways. I use GitHub Copilot for code completion and scaffolding — especially useful when working across multiple languages, since I move between Python, TypeScript, SQL, and occasionally PySpark. I've also been exploring LLM integration for data pipeline documentation generation, where the model helps produce initial documentation from code structure. The risks I actively manage: first, code correctness — AI-generated code needs the same review as any other code, and I've caught subtle logic errors that would have passed a cursory read. Second, security — generated code can introduce vulnerabilities, particularly around input validation and secrets management. Third, and this is specific to healthcare work — data sensitivity. I would never feed patient data or PHSA system specifics into an external AI tool. Our data governance obligations under FOIPPA and healthcare privacy legislation are explicit. We've had to establish internal guidance on what can and cannot go into AI tools.
+
+DR. VANCE: The regulatory angle for healthcare data is a crucial one. FOIPPA compliance — that's a level of rigour most consultants don't get exposed to. Let me dig into your technology stack. You've got Microsoft Fabric, Azure, AWS serverless, MongoDB, SQL across multiple flavours. How comfortable are you with cloud deployment of ML models specifically — not just data pipelines?
+
+MARK: That's an area where I'm competent but not deep. On the data side I'm very comfortable with Azure ML workspaces, I've provisioned compute clusters for Spark jobs and Python notebooks, and I understand the data flow from ingestion through to model input. For actual model deployment — MLflow, model registries, serving endpoints — I've set these up at a basic level as part of enabling data scientists I've worked with. I wouldn't claim to be an MLOps specialist, but I'm not starting from zero either.
+
+DR. VANCE: And on the git side — branching strategies, PR workflows?
+
+MARK: Standard GitFlow — feature branches, dev, staging, main, with pull request gates. At PHSA we use Azure DevOps with mandatory reviewer sign-offs before merging. I've also worked with GitHub Actions for CI/CD pipelines on the serverless AWS side. Version control discipline is something I feel strongly about — I've done the painful debugging of systems without it.
+
+DR. VANCE: Let me give you the standard ML scenario. You have 300,000 transaction rows, 1% fraud rate, 300 mixed features. How do you approach it?
+
+MARK: Starting from the data engineering side, which is my natural home: first I'd audit the data quality — missing values, outliers, consistency across sources. With 300 features you likely have redundancy and collinearity, so I'd do exploratory analysis to understand the feature space before touching a model. The 1% fraud rate is a class imbalance problem — I'd use stratified splitting when creating train/test sets, and I'd evaluate with AUC-ROC and the precision-recall curve rather than accuracy. For feature selection with 300 dimensions, I'd start with correlation analysis, then importance from a simple tree model to identify the most informative features before going to something more complex. I'd probably build the pipeline so that feature engineering and model training are cleanly separated, making it easy to iterate on either independently. On the modelling side, I'd start with a gradient boosting model — XGBoost or LightGBM — as the default for tabular fraud data, and benchmark against a logistic regression baseline. I'd also look hard at whether there are temporal patterns in the data — fraud tends to have time-dependent structure, so I'd want to make sure the train/test split respects time order rather than random splitting.
+
+DR. VANCE: The temporal ordering point on fraud detection — that's something practitioners miss more often than they should, and you landed on it without prompting. Well done. SQL one-hot encoding: pivot query that turns a keyword table into a binary feature matrix. What's it doing and why?
+
+MARK: That's encoding categorical variables as binary indicator columns for ML consumption — the classic dummy variable approach. In SQL, you'd typically achieve it with conditional aggregation: SELECT product_id, MAX(CASE WHEN keyword = 'red' THEN 1 ELSE 0 END) AS is_red, MAX(CASE WHEN keyword = 'blue' THEN 1 ELSE 0 END) AS is_blue ... GROUP BY product_id. The result is that each keyword becomes a feature the model can work with. The practical challenge in SQL is that if the keywords are dynamic — you don't know the full list at query-write time — you'd need dynamic SQL to generate the CASE statements. I've built those kinds of dynamic pivot queries for analytics dashboards; they're workable but require careful maintenance as the keyword list evolves.
+
+DR. VANCE: Dynamic pivot generation — that's a real operational consideration that theoretical candidates don't think about. Evaluation metrics: stakeholders want both precision and recall maximised. How do you handle that?
+
+MARK: I'd start by reframing it with the stakeholders. In my experience, "we want both" usually means "we haven't quantified our priorities yet." I'd facilitate a conversation around the cost of each error type — a false positive in fraud might mean a customer complaint and a manual review cost; a false negative means actual fraud loss. Once you have rough cost estimates, the trade-off becomes a business decision rather than a technical one. Technically, I'd show them the precision-recall curve and help them understand what operating point on that curve maps to their business constraints. I'd also flag that you can sometimes satisfy both to a greater degree by investing in better features rather than just tuning the threshold.
+
+DR. VANCE: The "better features" point as a third option is often the most underrated lever. Good. Random forest versus XGBoost — hyperparameter tuning comparison?
+
+MARK: Random forest is relatively robust to hyperparameter choices — the main knobs are number of trees, max features per split, and max depth. It tends to be difficult to make random forest dramatically worse by mistuning; it just doesn't always reach peak performance. XGBoost has a much richer hyperparameter space — learning rate, max depth, subsample ratio, column subsample, regularisation terms, min child weight — and the interactions between them matter. Getting XGBoost right typically requires more systematic tuning, either grid search or Bayesian optimisation. The payoff is that tuned XGBoost often outperforms random forest on structured tabular data. The number-of-trees question in XGBoost is also different — you use early stopping against a validation set rather than just setting a large number and hoping, because adding trees beyond the optimum starts to overfit.
+
+DR. VANCE: Early stopping is the key insight there and you went to it without being prompted. Explainability in ML — why does it matter?
+
+MARK: In my healthcare work it's not optional — any model influencing clinical decisions or resource allocation has to be explainable to clinicians and administrators who are not data scientists. SHAP values are my preferred tool for this — they give you a per-prediction breakdown of which features drove the outcome, which maps well to the "why was this patient flagged" question a clinician would ask. Beyond healthcare, explainability is increasingly a regulatory requirement in financial services — adverse action notices, GDPR's right to explanation — and it's also just good practice for model debugging and monitoring. A model that you can't explain is a model that you'll struggle to improve when it degrades in production.
+
+DR. VANCE: Strong answer. GenAI in production — walk me through a real production project with a GenAI component.
+
+MARK: The closest I have to this is in the PHSA PRISM system. We integrated an LLM-assisted documentation generation layer — clinical registries generate a lot of structured documentation, and we built a pipeline where the model produces first-draft summaries of clinical record entries for administrative review. It's not pure LLM output going to anyone directly — there's a human review gate, which is non-negotiable in a healthcare context. The architecture is: structured data from the Lakehouse is transformed into a prompt template, sent to an Azure OpenAI endpoint, and the response is stored alongside the source record with a "pending review" flag. Risk management: we never include personal health identifiers in the prompt — we reference anonymised record IDs and aggregate statistics only. We also version and log every prompt and response for audit purposes, which is a FOIPPA requirement. The model itself is deployed within Azure's tenanted infrastructure, not the public API, so data residency stays within Canada. That's not a typical data science ML model, but it is a production GenAI system with real governance around it.
+
+DR. VANCE: That's exactly the kind of answer I was hoping for from someone in the healthcare space — you've described a complete risk management approach, not just a technical architecture. The data residency point is one that comes up constantly with clients in regulated industries. Do you have questions for me?
+
+MARK: Yes. Given my background is primarily in data engineering and BI, and your practice includes ML model building, how do you think about the collaboration model between engineers and data scientists on an engagement? I'm curious whether MKS uses fully integrated teams or tends to separate those functions.
+
+DR. VANCE: Fully integrated — that's the matrix model in practice. On a well-functioning engagement you'd have engineers and scientists working on the same sprint, with the engineer building the pipelines and infrastructure that the scientist needs, and the scientist explaining what the model expects. The handoff anti-pattern — engineer throws data over the fence, scientist builds a model, engineer throws it into production — is something we actively try to avoid. You'd be expected to understand enough ML to be a genuine collaborator, not just a plumber.
+
+MARK: That makes sense. And on the Microsoft Fabric side — I see it listed on your radar. How are clients adopting it versus more established cloud ML platforms?
+
+DR. VANCE: It's coming up increasingly, particularly with clients who are already deep in the Microsoft ecosystem. Azure ML for the pure model training and serving side, Fabric for the data and analytics layer — that combination is becoming a common architecture. Your Fabric expertise is actually differentiated; it's not as common as people listing Azure in general.
+
+DR. VANCE: Good questions. Next steps: talent team will be in touch within the week. If we proceed, there's a second-stage technical assessment — typically a case exercise involving data engineering and some light ML. I want to be straightforward with you: you're one of the stronger engineering-oriented profiles we've seen at this stage. The ML depth is moderate but the engineering rigour, the testing culture, the healthcare data governance experience, and the cloud breadth are all strong signals. Thank you for a thorough conversation, Mark.
+
+MARK: Thank you, Dr. Vance. I enjoyed it.
+
+DR. VANCE: Likewise. Take care.
+
+---
+[END OF TRANSCRIPT]

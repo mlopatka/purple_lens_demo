@@ -1,0 +1,28 @@
+[MKS Consulting — Interviewer Notes]
+Candidate: Mark Clancy
+Interviewer: Dr. Marcus Vance
+Date: 8 May 2026
+
+--- SCORES (1 = poor  ·  3 = acceptable  ·  5 = excellent) ---
+Technical depth:    2/5
+Communication:      4/5
+Problem solving:    3/5
+Culture fit:        3/5
+GenAI readiness:    2/5
+
+--- RECOMMENDATION ---
+[ ] Proceed to next round
+[ ] Hold for consideration
+[x] Do not proceed
+
+--- NOTES ---
+25 yrs experience but its data engineering / BI — not DS. important distinction.
+fabric, synapse, data vault — all infrastructure. no modelling depth to speak of
+fraud scenario — talked around it. kept reverting to pipeline architecture and data quality. never got to the model
+RF vs XGB — surface level only. "i work with the data scientists not as one" — his words, said it twice
+OHE task — got it eventually but framed it as an ETL step not a feature engineering step. telling.
+python: uses it for orchestration and scripting. pandas yes, sklearn no. nothing trained or deployed.
+genai: using copilot and fabric copilot features. consumer not builder.
+good communicator, experienced consultant, clearly knows how to run an engagement
+but this role needs someone who can sit down and build a model. he can't do that today.
+not the right fit for AI engineer / DS. would suit a data platform or analytics engineering role better.

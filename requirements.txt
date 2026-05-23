@@ -1,0 +1,17 @@
+# Core document parsing
+pymupdf>=1.24.0          # PDF → text  (step 2)
+python-docx>=1.1.0       # DOCX → text (step 2)
+
+# LLM integration
+openai>=1.40.0           # fit summaries and reports (steps 3, 7)
+
+# NLP metrics
+scikit-learn>=1.4.0      # TF-IDF cosine similarity (step 3, 5)
+nltk>=3.8.0              # POS tagging for adjective extraction (step 10)
+
+# Visualisation
+matplotlib>=3.8.0        # heatmap, bar charts, histograms (steps 6, 10)
+
+# Jupyter
+jupyter>=1.1.0
+ipython>=8.0.0

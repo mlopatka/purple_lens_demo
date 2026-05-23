@@ -1,0 +1,43 @@
+{
+  "role_title": "AI Engineer / Data Scientist",
+  "must_have_skills": [
+    "python",
+    "nlp",
+    "llm",
+    "rag",
+    "generative ai",
+    "transformer",
+    "prompt engineering",
+    "evaluation",
+    "fine-tuning",
+    "data analysis",
+    "computer science"
+  ],
+  "nice_to_have_skills": [
+    "publications",
+    "open source",
+    "mentoring",
+    "embedding",
+    "re-ranking",
+    "chunking",
+    "cross-functional",
+    "stakeholders",
+    "Azure",
+    "MLOPs",
+    "Feature Engineering"
+  ],
+  "description": "MKS Consulting is hiring an AI Engineer/Data Scientist for hybrid work, focused on NLP, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and domain-specific GenAI. You design and maintain scalable NLP/GenAI pipelines including data processing, preprocessing and evaluation; run advanced data analysis on real-world data; stay current on LLM and NLP research; develop and optimize RAG and retrieval (chunking, embedding, re-ranking, evaluation); lead experiments with reusable code and clear results; and work with cross-functional teams, stakeholders, and architects to scope and deliver on time. Expect MSc with 5+ years or a PhD in computer science, electrical engineering, or a related technical field; deep knowledge of NLP, LLMs, transformers, prompt engineering, RAG, and evaluation; strong Python for building and debugging AI models; hands-on RAG/GenAI in production-like settings; experience training, fine-tuning or experimenting with foundation models; contributions to publications or open-source; strong communication, collaboration, mentoring, cross-disciplinary appetite, and reliable delivery.",
+  "keywords": [
+    "collaboration",
+    "research",
+    "scalable",
+    "pipelines",
+    "business value",
+    "stakeholders",
+    "reusable code",
+    "experiments",
+    "hrm",
+    "enterprise"
+  ],
+  "source_doc": "data/job_description/Engineer_Data Scientist_EPAM.pdf"
+}

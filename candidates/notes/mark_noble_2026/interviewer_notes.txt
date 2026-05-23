@@ -1,0 +1,30 @@
+[MKS Consulting — Interviewer Notes]
+Candidate: Mark Noble
+Interviewer: Dr. Marcus Vance
+Date: 8 May 2026
+
+--- SCORES (1 = poor  ·  3 = acceptable  ·  5 = excellent) ---
+Technical depth:    4/5
+Communication:      5/5
+Problem solving:    4/5
+Culture fit:        5/5
+GenAI readiness:    3/5
+
+--- RECOMMENDATION ---
+[x] Proceed to next round
+[ ] Hold for consideration
+[ ] Do not proceed
+
+--- NOTES ---
+genuinely impressive. CV undersells him — came alive in the interview in a way the doc doesn't capture
+national stats bureau background — data governance, pipeline integrity, production data quality. rare instincts.
+python solid, oracle/mysql fluent, pandas comfortable. more DS-adjacent than CV suggests.
+fraud scenario — walked through it methodically, feature selection approach was thoughtful, flagged leakage risk unprompted. that's a senior move.
+OHE task — got it immediately AND asked about cardinality issues with high-dim categoricals. didn't expect that.
+RF/XGB — good. talked through bias-variance trade-off in context of tree depth. clearly been reading.
+genai: not production yet but has been building side projects with openai API. gap feels closeable.
+communication outstanding. warm, precise, confident without being arrogant. best soft skills in the cohort so far.
+culture fit exceptional — "best tool for the job" came up naturally, talked about matrix teams positively.
+location: belize currently. raised it himself. said open to relocation or hybrid. worth exploring seriously.
+flag for HR: relocation package conversation needed. don't lose this one on logistics.
+move to next round immediately.

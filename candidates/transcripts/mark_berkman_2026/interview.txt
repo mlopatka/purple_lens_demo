@@ -1,0 +1,86 @@
+[MKS Consulting — Technical Interview Transcript]
+Role: AI Engineer / Data Scientist
+Interviewer: Dr. Marcus Vance, Principal Data Scientist
+Candidate: Mark Berkman
+Date: 8 May 2026
+
+---
+
+DR. VANCE: Good morning, Mark. Before anything else — quick housekeeping: this session is being recorded for internal review purposes, so just bear that in mind. And I want to make sure I have the name right — is it Berk-man, straightforward as it looks?
+
+MARK: Yes, that's right. Berk-man. No trick to it.
+
+DR. VANCE: Perfect. So, overview of the session: we'll run for about an hour, it's meant to be a two-way conversation — not an examination. I want to understand how you think, what you've done, and where you'd want to go. We're trying to find a genuine match, and if it's not there, better to know early on both sides.
+
+MARK: That makes sense to me. I appreciate the framing.
+
+DR. VANCE: Good. Very quick context on MKS Consulting: we're a data science and AI services firm working across industries — three main practice areas: predictive analytics on tabular data, things like fraud and churn; personalisation and recommendation systems; and unstructured data work including NLP and deep learning. We're software-agnostic, matrix-structured, and we do both technology strategy and hands-on platform development. That's the two-minute version. Any initial questions on that?
+
+MARK: Not yet — let's see where we go.
+
+DR. VANCE: Right. Could you give me a four-to-five-minute overview of your professional profile and journey?
+
+MARK: Sure. I'm an applied microeconomist by training and practice. I completed my doctorate in economics and joined The Brattle Group, which is a consulting firm focused on economic and financial analysis for litigation, regulatory proceedings, and policy work. Over the years I've built a practice spanning environmental economics — valuation of natural resources, cost-benefit analysis of regulations — energy and natural resources, labour and employment disputes, intellectual property valuation, and antitrust. Much of my work has involved quantifying damages: lost profits, patent value, contamination-related property impacts. I've testified before state and federal courts, before arbitration panels, and before regulatory bodies. So the common thread is rigorous quantitative analysis in high-stakes, adversarial settings. I have extensive experience with econometric modelling, statistical analysis, large datasets — the DIME records project, for example, involved over sixteen million records. I'm coming at this from a very different angle than a software engineer or a machine learning researcher, but I would argue that applied economics and data science share a lot of methodological DNA.
+
+DR. VANCE: That's an interesting framing. The econometrics and statistics foundation is real and genuinely transferable in certain directions. Let me ask you directly: how do you position yourself relative to our three practice areas? More data science, more engineering, or more strategy?
+
+MARK: Honestly? I'm probably most aligned with the analytical and strategy side. I can construct rigorous quantitative models and I understand statistical inference very well — regression, causal identification, forecasting. On the pure ML engineering side — building pipelines, deploying models, writing production code — I'm not going to pretend I have deep experience there. I'm curious about it and I've been exploring it, but it would be misleading to present myself as an engineer.
+
+DR. VANCE: I appreciate that. Let me test some fundamentals regardless. Python: in object-oriented programming, can you explain the difference between a class method and a static method?
+
+MARK: I'll be honest — Python is not my primary tool. My quantitative work has been done in Stata, R, and SAS, with some Python exposure more recently. In terms of class versus static methods — my understanding is that a static method is essentially a utility function that lives inside a class but doesn't depend on the class or any instance state. A class method, if I recall correctly, receives the class itself as a parameter rather than an instance, which allows you to access class-level attributes or create factory methods — alternative constructors, essentially. But I'd be cautious about claiming precision on Python OOP specifics. It's not territory I work in daily.
+
+DR. VANCE: The conceptual distinction is there and you've flagged your uncertainty honestly, which is fine. Do you write unit tests in your analytical code?
+
+MARK: In the econometric work, testing looks different — we verify models against known results, run sensitivity analyses, check assumptions. Formal software unit testing with a framework like pytest is not something I've done. The closest analogy in my world is replication testing — ensuring a model produces the same output when re-run on identical inputs, which is critical for litigation work where opposing experts will try to find discrepancies.
+
+DR. VANCE: The replication framing is actually quite close in spirit to what unit testing achieves. GenAI in software development — where do you find it most useful, and what are the risks?
+
+MARK: I've used it for literature search acceleration, drafting sections of reports, and more recently exploring Python code — asking it to help me translate Stata routines into Python equivalents. The utility is real. The risks I'd flag in a consulting context are significant: accuracy and hallucination are the obvious ones — in legal testimony, a single incorrect citation or misattributed statistic can be professionally devastating. The second risk is confidentiality: client data and case details are sensitive, and feeding them into external AI systems creates privilege and confidentiality exposure. In my practice, we're extremely conservative about that. The third is intellectual attribution — if AI generates analysis that ends up in testimony, questions of authorship and reliability become thorny.
+
+DR. VANCE: The legal and evidentiary angle is one I rarely hear from candidates — most people stop at hallucination. That's a genuinely sophisticated risk framing. Let me go technology-specific. Your CV doesn't mention SQL explicitly, but your work with large datasets — the sixteen million DIME records, property damage datasets — how were those handled technically?
+
+MARK: The DIME dataset was handled using Stata primarily, with some custom extraction scripting. Larger financial datasets in energy valuation work have come through client-provided extracts from SQL databases, which we then analyse in Stata or R. I can write basic SQL — SELECT statements, filtering, aggregation — but I'm not at the level of building complex analytical pipelines in SQL. I work with data more than I build the infrastructure around it.
+
+DR. VANCE: That's a clear picture. Let me pose the scenario we use to probe ML thinking. You have 300,000 transactions, about 1% of which are fraudulent. Three hundred mixed features — numerical and categorical. How do you think about approaching that problem?
+
+MARK: From an econometric starting point, I'd first think hard about what we know a priori about the structure of fraud — is it theoretical knowledge or purely empirical pattern-matching? In my world, we'd distinguish between a causal model and a predictive model. For prediction purposes, the class imbalance is the immediate concern — a naive model that predicts "not fraud" for everything achieves 99% accuracy but is completely useless. So I'd want a metric that accounts for the rarity of the outcome — something like AUC, or a precision-recall curve. With 300 features, I'd want to think about multicollinearity and variable selection — in econometrics we worry about overfitting and we'd use regularised regression or variable selection criteria. I'd probably want to understand the feature space before throwing a black-box model at it. I wouldn't pretend I can walk you through XGBoost hyperparameter tuning, but I understand the inferential principles.
+
+DR. VANCE: The distinction between causal and predictive modelling is actually a genuinely important one that a lot of ML practitioners never think about. You've identified the core tensions correctly. Let me ask you about the SQL one-hot encoding question. Suppose someone shows you a query that pivots a product keyword table so each keyword becomes a binary column — one row per product. What does that accomplish and why?
+
+MARK: That's a feature engineering operation — you're converting a categorical variable into a set of binary indicator variables, which is necessary to feed categorical information into most ML algorithms. It's analogous to creating dummy variables in econometrics, which I do routinely. The advantage is that you preserve all the categorical information without implying an ordinal relationship between categories. The cost is potentially a very wide feature matrix if there are many distinct keywords, with most entries being zero — high sparsity.
+
+DR. VANCE: Exactly right, and you made the dummy variable analogy which is exactly how an econometrician should see it. Evaluation metrics: stakeholders want both high precision and high recall. How do you handle that tension?
+
+MARK: You can't optimise both simultaneously in general — there's a fundamental trade-off. I'd want to work with stakeholders to quantify what a false positive and a false negative actually cost the organisation. In fraud, a false negative means an undetected fraud — a direct financial loss plus reputational damage. A false positive means incorrectly declining a legitimate transaction or flagging a good customer — operational cost and customer attrition. Once you have those cost estimates, you can choose the operating threshold on the model's output that minimises total expected loss. That's an expected utility calculation, which is very familiar ground from economic decision theory.
+
+DR. VANCE: The expected utility framing — I genuinely hadn't heard that one before in this context and it's not wrong. Let me ask about model architecture. Random forest versus XGBoost for binary classification — your intuition on the differences?
+
+MARK: At the conceptual level: random forest is a parallel ensemble of independent trees — it aggregates predictions from many trees trained on random subsamples. XGBoost builds trees sequentially, with each tree correcting the residual errors of the previous ones — it's a gradient descent approach applied to tree building. My understanding is that XGBoost tends to achieve better predictive performance on tabular data but requires more careful tuning, while random forests are more robust to poor hyperparameter choices. I can reason about the bias-variance trade-off at the ensemble level, but the specific tuning levers are not something I work with routinely.
+
+DR. VANCE: The bias-variance framing is exactly the right lens. Explainability — why does it matter in ML?
+
+MARK: In litigation and regulatory contexts — which is my entire professional background — explainability is not optional. If you produce a model result and can't explain the mechanism to a judge or regulator, it won't survive scrutiny. The same applies in commercial ML: model outputs that affect decisions about customers, credit, insurance, or employment have regulatory constraints — GDPR, fair lending laws, adverse action notices. SHAP values and similar tools allow you to decompose a model's output into feature contributions, which is the equivalent of saying "this customer was denied because of these specific factors." That's both a legal requirement in many contexts and just good practice.
+
+DR. VANCE: The regulatory and legal angle is again where you bring genuine depth. Let me ask about GenAI in production. Have you been involved in any project with a GenAI component deployed in a real working environment?
+
+MARK: Not in the data science engineering sense. I've used LLM tools as productivity aids in my practice — drafting, synthesis, translation between programming languages. We've experimented with LLM-assisted document review in discovery contexts, but that's not something I built; I was a user and an evaluator. I haven't designed or deployed a GenAI system in a production software context.
+
+DR. VANCE: That's an honest and complete picture. Do you have questions for me?
+
+MARK: Yes — I'm curious about how MKS positions economic rigour relative to machine learning in client engagements. I've found that in my world, the demand for causal explanation is high, and I wonder whether your clients tend to want that or whether they're satisfied with pure predictive performance.
+
+DR. VANCE: That's a fascinating tension that we actually grapple with constantly. The short answer is it depends entirely on the vertical. Fraud detection clients often don't care why — they care that it works and that it's auditable. Clients in regulated industries — financial services, insurance, healthcare — increasingly need causal reasoning or at least explainability, and that's where someone with your econometric background could genuinely differentiate. The demand for causal ML is growing.
+
+MARK: That's useful to know. And in terms of the team — is the analytical work done largely by solo consultants or in cross-functional teams?
+
+DR. VANCE: Cross-functional, strongly. A typical engagement has a data engineer, a data scientist, sometimes a domain specialist, and a project lead. Nobody does everything alone. That's part of what we mean by matrix structure.
+
+DR. VANCE: Good questions. Here are next steps: our team will be in touch within the week. If we proceed, there's a second-stage technical assessment — more hands-on, typically involves a short case exercise. I want to be straightforward with you: your econometric and analytical foundation is genuinely strong, but we'd want to see evidence of more direct engagement with ML tooling and Python before placing you in a technical delivery role. The strategy and advisory pathway is more immediately plausible. Thank you for a genuinely interesting conversation, Mark.
+
+MARK: Thank you, Dr. Vance. I appreciated the rigour on both sides.
+
+DR. VANCE: Take care.
+
+---
+[END OF TRANSCRIPT]

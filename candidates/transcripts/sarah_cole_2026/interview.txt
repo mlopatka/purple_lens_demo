@@ -1,0 +1,98 @@
+[MKS Consulting — Technical Interview Transcript]
+Role: AI Engineer / Data Scientist
+Interviewer: Dr. Marcus Vance, Principal Data Scientist
+Candidate: Sarah Cole
+Date: 8 May 2026
+
+---
+
+DR. VANCE: Good morning, Sarah. Thanks for joining us today. Before we get started, just a quick note — this session is being recorded for internal review purposes, so you're happy for that to continue?
+
+SARAH: Yes, absolutely, that's fine.
+
+DR. VANCE: Perfect. And just to make sure I have it right — it's Sarah Cole, pronounced just as it looks? No surprises?
+
+SARAH: That's right, just Sarah Cole. No surprises.
+
+DR. VANCE: Excellent. Simple is good. So, Sarah, welcome. My name is Marcus Vance, I'm a Principal Data Scientist here at MKS Consulting. Today's conversation is going to be fairly wide-ranging — we'll cover your background and profile, some technical depth across programming and ML, and we'll leave time at the end for your questions. The goal is really a dialogue, not an interrogation. We want to understand you and you want to understand us. Sound good?
+
+SARAH: Yes, sounds great.
+
+DR. VANCE: Brilliant. Let me give you a quick thirty-second sketch of what MKS does so you have some context. We're a consulting firm that works across verticals — primarily in three practice areas: predictive analytics, which covers things like fraud detection and churn modelling; personalisation, which is recommender systems and ranking; and unstructured data work — NLP, image and video, deep learning. We're engineers' engineers — software-agnostic, best tool for the job, no vendor religion. Our teams are structured to be both specialists and generalists, and we do everything from technology strategy through to platform development. We work with clients across financial services, retail, healthcare, you name it. So quite a broad mandate.
+
+SARAH: That sounds like a really interesting environment. The variety of verticals especially.
+
+DR. VANCE: It keeps things lively, that's for sure. Right, let's get into it. Sarah, could you give me a four-to-five minute walkthrough of your profile and professional journey? Where you've come from, where you are now, and what's drawn you towards data and AI work?
+
+SARAH: Sure. So I'm currently a final-year Computer Science student at Howard University in Washington, D.C. — I'm due to graduate in May 2026 with a GPA of 3.8. I have a minor in Media, Journalism and Film, which is a bit different, but I think it actually helps me communicate technical ideas to non-technical audiences. My core coursework has been in data structures, software development, linear algebra, and I've been building on that through external programmes — I did a CodePath Introduction to Software Engineering course in summer 2023. In terms of hands-on experience, I did a software development internship at Arup in 2023, working on digital workflows for engineering teams, using tools like Revit and Dynamo. Then last summer I was a Microsoft Explorer Intern — that programme pairs two interns together on a product team, so I got exposure to feature design, project planning, and stakeholder communication at a fairly senior product level for an intern. I've been programming mostly in Python and C++, and I've done some web work in HTML and CSS. I'm very interested in how AI and data can create real-world impact — that's what's driving me toward roles like this one.
+
+DR. VANCE: Good, thank you. The Explorer programme at Microsoft is a well-regarded one — it's deliberately cross-functional, isn't it, software and product together. So I want to probe slightly on orientation. If you had to characterise yourself — are you more data science, more engineering, or more of a strategy and product thinker? Or some blend? There's no wrong answer here.
+
+SARAH: Honestly, at this stage I think I'm most naturally drawn to the engineering side — I enjoy writing code, solving algorithmic problems. But I'm increasingly interested in the data science and ML side. The product exposure at Microsoft showed me how strategy and data connect, so I'd say I'm engineering-first with genuine curiosity pulling me toward DS.
+
+DR. VANCE: That's an honest and sensible answer. Engineering foundations are never wasted in data science. Right, let me move into some technical questions. In Python — and you've listed Python as your primary language — can you tell me the difference between a class method and a static method? When would you choose one over the other?
+
+SARAH: So... a static method is one that doesn't take any implicit first argument — it doesn't receive self or cls. You define it with @staticmethod and it basically behaves like a regular function that just lives in the class namespace for organisational reasons. A class method takes cls as its first argument — it receives the class itself rather than an instance. You'd use a class method when you need access to the class, for example to create alternative constructors or when you need to know which subclass is being called. A static method you'd use when the logic is related to the class but doesn't actually need to touch the class or any instance — just grouping logic meaningfully.
+
+DR. VANCE: That's a clean explanation. The alternative constructor use case for class methods is a good one — it comes up in practice more than people expect. Now, on testing — do you write unit tests as part of your development workflow? And if so, what's your preferred testing package in Python?
+
+SARAH: I've been introduced to unit testing through my coursework and the CodePath programme — we covered the importance of it conceptually. In terms of actually writing them, I've done some with Python's built-in unittest module. I haven't yet used pytest extensively, though I know it's the industry standard and it's something I've been reading about more recently.
+
+DR. VANCE: Fair enough. Unittest is where most people start. Pytest's fixture system and parameterisation are where it really earns its keep — something to dig into. Let me ask you about GenAI in software development. You're at a university that's navigating all this right now. Where do you think GenAI is most genuinely helpful in a software development workflow, and what are the risks?
+
+SARAH: In terms of helpfulness — I think it's genuinely useful for boilerplate code, for getting unstuck quickly, and for documentation. When you're learning something new, being able to ask a coding assistant and get a working example is a real productivity boost. For risks — I'd say the main ones are over-reliance and hallucinations. If you use it without understanding what it's generating, you can introduce bugs you don't know are there. And there's a risk that if you're a junior developer like me, you miss out on actually learning the underlying concepts if you outsource everything to a model. I try to use it as a starting point rather than a final answer.
+
+DR. VANCE: The learning-short-circuit risk is a real one, and not enough people mention it. Good. Let me shift to some technology-specific questions based on your CV. You've listed Git — how are you using it day-to-day? What's your typical branching workflow?
+
+SARAH: I use Git for all my project work — creating branches per feature, committing with meaningful messages, using pull requests for review. In my internships, at Arup especially, we worked on a shared repository and I had to be careful about merging conflicts. I'm comfortable with the main commands — branch, merge, rebase in basic form, pull requests. I haven't worked extensively with advanced things like rebasing complex histories.
+
+DR. VANCE: That's fine for where you are. You've also listed Google Cloud Shell. What did you actually use that for?
+
+SARAH: That was primarily through coursework — we used it for a Linux lab course, running command-line exercises and basic shell scripting. And then at Arup there was some cloud environment setup involved. So it's more foundational exposure than deep expertise.
+
+DR. VANCE: Understood. Let's do an ML scenario. Imagine you're handed a fraud detection dataset — 300,000 rows, about 1% of them are fraudulent transactions. The features are 300-dimensional, a mix of continuous and categorical variables. Walk me through how you'd approach building a model. What are the first things you'd think about?
+
+SARAH: Okay... so the first thing that jumps out is the class imbalance — 1% fraud means if you just predict everything as legitimate, you'd be 99% accurate and completely useless. So I'd need to address that, probably through resampling — oversampling the minority class with something like SMOTE, or undersampling the majority. Then I'd do exploratory data analysis to understand the data — distributions, missing values, correlations. For the mixed features, I'd need to encode the categoricals. With 300 dimensions, feature selection would matter quite a bit — there might be a lot of noise. I'd probably start with something interpretable like logistic regression as a baseline, then move to a gradient boosted model or random forest. And for evaluation I definitely wouldn't use accuracy — I'd look at precision, recall, maybe F1 or AUC-ROC.
+
+DR. VANCE: Good instincts. Mentioning SMOTE and the imbalance problem immediately is the right move. The 300-dimensional feature space — how would you think about reducing that?
+
+SARAH: I'd probably look at feature importance from the tree-based models, and maybe PCA for the continuous features. Though I know PCA loses interpretability which can be a problem in fraud contexts where you might need to explain decisions.
+
+DR. VANCE: Right — interpretability is a real constraint in fraud, you can't always hide behind a black box. Good. Let me show you a SQL problem. Imagine you have a table with two columns — a product ID and a keyword tag, where each product can have multiple rows with different tags. Someone has written a query that produces a pivot table with one row per product and separate binary columns for each keyword — essentially one-hot encoding the tags in SQL. What does that accomplish and why would someone do it?
+
+SARAH: So it's transforming a long-format table into a wide-format one — instead of multiple rows per product, you get one row per product with indicator columns. The reason you'd do it is to make the data ready for a machine learning model or for analytical reporting where you need each observation as a single flat row. Most ML algorithms need that wide format rather than the relational long format.
+
+DR. VANCE: Exactly right. The key insight is that it's a data preparation step for modelling. Now — evaluation metrics. If you had a business stakeholder who said "I want high precision and high recall," how do you handle that tension?
+
+SARAH: They do pull in opposite directions — if you lower the classification threshold, you catch more fraud but also flag more legitimate transactions as false positives, so precision drops. If you raise it, precision goes up but you miss more actual fraud. I'd probably talk to the stakeholder about what the cost of each type of error is — a missed fraud might be more costly than a false positive, or vice versa depending on the business. The F1 score balances them, or you could use something like the F-beta score to weight one more than the other.
+
+DR. VANCE: Smart. Bringing in the cost framing is the right approach. Let me ask about model architecture. For a binary classification problem like this, if you were comparing random forest versus XGBoost — what hyperparameters would you focus on for each, and how would you describe the tuning difficulty?
+
+SARAH: For random forest, I'd focus on the number of trees, max depth, and min samples per leaf. Random forests are generally more forgiving — they don't tend to overfit badly as you add more trees, and the hyperparameters are relatively intuitive. XGBoost is more powerful but harder to tune — learning rate interacts with the number of boosting rounds, and you also have the regularisation parameters. I think XGBoost needs more careful tuning but when it's tuned well, it tends to outperform random forests on tabular data.
+
+DR. VANCE: That's a good characterisation. One thing worth noting is that more trees in a random forest will always reduce variance — it's not infinite computation, but there's no overfitting risk from adding trees. XGBoost you're right — the learning rate and n_estimators relationship is where people trip up most. On explainability — how important do you think model interpretability is, and how would you approach it?
+
+SARAH: I think it depends a lot on the use case. In fraud detection, as I mentioned, you often need to justify a decision — why was this transaction flagged. So explainability is very important there. I'm aware of SHAP values as an approach — they show the contribution of each feature to a specific prediction. I've read about them more than I've implemented them, but I understand the concept of explaining individual predictions rather than just overall model behaviour.
+
+DR. VANCE: SHAP is the right answer to reach for. It's become essentially the industry standard for post-hoc explainability on tabular models. Let me ask about GenAI in production. Have you had any project or academic experience with GenAI components in a real or near-real context?
+
+SARAH: Not in a production sense, no. I've used tools like GitHub Copilot and ChatGPT in my studies and projects. For the STEM website I built during the hackathon, I used some AI assistance for design decisions. I'm very interested in building in this space but I'd be honest that I don't have production GenAI deployment experience yet.
+
+DR. VANCE: That's completely fine for where you are in your career — it's good that you're honest about it rather than overclaiming. Right, we're nearly through the formal section. Before I get to next steps — do you have questions for me?
+
+SARAH: Yes, actually. I'd love to understand what the typical profile of someone starting at MKS looks like, and what the onboarding or mentorship structure is for more junior team members?
+
+DR. VANCE: Good question. We bring in a range of levels — some of our best contributors started right out of university. We pair junior people with more senior data scientists and engineers from day one. We don't throw people into the deep end alone. Structured mentorship, code review culture, and you'll be in client-facing work fairly quickly — under supervision initially, but we find that accelerates growth dramatically. What else?
+
+SARAH: What does a typical project lifecycle look like — from problem definition through to delivery?
+
+DR. VANCE: It varies by engagement type. For a predictive analytics project it might be eight to twelve weeks — discovery, data assessment, modelling sprints, then productionisation work. For a platform engagement it can be six months or more. You'd likely start contributing to the modelling phase early and build toward leading workstreams over time. Good questions. Right, on next steps — we'll review feedback from today and from any other conversations you've had with the team, and we aim to get back to candidates within about a week. We'll reach out via email to the address we have on file. If you have any follow-up questions in the meantime, feel free to reach out.
+
+SARAH: That's really helpful, thank you so much.
+
+DR. VANCE: Thank you, Sarah. You've given thoughtful answers and I appreciate the honesty about where your experience is and where it's growing. Best of luck with the graduation in May. Take care.
+
+SARAH: Thank you, Marcus. It was a pleasure.
+
+---
+[END OF TRANSCRIPT]

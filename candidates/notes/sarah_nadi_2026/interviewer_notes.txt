@@ -1,0 +1,29 @@
+[MKS Consulting — Interviewer Notes]
+Candidate: Sarah Nadi
+Interviewer: Dr. Marcus Vance
+Date: 8 May 2026
+
+--- SCORES (1 = poor  ·  3 = acceptable  ·  5 = excellent) ---
+Technical depth:    3/5
+Communication:      3/5
+Problem solving:    2/5
+Culture fit:        2/5
+GenAI readiness:    3/5
+
+--- RECOMMENDATION ---
+[ ] Proceed to next round
+[ ] Hold for consideration
+[x] Do not proceed
+
+--- NOTES ---
+went in with high expectations given the NYUAD profile and LLM evaluation research — came out disappointed
+LLM eval frameworks, API usability research — genuinely interesting on paper. didn't translate in the room.
+fraud scenario — retreated into academic framing. talked about research methodology not problem solving. couldn't operationalise.
+OHE task — understood it but qualified everything with "in my research context we would..." — consulting needs decisiveness
+production gap is not a gap, it's an absence. nothing shipped, nothing deployed, no client delivery experience.
+culture fit concern — academia and consulting are different disciplines. didn't seem to grasp the pace difference.
+communication adequate but hedged constantly. every answer came with caveats and literature references.
+genai: LLM evaluation is her research area — that part was good. but research familiarity ≠ engineering capability.
+the non-standard background was always going to be a risk. on balance it didn't pay off here.
+production gaps too substantial. consulting requires someone who can deliver under client pressure. not there.
+clear no. interesting profile for an academic collaboration or advisory board — not for this role.

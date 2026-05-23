@@ -1,0 +1,23 @@
+{
+  "backend": [
+    "python", "java", "go", "rust", "node", "nodejs", "fastapi", "django", "flask",
+    "api", "rest", "graphql", "grpc", "microservices", "backend"
+  ],
+  "data": [
+    "sql", "postgresql", "mysql", "pandas", "spark", "etl", "warehouse", "dbt",
+    "analytics", "machine learning", "ml", "data"
+  ],
+  "devops": [
+    "docker", "kubernetes", "k8s", "aws", "gcp", "azure", "ci/cd", "terraform",
+    "helm", "observability", "prometheus", "grafana"
+  ],
+  "quality": [
+    "testing", "pytest", "unittest", "tdd", "integration test", "quality", "lint"
+  ],
+  "collaboration": [
+    "git", "github", "code review", "agile", "scrum", "documentation", "mentoring"
+  ],
+  "frontend": [
+    "react", "vue", "typescript", "javascript", "frontend", "css", "html"
+  ]
+}

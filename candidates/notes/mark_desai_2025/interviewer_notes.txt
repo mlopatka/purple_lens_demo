@@ -1,0 +1,28 @@
+[MKS Consulting — Interviewer Notes]
+Candidate: Mark Desai
+Interviewer: Dr. Marcus Vance
+Date: 8 May 2026
+
+--- SCORES (1 = poor  ·  3 = acceptable  ·  5 = excellent) ---
+Technical depth:    4/5
+Communication:      3/5
+Problem solving:    3/5
+Culture fit:        3/5
+GenAI readiness:    4/5
+
+--- RECOMMENDATION ---
+[x] Proceed to next round
+[ ] Hold for consideration
+[ ] Do not proceed
+
+--- NOTES ---
+GCP certified, prod RAG, GPT-4 integrations at Valtech — credentials check out
+langchain experience is real but surface-level probing only — need to go deeper next round
+specifically: agent orchestration, memory management, retrieval strategies — didn't get to any of it
+technically competent across the board. nothing wrong. nothing that jumped out either.
+fraud scenario fine — correct approach, methodical. lacked the spark of someone who's done it before
+communication adequate. answers complete but a bit flat. not someone who lights up the room.
+culture fit unclear — hard to read. professional but guarded.
+genai section was the strongest part — clearly where he lives. good instincts on risk/hallucination mitigation
+overall impression: solid, qualified, but neutral. need the langchain deep dive to form a real view.
+flag for technical panel: probe agent patterns, tool use, RAG evaluation frameworks specifically.

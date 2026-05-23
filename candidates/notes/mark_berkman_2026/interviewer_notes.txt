@@ -1,0 +1,27 @@
+[MKS Consulting — Interviewer Notes]
+Candidate: Mark Berkman
+Interviewer: Dr. Marcus Vance
+Date: 8 May 2026
+
+--- SCORES (1 = poor  ·  3 = acceptable  ·  5 = excellent) ---
+Technical depth:    4/5
+Communication:      5/5
+Problem solving:    4/5
+Culture fit:        4/5
+GenAI readiness:    3/5
+
+--- RECOMMENDATION ---
+[x] Proceed to next round
+[ ] Hold for consideration
+[ ] Do not proceed
+
+--- NOTES ---
+PhD applied micro, Brattle Group — serious quant credentials. GBM, regression, causal inference all solid
+articulate. very articulate. one of the clearest communicators we've seen. expert witness background shows
+picked up class imbalance + precision/recall trade-off fast — framed it in business cost terms without prompting
+OHE pivot — got the concept immediately, linked it to dummy encoding in econometrics. good sign re: learning curve
+python is the gap. R user, SAS background. no sklearn, no pytorch, nothing shipped in python. needs ramp time
+asked good questions about team structure and mentorship. self-aware about the transition he's making
+XGB vs RF — conceptually right but light on hyperparameter specifics. honest about it.
+genai — used it for doc review and research synthesis at Brattle. not an engineer. but curious and sharp.
+strong candidate. python weakness is real but this person will close that gap. worth investing in.
