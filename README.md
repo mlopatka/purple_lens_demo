@@ -43,11 +43,11 @@ purple_lens_demo/
 
 ## Installation
 
-### 1. Clone and enter the project folder
+### 1. Clone the project folder
 
 ```bash
 git clone <your-repo-url>
-cd purple_lens_demo
+# The cloned folder IS the project root — no further cd needed
 ```
 
 ### 2. Create and activate a virtual environment
@@ -134,7 +134,6 @@ Remove the `_comment` placeholder key before running.
 ## Running the notebook
 
 ```bash
-cd purple_lens_demo
 source .venv/bin/activate
 jupyter notebook demo_pipeline.ipynb
 ```
