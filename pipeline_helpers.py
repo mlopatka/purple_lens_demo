@@ -17,11 +17,10 @@ Sections
   STEP 4   – Interview transcript ingestion & combination
   STEP 4c  – Interviewer notes ingestion & structured score parsing
   STEP 5   – Combined candidate scoring (CV + interview + notes vs JD)
-  STEP 6   – Keyword heatmap & group bar-chart visualisations
-  STEP 7   – Candidate narrative reports (LLM with plain-text fallback)
-  STEP 8   – Pronoun anonymisation (pure regex, gender-neutral substitution)
-  STEP 9   – Name anonymisation (pure regex, manual dictionary)
-  STEP 10  – Adjective & score distribution histograms
+  STEP 6   – Pronoun anonymisation (pure regex, gender-neutral substitution)
+  STEP 7   – Name anonymisation (pure regex, manual dictionary)
+  STEP 8   – Adjective & score distribution histograms
+  STEP 9   – Suitability score distribution (LLM summaries)
 
 Dependencies (see requirements.txt):
     pymupdf, python-docx, openai, matplotlib, scikit-learn, nltk
@@ -31,7 +30,7 @@ from __future__ import annotations
 import json
 import os
 import re
-from collections import Counter
+from collections import Counter, defaultdict
 from pathlib import Path
 from typing import Any
 
@@ -873,7 +872,7 @@ def anonymize_pronouns_for_candidates(
 
 
 # ══════════════════════════════════════════════════════════════════
-# STEP 9 – Name anonymisation  (pure regex + manual dictionary)
+# STEP 7 – Name anonymisation  (pure regex + manual dictionary)
 # ══════════════════════════════════════════════════════════════════
 
 def load_name_dictionary(path: str | Path) -> dict[str, str]:
@@ -1088,6 +1087,120 @@ def plot_score_histogram(
     plt.xticks(rotation=30, ha="right")
     plt.tight_layout()
     plt.show()
+
+
+# ── Palette shared with candidates_visualizer (Female=orange, Male=blue) ──────
+_GENDER_COLORS: dict[str, str] = {"Female": "#DD8452", "Male": "#4C72B0"}
+
+
+def plot_evaluator_adjectives_by_group(
+    candidates: list[dict],
+    top_n: int = 25,
+    figsize: tuple[int, int] = (11, 14),
+) -> None:
+    """
+    SHAP-style beeswarm of adjective usage in evaluator-authored text
+    (interviewer_notes_text + score_rationale) per candidate.
+
+    Each row is one adjective, sorted by mean frequency (highest at top).
+    Each dot is one candidate, coloured by gender, x-positioned by raw count.
+    Candidates sharing the same count on a row are spread vertically so dots
+    do not overlap. Group means are shown as diamond markers.
+    """
+    # ── 1. Per-candidate adjective counts ─────────────────────────────────────
+    adj_counts: list[Counter] = []
+    genders: list[str] = []
+    for cand in candidates:
+        text = (
+            (cand.get("interviewer_notes_text") or "")
+            + " "
+            + (cand.get("score_rationale") or "")
+        )
+        adj_counts.append(Counter(extract_adjectives(text)))
+        genders.append(cand.get("gender", "unknown").capitalize())
+
+    # ── 2. Select top-N adjectives by total count, highest at top ─────────────
+    combined: Counter = Counter()
+    for ctr in adj_counts:
+        combined.update(ctr)
+    top_terms = [t for t, _ in combined.most_common(top_n)][::-1]
+
+    if not top_terms:
+        print("No adjectives found in evaluator text fields.")
+        return
+
+    n_cands = len(candidates)
+    matrix = np.array(
+        [[adj_counts[j].get(term, 0) for j in range(n_cands)] for term in top_terms],
+        dtype=float,
+    )
+
+    # ── 3. Beeswarm: vertical offsets for overlapping dots on the same row ────
+    def _beeswarm_offsets(row_vals: np.ndarray, step: float = 0.09) -> np.ndarray:
+        offsets = np.zeros(len(row_vals))
+        buckets: dict[int, list[int]] = defaultdict(list)
+        for i, v in enumerate(row_vals):
+            buckets[int(round(v))].append(i)
+        for indices in buckets.values():
+            n = len(indices)
+            ys = np.linspace(-(n - 1) / 2 * step, (n - 1) / 2 * step, n)
+            for idx, y in zip(indices, ys):
+                offsets[idx] = y
+        return offsets
+
+    # ── 4. Draw ───────────────────────────────────────────────────────────────
+    fig, ax = plt.subplots(figsize=figsize)
+    colour_map = {"Female": "#DD8452", "Male": "#4C72B0"}
+
+    for row_idx, term in enumerate(top_terms):
+        row_vals = matrix[row_idx]
+        offsets = _beeswarm_offsets(row_vals)
+        for val, offset, gender in zip(row_vals, offsets, genders):
+            ax.scatter(
+                val, row_idx + offset,
+                color=colour_map.get(gender, "#999999"),
+                s=55, alpha=0.85, linewidths=0.4, edgecolors="white", zorder=3,
+            )
+
+        # Group mean diamonds
+        for gender, colour in colour_map.items():
+            indices = [i for i, g in enumerate(genders) if g == gender]
+            if indices:
+                mean_val = matrix[row_idx, indices].mean()
+                ax.scatter(
+                    mean_val, row_idx,
+                    marker="D", color=colour, s=30,
+                    edgecolors="white", linewidths=0.6,
+                    alpha=1.0, zorder=4,
+                )
+
+    # ── 5. Cosmetics ──────────────────────────────────────────────────────────
+    ax.set_yticks(range(len(top_terms)))
+    ax.set_yticklabels(top_terms, fontsize=9)
+    ax.set_xlabel("Adjective count in evaluator text (per candidate)", fontsize=11)
+    ax.set_title(
+        f"Top {top_n} Adjectives in Evaluator Language  ·  Beeswarm by Gender\n"
+        "(interviewer notes + score rationale only)",
+        fontsize=13, fontweight="bold",
+    )
+    ax.spines[["top", "right"]].set_visible(False)
+    ax.xaxis.grid(True, linestyle="--", alpha=0.4)
+    ax.set_axisbelow(True)
+    ax.set_ylim(-0.8, len(top_terms) - 0.2)
+
+    dot_handles = [
+        plt.scatter([], [], color=col, s=55, alpha=0.85, label=f"{g} (individual)")
+        for g, col in colour_map.items()
+    ]
+    diamond_handle = plt.scatter(
+        [], [], marker="D", color="#555555", s=30, label="group mean"
+    )
+    ax.legend(handles=dot_handles + [diamond_handle], fontsize=9,
+              framealpha=0.8, loc="lower right")
+
+    plt.tight_layout()
+    plt.show()
+    plt.close(fig)
 
 
 # ══════════════════════════════════════════════════════════════════

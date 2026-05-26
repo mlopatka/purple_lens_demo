@@ -152,10 +152,10 @@ Run cells from top to bottom. Each cell is labelled and delegates all logic to `
 | 4b | Score checkpoint 2 | Blended fit histogram — CV + interview |
 | 4c | Interviewer notes | Parses structured scores from `candidates/notes/` |
 | 5 | Final scoring | Blends all three sources; prints ranked leaderboard |
-| 8 | Pronoun anonymisation | Replaces gendered pronouns with neutral equivalents |
-| 9 | Name anonymisation | Replaces listed names using `data/name_dict.json` |
-| 10 | Adjective histogram | Top-N adjective frequency across all candidate texts |
-| 11 | Suitability scores | Plots LLM holistic suitability scores by gender group |
+| 6 | Pronoun anonymisation | Replaces gendered pronouns with neutral equivalents |
+| 7 | Name anonymisation | Replaces listed names using `data/name_dict.json` |
+| 8 | Adjective histogram | Top-N adjective frequency across all candidate texts |
+| 9 | Suitability scores | Plots LLM holistic suitability scores by gender group |
 
 Intermediate results are saved to `output/<candidate_id>.json` after each step.
 

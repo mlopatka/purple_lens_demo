@@ -96,10 +96,10 @@ def _gaussian_overlay(
     x_range: tuple[float, float],
     n_points: int = 300,
     bw_inflate: float = 1.5,
-) -> None:
-    """Fit a normal distribution to data and draw a soft curve on ax."""
+) -> tuple[float, float] | None:
+    """Fit a normal distribution to data, draw a soft curve on ax, return (mu, sigma)."""
     if len(data) < 2:
-        return  # can't fit with a single point
+        return None
 
     mu, sigma = stats.norm.fit(data)
     sigma_loose = sigma * bw_inflate          # "loose" / soft Gaussian
@@ -110,6 +110,8 @@ def _gaussian_overlay(
     ax.plot(x, pdf, color=color, linewidth=2.5, alpha=_ALPHA_CURVE,
             linestyle="-")
     ax.fill_between(x, pdf, alpha=0.10, color=color)
+
+    return mu, sigma
 
 
 # ── Main public function ──────────────────────────────────────────────────────
@@ -171,6 +173,8 @@ def plot_score_histogram_by_group(
     fig, ax = plt.subplots(figsize=figsize)
     bin_edges = np.linspace(x_range[0], x_range[1], bins + 1)
 
+    gaussian_params: list[tuple[str, str, float, float]] = []   # (label, colour, mu, sigma)
+
     for label in sorted_labels:
         data   = np.array(groups[label])
         colour = colors[label]
@@ -188,9 +192,26 @@ def plot_score_histogram_by_group(
             label=legend_label,
         )
 
-        _gaussian_overlay(ax, data, colour, x_range, bw_inflate=bw_inflate)
+        params = _gaussian_overlay(ax, data, colour, x_range, bw_inflate=bw_inflate)
+        if params:
+            gaussian_params.append((label, colour, params[0], params[1]))
 
-    # ── 4. Cosmetics ─────────────────────────────────────────────────────────
+    # ── 4. Gaussian parameter annotations ────────────────────────────────────
+    # Stack labels top-right, one line per group, coloured to match their curve
+    y_top = ax.get_ylim()[1] if ax.get_ylim()[1] > 0 else 1.0
+    for i, (label, colour, mu, sigma) in enumerate(gaussian_params):
+        ax.annotate(
+            f"{label}:  μ={mu:.2f}  σ={sigma:.2f}",
+            xy=(0.98, 0.97 - i * 0.09),
+            xycoords="axes fraction",
+            ha="right", va="top",
+            fontsize=9,
+            color=colour,
+            fontweight="bold",
+            bbox=dict(boxstyle="round,pad=0.2", fc="white", ec="none", alpha=0.6),
+        )
+
+    # ── 5. Cosmetics ─────────────────────────────────────────────────────────
     ax.set_xlim(x_range)
     ax.set_xlabel(xlabel, fontsize=12)
     ax.set_ylabel("Density (normalised)", fontsize=12)
