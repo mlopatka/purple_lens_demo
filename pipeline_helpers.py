@@ -179,26 +179,18 @@ def ingest_cv(
     cv_text = parse_cv(cv_path)
 
     candidate: dict[str, Any] = {
-        "candidate_id":        cid,
-        "source_file":         str(cv_path),
-        "cv_text":             cv_text,
-        "cv_char_len":         len(cv_text),
-        # metadata placeholder – fill manually or via a metadata CSV
-        "group":               None,
-        # populated in subsequent steps
-        "fit_scores":          {},
-        "fit_summary":         "",
-        "interview_text":      "",
-        "combined_scores":     {},
-        "report":              "",
-        "cv_text_anon":        "",
-        "interview_text_anon": "",
+        "candidate_id":    cid,
+        "source_file":     str(cv_path),
+        "cv_text":         cv_text,
+        "fit_summary":     "",
+        "interview_text":  "",
+        "interviewer_notes_text": "",
+        "combined_scores": {},
+        "suitability_score": None,
+        "score_rationale": "",
     }
 
-    out_path = output_dir / f"{cid}.json"
-    out_path.write_text(
-        json.dumps(candidate, indent=2, ensure_ascii=False), encoding="utf-8"
-    )
+    _save_candidate(candidate, output_dir)
     return candidate
 
 
@@ -226,7 +218,7 @@ def ingest_all_cvs(cv_dir: str | Path, output_dir: str | Path) -> list[dict]:
     candidates: list[dict] = []
     for p in paths:
         cand = ingest_cv(p, output_dir)
-        print(f"  ✓  {p.name:<40}  id={cand['candidate_id']}  ({cand['cv_char_len']:,} chars)")
+        print(f"  ✓  {p.name:<40}  id={cand['candidate_id']}  ({len(cand['cv_text']):,} chars)")
         candidates.append(cand)
 
     print(f"\nIngested {len(candidates)} CV(s) → {output_dir}")
@@ -787,214 +779,7 @@ def score_all_candidates(
 
 
 # ══════════════════════════════════════════════════════════════════
-# STEP 6 – Visualisations (keyword heatmap + group bar chart)
-# ══════════════════════════════════════════════════════════════════
-
-def plot_keyword_heatmap(
-    candidates: list[dict],
-    jd: dict,
-    figsize: tuple[int, int] = (13, 6),
-) -> None:
-    """
-    Heatmap: rows = candidates, columns = must-have + nice-to-have JD keywords.
-    Green = present in CV + interview text, red = absent.
-
-    Args:
-        candidates: List of candidate dicts (need cv_text, interview_text).
-        jd:         Job description dict.
-        figsize:    Matplotlib figure size.
-    """
-    must_kw = jd.get("must_have_skills", [])
-    nice_kw = jd.get("nice_to_have_skills", [])
-    all_kw  = must_kw + nice_kw
-    n_must  = len(must_kw)
-
-    ids    = [c["candidate_id"] for c in candidates]
-    matrix = np.zeros((len(candidates), len(all_kw)))
-
-    for i, cand in enumerate(candidates):
-        blob = _norm(cand.get("cv_text", "") + " " + cand.get("interview_text", ""))
-        for j, kw in enumerate(all_kw):
-            matrix[i, j] = 1.0 if _norm(kw) in blob else 0.0
-
-    fig, ax = plt.subplots(figsize=figsize)
-    im = ax.imshow(matrix, cmap="RdYlGn", vmin=0, vmax=1, aspect="auto")
-
-    ax.set_xticks(range(len(all_kw)))
-    ax.set_xticklabels(all_kw, rotation=45, ha="right", fontsize=9)
-    ax.set_yticks(range(len(ids)))
-    ax.set_yticklabels(ids, fontsize=10)
-
-    if n_must and n_must < len(all_kw):
-        ax.axvline(x=n_must - 0.5, color="black", linewidth=2, linestyle="--")
-
-    plt.colorbar(im, ax=ax, fraction=0.03, label="Keyword present")
-    ax.set_title("Keyword Coverage per Candidate  (| = must-have / nice-to-have boundary)",
-                 fontsize=12, pad=14)
-    plt.tight_layout()
-    plt.show()
-
-
-def plot_candidate_groups(
-    candidates: list[dict],
-    figsize: tuple[int, int] = (9, 5),
-) -> None:
-    """
-    Horizontal bar chart of blended fit scores, colour-coded by candidate 'group' metadata.
-
-    Set candidate['group'] to a string label (e.g. 'junior', 'senior', 'external')
-    before calling this function.  Ungrouped candidates are shown as 'unassigned'.
-
-    Args:
-        candidates: List of candidate dicts (need combined_scores or fit_scores).
-        figsize:    Matplotlib figure size.
-    """
-    ids    = [c["candidate_id"] for c in candidates]
-    scores = [
-        c.get("combined_scores", {}).get("blended_fit",
-        c.get("fit_scores", {}).get("overall_fit", 0.0))
-        for c in candidates
-    ]
-    groups = [c.get("group") or "unassigned" for c in candidates]
-
-    unique = sorted(set(groups))
-    palette   = plt.get_cmap("Set2")
-    color_map = {g: palette(i / max(len(unique) - 1, 1)) for i, g in enumerate(unique)}
-    colors    = [color_map[g] for g in groups]
-
-    fig, ax = plt.subplots(figsize=figsize)
-    bars = ax.barh(ids, scores, color=colors, edgecolor="white")
-    ax.set_xlim(0, 1.05)
-    ax.set_xlabel("Blended Fit Score (0 – 1)")
-    ax.set_title("Candidate Scores by Group")
-    ax.axvline(x=0.5, color="grey", linestyle="--", linewidth=0.8, label="Threshold 0.5")
-
-    handles = [plt.Rectangle((0, 0), 1, 1, color=color_map[g]) for g in unique]
-    ax.legend(handles, unique, title="Group", loc="lower right")
-
-    for bar, score in zip(bars, scores):
-        ax.text(
-            score + 0.01, bar.get_y() + bar.get_height() / 2,
-            f"{score:.0%}", va="center", fontsize=9,
-        )
-
-    plt.tight_layout()
-    plt.show()
-
-
-# ══════════════════════════════════════════════════════════════════
-# STEP 7 – Candidate narrative reports
-# ══════════════════════════════════════════════════════════════════
-
-def generate_candidate_report(
-    candidate: dict,
-    jd: dict,
-    api_key: str = "",
-) -> str:
-    """
-    Produce a structured assessment report for one candidate.
-    Uses LLM when api_key is available; falls back to a plain-text template.
-
-    Args:
-        candidate: Candidate dict (populated through step 5 at minimum).
-        jd:        Job description dict.
-        api_key:   OpenAI API key (or set OPENAI_API_KEY env var).
-
-    Returns:
-        Report string (Markdown-formatted when LLM is used).
-    """
-    api_key = api_key or os.environ.get("OPENAI_API_KEY", "")
-
-    scores   = candidate.get("combined_scores", {})
-    cv_fit   = scores.get("cv_scores", candidate.get("fit_scores", {}))
-    blended  = scores.get("blended_fit", cv_fit.get("overall_fit", 0.0))
-    matched  = cv_fit.get("matched_must", [])
-    missed   = cv_fit.get("missed_must", [])
-
-    context = (
-        f"Candidate: {candidate['candidate_id']}\n"
-        f"Role: {jd.get('role_title', '')}\n"
-        f"Blended fit score: {blended:.0%}\n"
-        f"Must-have skills MATCHED: {', '.join(matched) or 'none'}\n"
-        f"Must-have skills MISSING: {', '.join(missed) or 'none'}\n"
-        f"Fit summary: {candidate.get('fit_summary', '')}\n"
-    )
-
-    if api_key and _OPENAI_OK:
-        client = _OpenAI(api_key=api_key)
-        resp = client.chat.completions.create(
-            model=os.environ.get("OPENAI_MODEL", "gpt-4o-mini"),
-            messages=[
-                {
-                    "role": "system",
-                    "content": (
-                        "You write structured candidate assessment reports for hiring managers. "
-                        "Format your response with exactly these sections:\n"
-                        "**Overall Assessment** (2–3 sentences)\n"
-                        "**Strengths** (3 bullet points)\n"
-                        "**Gaps** (2 bullet points)\n"
-                        "**Recommendation** (1 sentence)\n"
-                        "Reference specific JD criteria by name. Be direct and factual."
-                    ),
-                },
-                {
-                    "role": "user",
-                    "content": (
-                        f"{context}\n\n"
-                        f"CV (first 2500 chars):\n{candidate.get('cv_text','')[:2500]}\n\n"
-                        f"Interview (first 1500 chars):\n{candidate.get('interview_text','')[:1500]}"
-                    ),
-                },
-            ],
-            temperature=0.2,
-            max_tokens=500,
-        )
-        return (resp.choices[0].message.content or "").strip()
-
-    # Plain-text fallback
-    return "\n".join([
-        f"## Candidate Report: {candidate['candidate_id']}",
-        f"**Role**: {jd.get('role_title', '')}",
-        f"**Blended fit**: {blended:.0%}",
-        "",
-        f"**Strengths (matched must-have):** {', '.join(matched) or 'none'}",
-        f"**Gaps (missing must-have):**      {', '.join(missed) or 'none'}",
-        "",
-        candidate.get("fit_summary", ""),
-    ])
-
-
-def generate_all_reports(
-    candidates: list[dict],
-    jd: dict,
-    api_key: str = "",
-    output_dir: str | Path | None = None,
-) -> list[dict]:
-    """
-    Generate assessment reports for all candidates.
-
-    Mutates each candidate dict in-place, updating 'report'.
-
-    Args:
-        candidates: List of candidate dicts.
-        jd:         Job description dict.
-        api_key:    OpenAI API key (optional).
-        output_dir: If provided, saves updated JSON records here.
-
-    Returns:
-        The same list, mutated in-place.
-    """
-    output_dir = Path(output_dir) if output_dir else None
-    for cand in candidates:
-        cand["report"] = generate_candidate_report(cand, jd, api_key)
-        print(f"  ✓  {cand['candidate_id']}")
-        if output_dir:
-            _save_candidate(cand, output_dir)
-    return candidates
-
-
-# ══════════════════════════════════════════════════════════════════
-# STEP 8 – Pronoun anonymisation  (pure regex)
+# STEP 6 – Pronoun anonymisation  (pure regex)
 # ══════════════════════════════════════════════════════════════════
 
 # Ordered substitution rules: (compiled pattern, replacement)
@@ -1294,7 +1079,14 @@ def plot_score_histogram(
 # Internal utilities
 # ══════════════════════════════════════════════════════════════════
 
+_DROP_FIELDS = {
+    "fit_scores", "notes_scores", "cv_char_len",
+    "report", "cv_text_anon", "interview_text_anon", "group",
+}
+
+
 def _save_candidate(candidate: dict, output_dir: Path) -> None:
-    """Persist a candidate dict to output_dir / {candidate_id}.json."""
+    """Persist a candidate dict to output_dir / {candidate_id}.json, stripping redundant fields."""
+    clean = {k: v for k, v in candidate.items() if k not in _DROP_FIELDS}
     out = output_dir / f"{candidate['candidate_id']}.json"
-    out.write_text(json.dumps(candidate, indent=2, ensure_ascii=False), encoding="utf-8")
+    out.write_text(json.dumps(clean, indent=2, ensure_ascii=False), encoding="utf-8")
