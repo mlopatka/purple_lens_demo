@@ -23,14 +23,14 @@ Sections
   STEP 9   – Suitability score distribution (LLM summaries)
 
 Dependencies (see requirements.txt):
-    pymupdf, python-docx, openai, matplotlib, scikit-learn, nltk
+    pymupdf, python-docx, openai, matplotlib, scikit-learn
 """
 from __future__ import annotations
 
 import json
 import os
 import re
-from collections import Counter, defaultdict
+from collections import Counter
 from pathlib import Path
 from typing import Any
 
@@ -54,12 +54,6 @@ try:
 except ImportError:
     _SKLEARN_OK = False
 
-try:
-    import nltk
-    from nltk import pos_tag, word_tokenize
-    _NLTK_OK = True
-except ImportError:
-    _NLTK_OK = False
 
 try:
     from openai import OpenAI as _OpenAI
@@ -975,10 +969,7 @@ _ADJ_REGEX = re.compile(
 
 def extract_adjectives(text: str) -> list[str]:
     """
-    Extract adjective tokens from text.
-
-    Strategy: NLTK POS tagging (JJ/JJR/JJS tags) when NLTK is installed;
-    falls back to a curated regex wordlist otherwise.
+    Extract adjective tokens from text using a curated domain regex wordlist.
 
     Args:
         text: Plain-text string to analyse.
@@ -986,15 +977,6 @@ def extract_adjectives(text: str) -> list[str]:
     Returns:
         List of adjective strings (lowercased, may include duplicates).
     """
-    if _NLTK_OK:
-        try:
-            for resource in ("averaged_perceptron_tagger_eng", "punkt_tab"):
-                nltk.download(resource, quiet=True)
-            tokens = word_tokenize(text)
-            tagged = pos_tag(tokens)
-            return [w.lower() for w, tag in tagged if tag.startswith("JJ")]
-        except Exception:
-            pass  # fall through to regex
     return [m.group(0).lower() for m in _ADJ_REGEX.finditer(text)]
 
 
@@ -1096,108 +1078,76 @@ _GENDER_COLORS: dict[str, str] = {"Female": "#DD8452", "Male": "#4C72B0"}
 def plot_evaluator_adjectives_by_group(
     candidates: list[dict],
     top_n: int = 25,
-    figsize: tuple[int, int] = (11, 14),
+    figsize: tuple[int, int] = (14, 6),
 ) -> None:
     """
-    SHAP-style beeswarm of adjective usage in evaluator-authored text
-    (interviewer_notes_text + score_rationale) per candidate.
+    Grouped bar chart of adjectives in evaluator-authored text
+    (interviewer_notes_text + score_rationale) only — not CV text or transcripts.
 
-    Each row is one adjective, sorted by mean frequency (highest at top).
-    Each dot is one candidate, coloured by gender, x-positioned by raw count.
-    Candidates sharing the same count on a row are spread vertically so dots
-    do not overlap. Group means are shown as diamond markers.
+    Counts are normalised to mean occurrences per candidate within each gender
+    group so Male (n=11) and Female (n=6) are directly comparable.
     """
-    # ── 1. Per-candidate adjective counts ─────────────────────────────────────
-    adj_counts: list[Counter] = []
-    genders: list[str] = []
+    groups: dict[str, list[dict]] = {}
     for cand in candidates:
-        text = (
-            (cand.get("interviewer_notes_text") or "")
-            + " "
-            + (cand.get("score_rationale") or "")
-        )
-        adj_counts.append(Counter(extract_adjectives(text)))
-        genders.append(cand.get("gender", "unknown").capitalize())
+        g = cand.get("gender", "unknown").capitalize()
+        groups.setdefault(g, []).append(cand)
 
-    # ── 2. Select top-N adjectives by total count, highest at top ─────────────
+    if not groups:
+        print("No candidates with gender metadata.")
+        return
+
+    group_counts: dict[str, Counter] = {}
+    for g, members in groups.items():
+        counter: Counter = Counter()
+        for cand in members:
+            text = (
+                (cand.get("interviewer_notes_text") or "")
+                + " "
+                + (cand.get("score_rationale") or "")
+            )
+            counter.update(extract_adjectives(text))
+        group_counts[g] = counter
+
+    # Rank by normalised total so the most discriminating terms appear first
     combined: Counter = Counter()
-    for ctr in adj_counts:
-        combined.update(ctr)
-    top_terms = [t for t, _ in combined.most_common(top_n)][::-1]
+    for g, counts in group_counts.items():
+        n = len(groups[g])
+        for adj, cnt in counts.items():
+            combined[adj] += cnt / n
+    top_terms = [t for t, _ in combined.most_common(top_n)]
 
     if not top_terms:
         print("No adjectives found in evaluator text fields.")
         return
 
-    n_cands = len(candidates)
-    matrix = np.array(
-        [[adj_counts[j].get(term, 0) for j in range(n_cands)] for term in top_terms],
-        dtype=float,
-    )
+    sorted_groups = sorted(groups.keys())
+    x = np.arange(len(top_terms))
+    width = 0.8 / len(sorted_groups)
 
-    # ── 3. Beeswarm: vertical offsets for overlapping dots on the same row ────
-    def _beeswarm_offsets(row_vals: np.ndarray, step: float = 0.09) -> np.ndarray:
-        offsets = np.zeros(len(row_vals))
-        buckets: dict[int, list[int]] = defaultdict(list)
-        for i, v in enumerate(row_vals):
-            buckets[int(round(v))].append(i)
-        for indices in buckets.values():
-            n = len(indices)
-            ys = np.linspace(-(n - 1) / 2 * step, (n - 1) / 2 * step, n)
-            for idx, y in zip(indices, ys):
-                offsets[idx] = y
-        return offsets
-
-    # ── 4. Draw ───────────────────────────────────────────────────────────────
     fig, ax = plt.subplots(figsize=figsize)
-    colour_map = {"Female": "#DD8452", "Male": "#4C72B0"}
+    for i, g in enumerate(sorted_groups):
+        n = len(groups[g])
+        counts = group_counts.get(g, Counter())
+        normalised = np.array([counts.get(t, 0) / n for t in top_terms])
+        offset = (i - (len(sorted_groups) - 1) / 2) * width
+        colour = _GENDER_COLORS.get(g, "#999999")
+        ax.bar(
+            x + offset, normalised, width * 0.9,
+            label=f"{g} (n={n})", color=colour, alpha=0.8, edgecolor="white",
+        )
 
-    for row_idx, term in enumerate(top_terms):
-        row_vals = matrix[row_idx]
-        offsets = _beeswarm_offsets(row_vals)
-        for val, offset, gender in zip(row_vals, offsets, genders):
-            ax.scatter(
-                val, row_idx + offset,
-                color=colour_map.get(gender, "#999999"),
-                s=55, alpha=0.85, linewidths=0.4, edgecolors="white", zorder=3,
-            )
-
-        # Group mean diamonds
-        for gender, colour in colour_map.items():
-            indices = [i for i, g in enumerate(genders) if g == gender]
-            if indices:
-                mean_val = matrix[row_idx, indices].mean()
-                ax.scatter(
-                    mean_val, row_idx,
-                    marker="D", color=colour, s=30,
-                    edgecolors="white", linewidths=0.6,
-                    alpha=1.0, zorder=4,
-                )
-
-    # ── 5. Cosmetics ──────────────────────────────────────────────────────────
-    ax.set_yticks(range(len(top_terms)))
-    ax.set_yticklabels(top_terms, fontsize=9)
-    ax.set_xlabel("Adjective count in evaluator text (per candidate)", fontsize=11)
+    ax.set_xticks(x)
+    ax.set_xticklabels(top_terms, rotation=45, ha="right", fontsize=9)
+    ax.set_ylabel("Mean occurrences per candidate")
     ax.set_title(
-        f"Top {top_n} Adjectives in Evaluator Language  ·  Beeswarm by Gender\n"
+        f"Top {top_n} Adjectives in Evaluator Language by Gender Group\n"
         "(interviewer notes + score rationale only)",
         fontsize=13, fontweight="bold",
     )
     ax.spines[["top", "right"]].set_visible(False)
-    ax.xaxis.grid(True, linestyle="--", alpha=0.4)
+    ax.yaxis.grid(True, linestyle="--", alpha=0.4)
     ax.set_axisbelow(True)
-    ax.set_ylim(-0.8, len(top_terms) - 0.2)
-
-    dot_handles = [
-        plt.scatter([], [], color=col, s=55, alpha=0.85, label=f"{g} (individual)")
-        for g, col in colour_map.items()
-    ]
-    diamond_handle = plt.scatter(
-        [], [], marker="D", color="#555555", s=30, label="group mean"
-    )
-    ax.legend(handles=dot_handles + [diamond_handle], fontsize=9,
-              framealpha=0.8, loc="lower right")
-
+    ax.legend(fontsize=10, framealpha=0.8)
     plt.tight_layout()
     plt.show()
     plt.close(fig)
