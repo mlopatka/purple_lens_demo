@@ -1,0 +1,26 @@
+{
+  "candidate_id": "david_desai_2025",
+  "role": "AI Engineer / Data Scientist",
+  "generated_at": "2026-05-26T02:27:23.904627+00:00",
+  "provider": "claude-sonnet-4-6",
+  "suitability_score": 0.42,
+  "score_rationale": "Desai has genuine applied GenAI experience — integrating DALL-E and GPT-4 into a production marketing platform at Valtech, building a GPT-4V pipeline for image metadata extraction, and working with LangChain and agentic architectures. His tech stack (Python, PyTorch, Azure, GCP, Databricks, PySpark) is directly relevant. However, he lacks deep NLP research background, fine-tuning experience, and the MSc/PhD qualification the JD expects.",
+  "executive_summary": "Desai is the strongest candidate in the David cohort, with real production LLM integration experience rather than just keyword familiarity. His work at Valtech demonstrates he can build end-to-end AI-powered pipelines with GPT-4 APIs, and his data engineering depth (Databricks, PySpark, CI/CD) is a solid foundation. The significant gaps are: no NLP research depth, no fine-tuning or transformer-level work, undergraduate-only education (NYU Stern business degree rather than CS), and limited evaluation methodology experience. He would need mentoring in NLP fundamentals and ML research practices to grow into the senior aspects of this role.",
+  "strengths": [
+    "Genuine production GPT-4 and DALL-E integration experience — built real systems, not just experimented",
+    "LangChain and agentic architecture experience directly aligns with modern GenAI engineering practice",
+    "Strong cloud data engineering foundation (Databricks, PySpark, Azure, GCP) relevant to MLOps and pipeline work"
+  ],
+  "concerns": [
+    "Business degree (NYU Stern) rather than CS/engineering — no formal grounding in ML theory or NLP research",
+    "No evidence of transformer-level work, fine-tuning, or model evaluation beyond API-level integration",
+    "RAG experience implied (LangChain/agentic work) but not explicitly described in project detail"
+  ],
+  "performance_inference": "Desai could deliver on applied GenAI integration tasks and data pipeline work immediately. He would likely underperform on research-oriented tasks (literature review, novel model design, rigorous evaluation) and on anything requiring deep NLP or ML theory. With 12 months of focused learning under a senior mentor he has a clear pathway to full role competency.",
+  "red_flags": [
+    "Short tenure at Valtech (less than 2 years) with a pattern of frequent role changes — 6 jobs in 6 years",
+    "Undergraduate degree from business school with no formal CS education is a meaningful gap for a research-adjacent role"
+  ],
+  "recommendation": "hold",
+  "interview_recommendation": true
+}

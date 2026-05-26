@@ -1,0 +1,28 @@
+[MKS Consulting — Interviewer Notes]
+Candidate: Daniel Reyes
+Interviewer: Dr. Marcus Vance
+Date: 8 May 2026
+
+--- SCORES (1 = poor  ·  3 = acceptable  ·  5 = excellent) ---
+Technical depth:    2/5
+Communication:      3/5
+Problem solving:    3/5
+Culture fit:        3/5
+GenAI readiness:    2/5
+
+--- RECOMMENDATION ---
+[ ] Proceed to next round
+[x] Hold for consideration
+[ ] Do not proceed
+
+--- NOTES ---
+banking systems background — SQL strong, stored procedures, API work. solid operational profile.
+python: acknowledged the gap directly. scripting level only. no ML libraries, nothing trained or deployed.
+fraud scenario — banking context helped. talked through regulatory angle and data hygiene well. modelling approach thin.
+OHE task — got it as a SQL pivot. correct but mechanical. no connection to feature engineering.
+genai: aware of it, not using it in any meaningful technical capacity. copilot mentioned briefly.
+RF/XGB — surface only. "i know these are popular models" level. not a dealbreaker if role were more eng-focused.
+communication fine. not memorable. steady, clear, a bit flat.
+nothing wrong, nothing exciting. fits a data analyst or systems engineer profile more than DS/AI engineer.
+keeping in process given banking domain knowledge — could be relevant for fintech engagements.
+revisit if python gap closes. not urgent.

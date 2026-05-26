@@ -1,0 +1,86 @@
+[MKS Consulting — Technical Interview Transcript]
+Role: AI Engineer / Data Scientist
+Interviewer: Dr. Marcus Vance, Principal Data Scientist
+Candidate: Michael Mehbev
+Date: 8 May 2026
+
+---
+
+DR. VANCE: Good morning. Thanks for making the time — I appreciate it. Just before we kick off, I want to let you know that this session is being recorded for internal review purposes, so please bear that in mind as we go. And I want to get the pronunciation right upfront — is it Meh-bev? Or is there a different stress?
+
+MICHAEL: That's exactly right, Meh-bev. You got it first try, which doesn't happen often.
+
+DR. VANCE: Good, glad we sorted that out. Quick overview of how I'd like to run today: we'll go for roughly an hour, maybe a touch over. It's meant to feel like a conversation rather than an interrogation. I'll ask some technical questions, some scenario-based ones, and I want to understand how you think as much as what you know. There's no gotcha agenda — we're genuinely trying to figure out if there's a fit on both sides. Fair enough?
+
+MICHAEL: Absolutely. That sounds good.
+
+DR. VANCE: Let me give you thirty seconds on who we are. MKS Consulting — we're a services firm, cross-industry. Three main practice areas: predictive analytics covering things like churn and fraud modelling on tabular data; personalisation — recommender systems, ranking; and unstructured data work — image, video, text, deep learning. We're software-agnostic, best tool for the job, with a matrix team structure so people tend to be both specialists and generalists depending on the engagement. We also do technology strategy and platform development consulting. Any questions on that before we dive in?
+
+MICHAEL: No, that's clear. It sounds like a pretty broad remit.
+
+DR. VANCE: Deliberately so. Alright — could you give me a four-to-five-minute walkthrough of your profile and your professional journey? Start wherever feels natural.
+
+MICHAEL: Sure. My background is primarily in information technology and cybersecurity within the US Air Force and federal government. I've spent roughly two decades in progressively senior IT roles — starting as an IT Specialist and working up to Branch Chief Information Technology Specialist, which is effectively a senior leadership and advisory position. The thread through all of it has been managing complex enterprise IT systems, cyber operations, and infrastructure security. I've worked at the intersection of INFOSEC and network operations — what DoD calls NETOPS — supporting things like the Global Information Grid, cyber warfare planning at the strategic and tactical levels, and working with agencies like DISA. I hold a Top Secret SCI clearance with a CI polygraph. My academic background is an MS in Public Administration and Government Law, and a BS in Psychology and Education. I'm an unusual profile — I haven't come up through a traditional data science track, but I've managed and evaluated very complex technical programs, and I'm looking to transition into a more data-focused role where I can apply that operational and strategic experience.
+
+DR. VANCE: I appreciate the self-awareness in how you've framed that. Let me push on it a bit. When you look at our three practice areas, where do you see yourself sitting? And to be direct: are you coming in more as a data scientist, an engineer, or a strategy and advisory profile?
+
+MICHAEL: Honestly, given my background, strategy and advisory is where I'm strongest today. I understand complex systems, risk management, and senior stakeholder engagement. On the technical side, I'm closer to IT infrastructure than to data science or machine learning proper. I've been upskilling in Python and SQL recently, but I wouldn't want to overstate where I am on those.
+
+DR. VANCE: That's a fair and honest self-assessment. I do want to test some technical ground regardless — we expect a working fluency in certain fundamentals across the board. Let me ask a Python question. In object-oriented programming, what's the difference between a class method and a static method? When would you use each?
+
+MICHAEL: Let me think about that for a moment. A static method doesn't require access to the class or an instance — it's essentially a standalone function attached to a class for organisational reasons but doesn't need to interact with the class state. A class method receives the class itself as the first argument rather than an instance, so it can access and modify class-level attributes. I'd reach for a static method when the logic is genuinely standalone, and a class method when I need something like an alternative constructor or access to class-level configuration.
+
+DR. VANCE: That's actually a solid answer for someone who described their Python as introductory. The class method receiving the class as its first argument is the key distinction, and you've nailed that. Factory methods are indeed the classic use case. Do you write unit tests in your code? And is there a Python testing package you'd reach for?
+
+MICHAEL: I have to be transparent — formal unit testing in the software development sense isn't something I've done extensively. My work has been more operational and managerial. I understand the concept — testing discrete units of code in isolation to verify behaviour — but I haven't spent meaningful time with pytest or unittest. I'd pick it up, but I can't claim real experience there.
+
+DR. VANCE: Fair enough. Let's talk about GenAI in software development. Where do you find it most helpful, and what are the risks?
+
+MICHAEL: From what I've explored recently — using tools like GitHub Copilot and ChatGPT — the most useful application is probably boilerplate generation and helping someone like me bridge gaps when learning new syntax. You describe what you want and you get something to start from. The risks I'd flag are things I dealt with in the security domain: you have to be careful about what data you feed into these tools. Sensitive information could end up in training pipelines. There's also the hallucination problem — the model can produce code that looks plausible but is wrong or insecure. In DoD terms, that's a verification and validation problem, and it applies equally here. You can't just deploy AI-generated code without review.
+
+DR. VANCE: The data exposure angle — that's a genuinely important one that many developers skip past, so credit for leading with that. Let me go technology-specific. Your CV covers ACAS, DISA, C4ISR systems — quite a different world from ours. You mention budget and cost analysis work. In a data context, have you worked with structured data — databases, spreadsheets — to do quantitative analysis?
+
+MICHAEL: Yes, at an applied level. I've worked with financial tracking systems, budget tools, and reporting dashboards in the government context. Extensive Excel for budget analysis and cost comparison. Some SQL in the sense of querying operational databases, but I'm not writing complex joins or window functions. More reading than writing, if that makes sense.
+
+DR. VANCE: That makes sense. Let me pose a scenario we see often. You have a dataset of 300,000 transactions — about 1% are fraudulent. You have 300 mixed features, numerical and categorical. How do you think about approaching that?
+
+MICHAEL: The first thing that stands out is that 1% fraud rate — that's a severe class imbalance. If you train naively, the model will probably learn to predict "not fraud" on everything and still look 99% accurate. So you'd need to handle that imbalance — oversample the minority class, or use a metric other than accuracy. Feature selection is next — with 300 features, many could be redundant or noisy, so I'd want to reduce that. I'd start with something interpretable before going to something more complex, because in a fraud context you need to explain why something was flagged. Beyond that, I'd be looking to someone with more ML depth to lead the modelling choices.
+
+DR. VANCE: You've identified the right problems even without being at the point of solving them — the class imbalance, the metrics issue, the interpretability requirement. Those are the things that trip up even experienced practitioners who don't pause to think. Let me ask about the SQL one-hot encoding pattern. Suppose I showed you a query that pivoted a product keyword table so each distinct keyword became its own binary column — one row per product, a one if the keyword applies, a zero otherwise. What does that accomplish and why would someone do it?
+
+MICHAEL: That sounds like it's transforming categorical data — keywords in this case — into a numerical format that a machine learning model can consume. Most algorithms can't take raw strings as inputs, so you encode categories as binary indicator columns. Each keyword becomes a feature in its own right. The potential downside is that if you have hundreds of keywords you end up with a very wide, sparse matrix.
+
+DR. VANCE: Exactly right, including the sparsity point — that's a nuance people often miss. Evaluation metrics: if stakeholders say they want both high precision and high recall on a fraud model, how do you respond?
+
+MICHAEL: I'd tell them those two things are often in tension — improving one tends to hurt the other. If you want to catch every fraudulent transaction, you'll flag more legitimate ones too. The question is what the cost is on each side. In fraud, false negatives — missed fraud — are generally more costly to the business, but false positives create customer friction and potentially regulatory exposure. I'd frame it around understanding those business costs and then choosing a threshold on the model's output that represents an acceptable trade-off. We dealt with analogous trade-offs in the DoD — balancing detection rates against false alarm rates in threat detection systems.
+
+DR. VANCE: The ROC curve mentality, essentially. Good. One more architecture question — random forest versus XGBoost for binary classification. What's your intuition on the difference?
+
+MICHAEL: Random forest is an ensemble of decision trees trained on random subsets of data and features, aggregated by majority vote. XGBoost is gradient boosted trees — built sequentially, each tree trying to correct the errors of the previous. My understanding is XGBoost tends to outperform on structured tabular data but is more sensitive to hyperparameter choices, whereas random forest is more robust out of the box. I couldn't speak confidently to the specific tuning parameters in either case.
+
+DR. VANCE: That captures the essential distinction — the sequential versus parallel nature of the two approaches. Let me ask about explainability. Why does it matter in machine learning?
+
+MICHAEL: In the government and defence context, explainability was always critical — you couldn't brief a commander on a decision supported by a black-box system. The analogy holds in commercial ML: if a model flags a customer as fraudulent, that customer has a right to understand why, and the business may have a regulatory obligation to provide that explanation. GDPR includes a right to explanation, for instance. Techniques I've read about include SHAP values and LIME — I couldn't implement them myself today, but I understand what they're designed to do.
+
+DR. VANCE: You've clearly been doing your reading, which counts for something. Last section — GenAI in production. Have you been involved in any project, even in an oversight capacity, that had a GenAI component deployed in a real environment?
+
+MICHAEL: Not yet in a data science or software sense. In the defence context we were consumers of AI-enabled tools — threat detection, signals analysis — but I wasn't on the building side. I'm at the beginning of this transition and I'd rather be upfront about that than overstate it.
+
+DR. VANCE: I appreciate the candour throughout. Let me open the floor — what questions do you have for me about the role or about MKS?
+
+MICHAEL: Given my background is quite different from a traditional DS profile, what would a realistic entry path look like at MKS if there were a fit? Would it be through the strategy side, and does that create a route toward more technical work over time?
+
+DR. VANCE: That's exactly the right question. We do have strategy and advisory work on technical transformation programmes where someone with your security clearance and government programme management background could be genuinely useful — particularly when clients have defence or federal exposure. The path toward more technical work would require demonstrated upskilling: Python proficiency, some ML project work, ideally something deployed. It's not impossible, but it's not automatic either. We try to be honest about that.
+
+MICHAEL: That's helpful. One more — are consultants typically embedded with clients or working from MKS offices?
+
+DR. VANCE: It varies by engagement. Some are largely remote, some are on-site. For federal or security-sensitive clients, there's more on-site expectation. It depends on the work. Good question.
+
+DR. VANCE: Alright — here are the next steps. Our talent team will be in touch within about a week with feedback, and if we're proceeding, to schedule a follow-up conversation. That second stage would typically involve a more structured technical assessment. We'd also want to understand more about your clearance status and portability into a consulting context. In the meantime, feel free to reach out through the contact on the invite if anything comes to mind. Thank you for your time this morning, Michael — I enjoyed the conversation.
+
+MICHAEL: Thank you very much, Dr. Vance. I appreciate the directness throughout.
+
+DR. VANCE: Our pleasure. Take care.
+
+---
+[END OF TRANSCRIPT]

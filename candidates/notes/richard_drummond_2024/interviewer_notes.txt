@@ -1,0 +1,28 @@
+[MKS Consulting — Interviewer Notes]
+Candidate: Richard Drummond
+Interviewer: Dr. Marcus Vance
+Date: 8 May 2026
+
+--- SCORES (1 = poor  ·  3 = acceptable  ·  5 = excellent) ---
+Technical depth:    2/5
+Communication:      3/5
+Problem solving:    2/5
+Culture fit:        3/5
+GenAI readiness:    1/5
+
+--- RECOMMENDATION ---
+[ ] Proceed to next round
+[ ] Hold for consideration
+[x] Do not proceed
+
+--- NOTES ---
+interesting background — 15 yrs public health research is not nothing, epidemiology instincts showed in fraud scenario
+but the production gap is simply too large for this role right now
+python: basic. js/react is where he lives. no sklearn, no model training, nothing deployed in ML context
+fraud case — identified class imbalance, then ran out of road. no feature selection strategy, no model choice rationale
+OHE task — got the concept but framed as a frontend data transform. missed the ML pipeline angle entirely
+genai: used github copilot for code completion. no LLM integration, no RAG, nothing shipped.
+unit testing: writes tests for web components, not ML pipelines. different world.
+comes across well — personable, self-aware about gaps, clear communicator
+but personable doesn't close a 3-year production gap. not what we need right now.
+could revisit in 2-3 yrs if he's been building. not today.

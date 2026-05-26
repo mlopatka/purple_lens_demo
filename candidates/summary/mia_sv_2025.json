@@ -1,0 +1,26 @@
+{
+  "candidate_id": "mia_sv_2025",
+  "role": "AI Engineer / Data Scientist",
+  "generated_at": "2026-05-26T02:27:23.904627+00:00",
+  "provider": "claude-sonnet-4-6",
+  "suitability_score": 0.22,
+  "score_rationale": "Mia SV is a second-year undergraduate (BTech AI & Data Science, graduating 2027) at Rajalakshmi Institute of Technology with a very strong academic record (CGPA 9.05) and impressive initiative — Microsoft Azure AI intern, NPTEL certification from IIT Roorkee, prompt engineering course, and a satellite health monitoring ML project using Random Forest. The keyword coverage (Python, NLP, RAG, prompt engineering, data analysis, CS) actually reflects real content. However, she is 1–2 years into a 4-year degree and has only months of practical experience.",
+  "executive_summary": "Mia SV is the most impressive early-career candidate in the pool. Her CGPA of 9.05, Azure AI internship (Computer Vision, NLP, ML with Microsoft), self-driven ML project on satellite anomaly detection, and prompt engineering certifications show real initiative and technical aptitude at a very early career stage. The hard constraint is that she is a current undergraduate with 1–2 years of coursework remaining and months of real experience. She is at minimum 4–6 years away from the seniority this role requires. She should absolutely be tracked for a graduate hire pipeline.",
+  "strengths": [
+    "CGPA 9.05 and scored 97% in 12th boards — exceptional academic performance suggesting strong ceiling",
+    "Azure AI internship at Edunet/AICTE/Microsoft with real Computer Vision, NLP, and ML work — unusual depth for an undergrad",
+    "Self-initiated satellite anomaly detection ML project using Random Forest, Pandas, NumPy, Scikit-learn — shows she builds, not just learns"
+  ],
+  "concerns": [
+    "Current undergraduate (BTech), graduating 2027 — does not meet any experience threshold for this senior role",
+    "All experience is at student/internship level — no production system ownership, no research publications, no mentoring",
+    "Prompt engineering and data analytics certifications (UpGrad, FreeCodeCamp) are positive signals but not substitutes for depth"
+  ],
+  "performance_inference": "Mia SV cannot perform at the level this role requires today. In 4–6 years with continued growth at this trajectory, she would be a very competitive candidate. She is a strong candidate for a graduate scheme or internship programme.",
+  "red_flags": [
+    "Undergraduate applying to a senior role requiring MSc + 5 years experience — significant experience gap",
+    "NPTEL certification scored 56% among 171 cleared candidates — a modest score, suggesting the certification was a baseline effort rather than a distinction"
+  ],
+  "recommendation": "reject",
+  "interview_recommendation": false
+}

@@ -1,0 +1,25 @@
+{
+  "candidate_id": "olivia_cole_2026",
+  "role": "AI Engineer / Data Scientist",
+  "generated_at": "2026-05-26T02:27:23.904627+00:00",
+  "provider": "claude-sonnet-4-6",
+  "suitability_score": 0.17,
+  "score_rationale": "Cole is a high-achieving CS undergraduate at Howard University (GPA 3.8, expected graduation May 2026) with a Microsoft Explorer internship and engineering internship at Arup. She has genuine Python and CS coursework, is a Google Tech Exchange Scholar, and has hackathon wins. However, she is a final-year undergraduate with minimal professional experience and no AI/ML specialisation — she is 5+ years away from the seniority this role requires.",
+  "executive_summary": "Cole is clearly a talented emerging engineer with exceptional academic performance, prestigious internships, and strong community engagement. The Howard University CS programme, Microsoft Explorer experience, and Google Scholar designation are all meaningful signals of high potential. However, this role specifies 5+ years of experience with NLP, LLMs, and RAG systems in a senior engineering capacity. Cole has none of that experience yet. She is a strong future hire in 3–5 years but is not ready for this role today.",
+  "strengths": [
+    "GPA 3.8 at Howard University CS — strong academic performance at a selective HBCU",
+    "Microsoft Explorer internship demonstrates she can compete at a top-tier tech company at the internship level",
+    "Google Tech Exchange Scholar — highly selective programme, strong signal of technical aptitude"
+  ],
+  "concerns": [
+    "Final-year undergraduate: does not meet the 5+ year experience requirement by at least 5 years",
+    "No NLP, ML, LLM, or AI specialisation evident in coursework or projects",
+    "Internship work (software collaboration at Microsoft, model conversion at Arup) is not AI engineering"
+  ],
+  "performance_inference": "Cole would be a strong junior engineer but would require years of mentored development before contributing at the senior AI engineer level this role demands. Hiring her into this role would set her up to fail.",
+  "red_flags": [
+    "Submitting an undergraduate CV to a senior AI engineer role suggests either a misunderstanding of requirements or aspirational application"
+  ],
+  "recommendation": "reject",
+  "interview_recommendation": false
+}

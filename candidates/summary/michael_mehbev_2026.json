@@ -1,0 +1,26 @@
+{
+  "candidate_id": "michael_mehbev_2026",
+  "role": "AI Engineer / Data Scientist",
+  "generated_at": "2026-05-26T02:27:23.904627+00:00",
+  "provider": "claude-sonnet-4-6",
+  "suitability_score": 0.05,
+  "score_rationale": "Mehbev is a military IT specialist (US Air Force, Branch Chief) with expertise in cybersecurity, INFOSEC, NETOPS, and C4ISR systems. His background is in government IT security operations and enterprise IT management — entirely disconnected from AI engineering. The NLP score matched 'rag' and 'evaluation' from context unrelated to AI (network evaluation, RAG is likely a coincidental acronym match).",
+  "executive_summary": "Mehbev's career has been in military IT security and government enterprise systems — classified networks, DoD planning, cyber operations. This is a highly specialised and respected career track, but it has zero overlap with the AI Engineer role. There is no Python, no ML, no data science, and no AI exposure anywhere in a career spanning multiple decades of government IT service.",
+  "strengths": [
+    "Top Secret/SCI with CI Polygraph clearance could be valuable in regulated or defence-adjacent AI contexts (different role)",
+    "Demonstrated leadership of large technical teams in high-stakes, high-tempo environments",
+    "Budget management and vendor negotiation experience at enterprise scale"
+  ],
+  "concerns": [
+    "Entire career in cybersecurity/INFOSEC — no AI, ML, Python, or data science of any kind",
+    "Government IT ecosystem (DoD, OMB, SCADA) is far removed from the academic/industry AI engineering stack",
+    "CV reads as an IT management and compliance specialist, not an engineer or scientist"
+  ],
+  "performance_inference": "In this role, Mehbev would have no technical contribution to make on day one. His management and security skills are genuinely valuable but belong in a different type of organisation and role.",
+  "red_flags": [
+    "Application appears to be a career-change attempt without any demonstrated AI/ML upskilling",
+    "No evidence of self-directed learning toward the role requirements"
+  ],
+  "recommendation": "reject",
+  "interview_recommendation": false
+}

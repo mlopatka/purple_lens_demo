@@ -1,0 +1,26 @@
+{
+  "candidate_id": "thomas_bowren_2026",
+  "role": "AI Engineer / Data Scientist",
+  "generated_at": "2026-05-26T02:27:23.904627+00:00",
+  "provider": "claude-sonnet-4-6",
+  "suitability_score": 0.06,
+  "score_rationale": "Thomas Bowren is an experienced enterprise Java/Oracle developer at NASA JPL with an MS in Computer Science. While the CS degree and enterprise software background are a start, his entire 25-year career has been in Oracle ADF, PL/SQL, Java EJB, and SOA platforms — with no contact with Python, ML, NLP, or any AI tooling.",
+  "executive_summary": "Bowren is a capable enterprise software engineer whose specialisation (Oracle ADF, Java EE, PL/SQL) is wholly orthogonal to the AI Engineer role. His CS Master's degree is the only genuine credential transferable to this position. There is no evidence he has ever worked with machine learning, data science, or natural language processing. The gap between his current skills and the role requirements is measured in years of retraining, not months.",
+  "strengths": [
+    "MSc in Computer Science — foundational technical education is present",
+    "Long track record of delivering complex software systems at scale (NASA JPL, Office Depot)",
+    "Mentoring experience and documentation habits indicate professional maturity"
+  ],
+  "concerns": [
+    "No Python whatsoever — entire career in Java, PL/SQL, and Oracle-specific frameworks",
+    "No ML, NLP, LLM, RAG, or data science exposure in 25+ years of career",
+    "Skill set is entirely in legacy enterprise application development with no trajectory toward AI"
+  ],
+  "performance_inference": "Bowren could likely learn Python given his strong CS background, but building production NLP and LLM systems requires domain-specific expertise that takes years to develop. In this role he would be starting at the equivalent of a junior level in an entirely new field at mid-career, which creates significant performance risk.",
+  "red_flags": [
+    "No upskilling signal toward AI/ML despite 25 years in technology — no courses, projects, or adjacent work",
+    "Technology stack (Oracle ADF, PL/SQL, Weblogic) is moving in the opposite direction from the AI ecosystem"
+  ],
+  "recommendation": "reject",
+  "interview_recommendation": false
+}

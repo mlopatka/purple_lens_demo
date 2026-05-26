@@ -176,11 +176,23 @@ def ingest_cv(
     output_dir.mkdir(parents=True, exist_ok=True)
 
     cid = candidate_id or cv_path.stem
+
+    # Short-circuit: return existing record if cv_text is already parsed
+    out_path = Path(output_dir) / f"{cid}.json"
+    if out_path.exists():
+        existing = json.loads(out_path.read_text(encoding="utf-8"))
+        if existing.get("cv_text"):
+            return existing
+
     cv_text = parse_cv(cv_path)
+    first_name = re.split(r"[_\s]", cid.strip())[0].lower()
+    _GENDER_MAP = {"ava": "female", "christopher": "male", "daniel": "male", "david": "male", "emma": "female", "isabella": "female", "james": "male", "john": "male", "joseph": "male", "mia": "female", "michael": "male", "olivia": "female", "richard": "male", "robert": "male", "sophia": "female", "thomas": "male", "william": "male"}
+    gender = _GENDER_MAP.get(first_name, "unknown")
 
     candidate: dict[str, Any] = {
         "candidate_id":    cid,
         "source_file":     str(cv_path),
+        "gender":          gender,
         "cv_text":         cv_text,
         "fit_summary":     "",
         "interview_text":  "",
@@ -206,13 +218,16 @@ def ingest_all_cvs(cv_dir: str | Path, output_dir: str | Path) -> list[dict]:
         List of candidate dicts, one per file found.
     """
     cv_dir = Path(cv_dir)
+    output_dir = Path(output_dir)
     supported = {".pdf", ".docx", ".txt"}
     paths = sorted(
         [p for p in cv_dir.iterdir() if p.is_file() and p.suffix.lower() in supported],
         key=lambda p: p.name.lower(),
-    )
+    ) if cv_dir.is_dir() else []
+
     if not paths:
         print(f"No CV files found in {cv_dir}")
+        print("Add candidate CVs (.pdf / .docx / .txt) to that folder and re-run.")
         return []
 
     candidates: list[dict] = []

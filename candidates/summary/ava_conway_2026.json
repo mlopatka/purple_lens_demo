@@ -1,0 +1,25 @@
+{
+  "candidate_id": "ava_conway_2026",
+  "role": "AI Engineer / Data Scientist",
+  "generated_at": "2026-05-26T02:27:23.904627+00:00",
+  "provider": "claude-sonnet-4-6",
+  "suitability_score": 0.13,
+  "score_rationale": "Conway has 12+ years in developer relations, PostgreSQL evangelism, technical writing, and open-source community work. She has genuine Python and engineering skills (PostgreSQL website rewrite in Python/Django, senior software engineering at Crunchy Data) but her career trajectory has been firmly in DevRel, community, and technical content — not in AI/ML. The Python and engineering depth is real but pointed in a different direction.",
+  "executive_summary": "Conway is a technically credible DevRel professional with real engineering background — she has written code, contributed to open-source projects, and built community infrastructure. However, her expertise is in database technology (PostgreSQL), developer advocacy, and content creation. There is no NLP, ML, LLM, or AI engineering anywhere in her profile. Her skills would be valuable in a technical documentation, developer advocacy, or solutions engineering role for an AI product company, but not in the engineering role itself.",
+  "strengths": [
+    "Genuine software engineering background — senior engineer at Crunchy Data, PostgreSQL website rewrite in Python/Django",
+    "Extensive open-source contribution and community leadership — 10 years on PostgreSQL US board",
+    "Strong communication and technical writing skills, relevant to AI research publication and documentation"
+  ],
+  "concerns": [
+    "No AI, ML, NLP, or LLM work anywhere in 12+ years of career — the engineering work is in databases and web",
+    "Career has been in DevRel and community, not production AI system building",
+    "ITU Cyber/Forensics degree (WGU, online, 2019) and no CS or ML academic foundation"
+  ],
+  "performance_inference": "Conway could contribute to documentation, developer advocacy, and community building for an AI product. She cannot contribute to NLP engineering, model development, or RAG system design.",
+  "red_flags": [
+    "Career goal misalignment — DevRel background suggests she would likely prefer and excel in a more community-facing role"
+  ],
+  "recommendation": "reject",
+  "interview_recommendation": false
+}

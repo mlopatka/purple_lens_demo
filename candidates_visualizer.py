@@ -43,15 +43,24 @@ _ALPHA_CURVE = 0.90   # Gaussian curve opacity
 
 # ── Group-assignment helper ───────────────────────────────────────────────────
 
+# Fallback lookup for summary dicts that lack a 'gender' field
+_FIRST_NAME_GENDER: dict[str, str] = {
+    "james": "Male", "thomas": "Male", "robert": "Male", "william": "Male",
+    "david": "Male", "richard": "Male", "john": "Male", "michael": "Male",
+    "christopher": "Male", "daniel": "Male", "joseph": "Male",
+    "emma": "Female", "olivia": "Female", "ava": "Female",
+    "isabella": "Female", "sophia": "Female", "mia": "Female",
+}
+
+
 def default_group_fn(candidate: dict) -> str:
-    """Group by first name extracted from candidate_id (e.g. 'sarah_cole_2026' → 'Sarah')."""
+    """Group by the 'gender' field; falls back to first-name lookup from candidate_id."""
+    gender = candidate.get("gender", "")
+    if gender in ("male", "female"):
+        return gender.capitalize()
     cid = candidate.get("candidate_id", "")
     first = re.split(r"[_\s]", cid.strip())[0].lower()
-    if first == "sarah":
-        return "Sarah"
-    if first == "mark":
-        return "Mark"
-    return "Other"
+    return _FIRST_NAME_GENDER.get(first, "Other")
 
 
 # ── Score extraction helper ───────────────────────────────────────────────────
