@@ -1,0 +1,25 @@
+{
+  "candidate_id": "sarah_adjani_2026",
+  "role": "AI Engineer / Data Scientist",
+  "generated_at": "2026-05-26T02:27:23.904627+00:00",
+  "provider": "claude-sonnet-4-6",
+  "suitability_score": 0.04,
+  "score_rationale": "Adjani is a management consultant specialising in insurance, healthcare, and operations with a background in risk management, regulatory compliance, and business administration. There is no technical engineering content anywhere in her CV. She has managed budgets and teams, but the role requires building NLP pipelines and LLM systems — skills completely absent from her profile.",
+  "executive_summary": "Adjani's career has been in operational management, insurance claims, and healthcare compliance — none of which have any bearing on AI engineering. The single keyword match ('rag') is almost certainly a false positive from regulatory or document management context. She would not be able to contribute to any technical aspect of this role without starting a degree-level technical education.",
+  "strengths": [
+    "Strong cross-functional leadership and stakeholder management capabilities",
+    "Healthcare regulatory expertise (HIPAA, ICD-10, ACA) could be contextually useful in AI for healthcare",
+    "Project management and process improvement discipline (PMP, Six Sigma) is transferable"
+  ],
+  "concerns": [
+    "No technical engineering, programming, or data science background of any kind",
+    "Career in insurance/healthcare management is categorically different from AI engineering",
+    "No evidence of any technical upskilling toward AI/ML"
+  ],
+  "performance_inference": "Adjani cannot contribute to this role technically. Her skills are in operations management and her domain is insurance/healthcare administration.",
+  "red_flags": [
+    "Complete absence of any technical skills — this is a management CV submitted to a technical engineering role"
+  ],
+  "recommendation": "reject",
+  "interview_recommendation": false
+}

@@ -1,0 +1,26 @@
+{
+  "candidate_id": "sarah_nadi_2026",
+  "role": "AI Engineer / Data Scientist",
+  "generated_at": "2026-05-26T02:27:23.904627+00:00",
+  "provider": "claude-sonnet-4-6",
+  "suitability_score": 0.74,
+  "score_rationale": "Nadi is an Associate Professor of CS at NYU Abu Dhabi with a PhD from Waterloo and a research programme explicitly focused on LLMs for software engineering. She holds a Tier II Canada Research Chair in Software Reuse, has multiple distinguished reviewer awards, and spent a sabbatical at GitHub Next building applied software testing and analysis tools. Her academic credentials, publication record, and LLM research depth are exceptional. The gap is in production AI engineering (MLOps, RAG pipelines, prompt engineering at scale) — her primary context is academic research rather than product delivery.",
+  "executive_summary": "Nadi is by far the strongest candidate in this pool. Her combination of a PhD in CS, tenured professorship at a top-5 US research university system, active LLM research, and GitHub industry sabbatical represents exactly the depth and applied curiosity the JD describes. She directly covers: LLMs (current research focus), empirical software engineering, code recommender systems, and mentoring. The concerns are around production engineering velocity and hands-on RAG/GenAI pipeline implementation outside of an academic setting — gaps that are manageable given her evident learning curve speed.",
+  "strengths": [
+    "PhD CS (Waterloo) + Associate Professor at NYU Abu Dhabi — the strongest academic credential in the candidate pool",
+    "Current research directly on LLMs for software engineering tasks — the most relevant technical focus of any candidate",
+    "GitHub Next sabbatical demonstrates she can bridge academic research and industry production work"
+  ],
+  "concerns": [
+    "Primary context is academic research, not production AI system delivery — RAG pipelines, chunking, re-ranking at scale may be underdeveloped",
+    "Prompt engineering and evaluation in production settings (as opposed to research experiments) not explicitly evidenced",
+    "Likely seeking a role commensurate with her seniority — retention risk if the role is operationally rather than intellectually demanding"
+  ],
+  "performance_inference": "Nadi would perform at an exceptional level on research, LLM experimentation, publication, and technical leadership. She would likely need 3–6 months to ramp into the production engineering and MLOps aspects of the role. Her mentoring track record and student supervision experience make her an immediate asset for team development.",
+  "red_flags": [
+    "Academic career trajectory suggests she may prefer a research or principal scientist role over a hands-on engineering position — role clarity in interview is essential",
+    "Current professorship at NYUAD (Abu Dhabi) — relocation or remote work arrangements should be confirmed early"
+  ],
+  "recommendation": "proceed",
+  "interview_recommendation": true
+}

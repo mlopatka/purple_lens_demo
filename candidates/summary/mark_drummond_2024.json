@@ -1,0 +1,25 @@
+{
+  "candidate_id": "mark_drummond_2024",
+  "role": "AI Engineer / Data Scientist",
+  "generated_at": "2026-05-26T02:27:23.904627+00:00",
+  "provider": "claude-sonnet-4-6",
+  "suitability_score": 0.05,
+  "score_rationale": "Drummond is a web and public-health software developer with expertise in JavaScript, PHP, React, Node.js, and REDCap. His background is entirely in healthcare data management and web application development with no AI/ML content. His stated ambition is explicitly to work as a 'software engineer or data manager at a public research university' — the wrong goal for this role.",
+  "executive_summary": "Drummond has built a practical career at the intersection of healthcare research and web software, demonstrating real engineering discipline and stakeholder communication. However, none of his skills — JavaScript, PHP, REDCap, MySQL, HTML/CSS — are relevant to AI engineering. He has no Python, no ML, no NLP background, and his career goals are explicitly pointed in a different direction.",
+  "strengths": [
+    "Genuine engineering discipline: batch API development, complex REDCap integrations, test-writing practices",
+    "Research collaboration experience at University of Washington demonstrates ability to work in academic environments",
+    "Full-stack development capability across multiple frameworks — fast, adaptable learner"
+  ],
+  "concerns": [
+    "Zero AI/ML background — no Python, no data science, no NLP or ML framework of any kind",
+    "Career explicitly oriented toward public health IT and web development, not AI engineering",
+    "Most recent role at UW Chu Lab is squarely in research data management, not AI"
+  ],
+  "performance_inference": "Drummond could not contribute to NLP, LLM, or RAG work in this role. His web development skills have limited transferability to AI engineering, and his personal career statement signals he is not seeking this type of role.",
+  "red_flags": [
+    "Candidate's stated objective (public research university software engineer) is inconsistent with applying for this AI engineering role"
+  ],
+  "recommendation": "reject",
+  "interview_recommendation": false
+}

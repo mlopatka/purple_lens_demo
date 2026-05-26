@@ -1,0 +1,26 @@
+{
+  "candidate_id": "mark_davis_2023",
+  "role": "AI Engineer / Data Scientist",
+  "generated_at": "2026-05-26T02:27:23.904627+00:00",
+  "provider": "claude-sonnet-4-6",
+  "suitability_score": 0.12,
+  "score_rationale": "Mark Davis is a design and UX leader who led Autodesk's generative design initiative ('Project Dreamcatcher') and has genuine exposure to AI/ML in a product and research management context. However, his role throughout has been as a design director and product visionary, not a technical AI practitioner — he scoped and managed AI projects rather than building them.",
+  "executive_summary": "Davis's work on generative design at Autodesk is genuinely adjacent to the AI domain, and his cross-disciplinary approach and senior leadership experience are notable. However, the role requires hands-on NLP/LLM engineering — building RAG pipelines, running experiments, fine-tuning models, evaluating outputs — none of which he has done. His value is in product strategy and human-centered design for AI systems, not in the technical engineering required here.",
+  "strengths": [
+    "Real exposure to applied AI in industrial design context (Project Dreamcatcher, DARPA/Mercedes F1/NASA collaborations)",
+    "Patent inventor (35 patents) demonstrates systematic thinking and technical problem-solving at an advanced level",
+    "Leadership of large, cross-functional teams building novel technology products"
+  ],
+  "concerns": [
+    "No programming skills mentioned anywhere — he is a designer and director, not an engineer",
+    "AI exposure is product/design leadership, not technical AI engineering — no Python, ML frameworks, or model work",
+    "University of Nevada engineering degree (1981–1985) predates modern CS by decades with no apparent upskilling"
+  ],
+  "performance_inference": "Davis would be a poor fit for a technical engineering role but could contribute at a product or design-strategy level for AI systems. In this role as defined, he would have no executable skills on day one and no credible path to productivity without substantial retraining.",
+  "red_flags": [
+    "CV structure and content clearly identify him as a design executive, not a data scientist or AI engineer",
+    "Appears to be a false positive from the generative design/AI product adjacency"
+  ],
+  "recommendation": "reject",
+  "interview_recommendation": false
+}

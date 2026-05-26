@@ -34,7 +34,42 @@
   },
   "fit_summary": "• Role: AI Engineer / Data Scientist\n• Overall fit: 18%\n• Must-have coverage: 27%\n• Matched: rag, evaluation, data analysis\n• Gaps:    python, nlp, llm, generative ai, transformer, prompt engineering, fine-tuning, computer science",
   "interview_text": "",
-  "combined_scores": {},
+  "combined_scores": {
+    "cv_scores": {
+      "must_coverage": 0.273,
+      "nice_coverage": 0.091,
+      "keyword_coverage": 0.1,
+      "tfidf_cosine": 0.034,
+      "overall_fit": 0.175,
+      "matched_must": [
+        "rag",
+        "evaluation",
+        "data analysis"
+      ],
+      "missed_must": [
+        "python",
+        "nlp",
+        "llm",
+        "generative ai",
+        "transformer",
+        "prompt engineering",
+        "fine-tuning",
+        "computer science"
+      ],
+      "matched_nice": [
+        "publications"
+      ],
+      "matched_keywords": [
+        "research"
+      ]
+    },
+    "interview_scores": {},
+    "notes_scores": {},
+    "source_weights": {
+      "cv": 1.0
+    },
+    "blended_fit": 0.175
+  },
   "report": "",
   "cv_text_anon": "",
   "interview_text_anon": ""

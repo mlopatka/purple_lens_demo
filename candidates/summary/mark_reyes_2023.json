@@ -1,0 +1,25 @@
+{
+  "candidate_id": "mark_reyes_2023",
+  "role": "AI Engineer / Data Scientist",
+  "generated_at": "2026-05-26T02:27:23.904627+00:00",
+  "provider": "claude-sonnet-4-6",
+  "suitability_score": 0.06,
+  "score_rationale": "Reyes is an early-career web developer and system analyst with a CS degree from Mexico. His experience spans front-end development (ASP.NET, React, JavaScript) and system analysis at Crescent Bank. He has a genuine CS background and some breadth across languages, but no AI, ML, or data science exposure of any kind.",
+  "executive_summary": "Reyes is a junior-to-mid web developer and system analyst whose profile is essentially entry-level for an AI engineering role. His BSc in Computer Science is a positive foundation, and his breadth across languages (Java, Python, JavaScript, C++) is notable for someone at this career stage. However, there is nothing in his experience that relates to NLP, LLMs, data science, or AI engineering. He would need 3–5 years of targeted development to be competitive for this type of role.",
+  "strengths": [
+    "CS degree from Instituto Tecnológico de Morelia — foundational technical education is present",
+    "Breadth of language experience (Java, Python, JS, Swift, Kotlin, C++, React, PHP) suggests fast learning ability",
+    "SQL and API (Dell Boomi, REST) experience relevant to data access and integration work"
+  ],
+  "concerns": [
+    "No AI, ML, NLP, or data science experience — career is squarely in web application development",
+    "Early career stage (6 years total, still at junior/mid level) does not match the 5+ year AI requirement",
+    "Python is listed but only evidenced in web development context, not data science or ML"
+  ],
+  "performance_inference": "In this role, Reyes would be unable to contribute to core AI engineering tasks. He has the foundation to grow toward data engineering or ML engineering over several years, but is not ready for this position.",
+  "red_flags": [
+    "Career stage and specialisation are both mismatched; this appears to be aspirational application without relevant experience"
+  ],
+  "recommendation": "reject",
+  "interview_recommendation": false
+}
