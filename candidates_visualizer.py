@@ -31,8 +31,8 @@ from scipy import stats
 # ── Default palette ──────────────────────────────────────────────────────────
 
 _DEFAULT_COLORS = [
-    "#4C72B0",   # muted blue
     "#DD8452",   # warm orange
+    "#4C72B0",   # muted blue
     "#55A868",   # sage green  (used if a 3rd group is present)
     "#C44E52",   # dusty red
 ]
