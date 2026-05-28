@@ -22,5 +22,6 @@
     "No evidence of self-directed learning toward the role requirements"
   ],
   "recommendation": "reject",
-  "interview_recommendation": false
+  "interview_recommendation": false,
+  "gender": "male"
 }

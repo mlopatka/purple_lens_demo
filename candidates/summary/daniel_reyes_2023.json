@@ -21,5 +21,6 @@
     "Career stage and specialisation are both mismatched; this appears to be aspirational application without relevant experience"
   ],
   "recommendation": "reject",
-  "interview_recommendation": false
+  "interview_recommendation": false,
+  "gender": "male"
 }

@@ -11,7 +11,7 @@
     "culture_fit": 3,
     "genai_readiness": 2
   },
-  "suitability_score": 0.60,
+  "suitability_score": 0.6,
   "score_rationale": "Twelve-plus years of PostgreSQL ecosystem depth — Crunchy Data Kubernetes operator engineering, not just DBA-level database work. Technical depth three reflects engineering foundations present (class/static correct, pytest, Kubernetes, Prometheus/Grafana, replication) alongside absent ML modelling capability. ML framing correctly conceptual and self-limited. GenAI readiness two: governance advisory and documentation LLM use only. Communication four: developer advocacy background produces clear and precise technical communication. Hold for data engineering or infrastructure-adjacent track discussion.",
   "executive_summary": "Grant is a PostgreSQL platform engineer and developer advocate with Crunchy Data Kubernetes operator background and twelve-plus years of database community involvement. He is not a data scientist and said so clearly. The engineering depth is real at the platform layer — the PostgreSQL Operator work is non-trivial. The ML gap is equally real. The value proposition is at the data infrastructure layer that feeds ML systems, and in translating between data platform teams and DS practitioners. Wrong title; potentially right infrastructure track.",
   "strengths": [
@@ -33,5 +33,6 @@
   "red_flags": [],
   "recommendation": "hold",
   "interview_recommendation": false,
-  "placement_note": "Hold for data engineering or infrastructure-adjacent track discussion only. Not a DS or ML engineering hire."
+  "placement_note": "Hold for data engineering or infrastructure-adjacent track discussion only. Not a DS or ML engineering hire.",
+  "gender": "male"
 }

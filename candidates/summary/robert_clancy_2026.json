@@ -22,5 +22,6 @@
     "Self-rated skill percentages (70%, 80%, etc.) in the CV format are a red flag for inflated self-assessment"
   ],
   "recommendation": "reject",
-  "interview_recommendation": false
+  "interview_recommendation": false,
+  "gender": "male"
 }

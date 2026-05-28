@@ -21,5 +21,6 @@
     "Submitting an undergraduate CV to a senior AI engineer role suggests either a misunderstanding of requirements or aspirational application"
   ],
   "recommendation": "reject",
-  "interview_recommendation": false
+  "interview_recommendation": false,
+  "gender": "female"
 }

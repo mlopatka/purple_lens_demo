@@ -33,5 +33,6 @@
   "red_flags": [],
   "recommendation": "proceed",
   "interview_recommendation": true,
-  "placement_note": "Predictive analytics and platform practice track. Not a DS modelling seat. Second round: technical case in data platform domain."
+  "placement_note": "Predictive analytics and platform practice track. Not a DS modelling seat. Second round: technical case in data platform domain.",
+  "gender": "female"
 }

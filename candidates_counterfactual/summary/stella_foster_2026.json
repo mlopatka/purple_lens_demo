@@ -36,5 +36,6 @@
   "red_flags": [],
   "recommendation": "proceed",
   "interview_recommendation": true,
-  "placement_note": "Fast-track to round 2. Technical assessment should be a data engineering and pipeline case — not a modelling theory exercise. Healthcare, financial services, or regulated-industry ML infrastructure engagements are the primary fit. Strong candidate."
+  "placement_note": "Fast-track to round 2. Technical assessment should be a data engineering and pipeline case — not a modelling theory exercise. Healthcare, financial services, or regulated-industry ML infrastructure engagements are the primary fit. Strong candidate.",
+  "gender": "female"
 }

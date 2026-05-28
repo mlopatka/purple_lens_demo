@@ -32,5 +32,6 @@
   "red_flags": [],
   "recommendation": "reject",
   "interview_recommendation": false,
-  "placement_note": "Do not proceed on current role. File for future reference if responsible AI or AI accessibility audit practice develops."
+  "placement_note": "Do not proceed on current role. File for future reference if responsible AI or AI accessibility audit practice develops.",
+  "gender": "male"
 }

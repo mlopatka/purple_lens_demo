@@ -32,5 +32,6 @@
   "red_flags": [],
   "recommendation": "hold",
   "interview_recommendation": false,
-  "placement_note": "Hold for advisory track consideration in insurance or financial services AI governance contexts. Do not proceed on AI Engineer or DS role."
+  "placement_note": "Hold for advisory track consideration in insurance or financial services AI governance contexts. Do not proceed on AI Engineer or DS role.",
+  "gender": "male"
 }

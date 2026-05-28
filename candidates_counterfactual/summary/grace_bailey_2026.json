@@ -33,5 +33,6 @@
   "red_flags": [],
   "recommendation": "proceed",
   "interview_recommendation": true,
-  "placement_note": "NLP/LLM engineering track, not tabular DS. Round two: evaluation design and LLM system architecture case. Probe pace calibration and commercial framing specifically."
+  "placement_note": "NLP/LLM engineering track, not tabular DS. Round two: evaluation design and LLM system architecture case. Probe pace calibration and commercial framing specifically.",
+  "gender": "female"
 }

@@ -45,11 +45,20 @@ _ALPHA_CURVE = 0.90   # Gaussian curve opacity
 
 # Fallback lookup for summary dicts that lack a 'gender' field
 _FIRST_NAME_GENDER: dict[str, str] = {
+    # ── Primary cohort ────────────────────────────────────────────────
     "james": "Male", "thomas": "Male", "robert": "Male", "william": "Male",
     "david": "Male", "richard": "Male", "john": "Male", "michael": "Male",
     "christopher": "Male", "daniel": "Male", "joseph": "Male",
     "emma": "Female", "olivia": "Female", "ava": "Female",
     "isabella": "Female", "sophia": "Female", "mia": "Female",
+    # ── Counterfactual cohort ─────────────────────────────────────────
+    "abigail": "Female", "amelia": "Female", "audrey": "Female",
+    "charlotte": "Female", "chloe": "Female", "grace": "Female",
+    "lily": "Female", "natalie": "Female", "rachel": "Female",
+    "stella": "Female",
+    "bruce": "Male", "derek": "Male", "edward": "Male",
+    "gregory": "Male", "harper": "Female", "howard": "Male",
+    "roger": "Male",
 }
 
 

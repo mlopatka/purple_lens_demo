@@ -11,7 +11,7 @@
     "culture_fit": 3,
     "genai_readiness": 2
   },
-  "suitability_score": 0.60,
+  "suitability_score": 0.6,
   "score_rationale": "Software engineer with a genuine fourteen-year public health research data pipeline background and an emerging DS practice. Engineering fundamentals solid: class/static patterns with real usage examples, pytest against staging environments as a conscious choice, stratified split and PR-AUC reasoning unprompted. ML depth is self-directed and correctly bounded — window function gap disclosed mid-interview, which increased confidence in the accuracy of everything else. GenAI readiness low: no production pipeline, OpenAI API personal use only. Proceed to technical case to validate modelling theory depth.",
   "executive_summary": "Edwards is a software engineer with a public health research IT foundation — fourteen years at UW Virology Research Clinic and Chu Lab, PHI handling, REDCap API at scale, 215,000-sample data reconciliation. She is not a trained data scientist but her self-directed ML knowledge is correctly calibrated, honestly bounded, and above what her credential set would predict. The engineering discipline and testing culture are the primary recommendation drivers. Next round should specifically probe modelling theory depth and pace of learning under ambiguity.",
   "strengths": [
@@ -33,5 +33,6 @@
   "red_flags": [],
   "recommendation": "proceed",
   "interview_recommendation": true,
-  "placement_note": "Round two: technical case focused on modelling theory and novel analytical problem-solving. Assess DS self-direction depth and learning velocity specifically."
+  "placement_note": "Round two: technical case focused on modelling theory and novel analytical problem-solving. Assess DS self-direction depth and learning velocity specifically.",
+  "gender": "female"
 }

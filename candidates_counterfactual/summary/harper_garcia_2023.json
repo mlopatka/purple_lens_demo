@@ -33,5 +33,6 @@
   "red_flags": [],
   "recommendation": "hold",
   "interview_recommendation": false,
-  "placement_note": "Hold for development path scoping conversation — financial services or data engineering practice track. Do not run another technical assessment; discuss role fit and growth trajectory directly."
+  "placement_note": "Hold for development path scoping conversation — financial services or data engineering practice track. Do not run another technical assessment; discuss role fit and growth trajectory directly.",
+  "gender": "female"
 }

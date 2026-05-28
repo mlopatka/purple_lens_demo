@@ -21,5 +21,6 @@
     "The three keyword matches are all false positives from domain-specific terminology — this is a classic NLP scoring error that illustrates exactly why richer assessment is needed"
   ],
   "recommendation": "reject",
-  "interview_recommendation": false
+  "interview_recommendation": false,
+  "gender": "male"
 }

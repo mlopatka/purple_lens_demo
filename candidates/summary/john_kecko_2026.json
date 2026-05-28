@@ -21,5 +21,6 @@
     "No AI/ML upskilling signal despite being an active Python developer — no courses, projects, or adjacent work in this direction"
   ],
   "recommendation": "reject",
-  "interview_recommendation": false
+  "interview_recommendation": false,
+  "gender": "male"
 }

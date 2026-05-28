@@ -21,5 +21,6 @@
     "This is a front-end web designer CV submitted to an AI engineering role — appears to be a sourcing error"
   ],
   "recommendation": "reject",
-  "interview_recommendation": false
+  "interview_recommendation": false,
+  "gender": "female"
 }

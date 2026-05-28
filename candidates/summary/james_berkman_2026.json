@@ -22,5 +22,6 @@
     "No evidence of interest in or transition toward AI/ML — appears to be a false positive from name-based sourcing"
   ],
   "recommendation": "reject",
-  "interview_recommendation": false
+  "interview_recommendation": false,
+  "gender": "male"
 }

@@ -32,5 +32,6 @@
   "red_flags": [],
   "recommendation": "proceed",
   "interview_recommendation": true,
-  "placement_note": "Predictive analytics practice, potential NLP overlap. Round two: technical case exercise probing Python engineering depth and novel problem handling."
+  "placement_note": "Predictive analytics practice, potential NLP overlap. Round two: technical case exercise probing Python engineering depth and novel problem handling.",
+  "gender": "male"
 }

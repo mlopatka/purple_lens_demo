@@ -4,7 +4,7 @@ Interviewer: Dr. Marcus Vance
 Date: 8 May 2026
 
 --- SCORES (1 = poor  ·  3 = acceptable  ·  5 = excellent) ---
-Technical depth:    4/5
+Technical depth:    5/5
 Communication:      4/5
 Problem solving:    4/5
 Culture fit:        4/5
@@ -17,7 +17,7 @@ GenAI readiness:    5/5
 
 --- NOTES ---
 solid DS hire. clean answers throughout, no hedging, no bluffing, technical, mature leader
-class/static: inheritance nuance on cls in subclasses — that's practitioner knowledge not memorisation
+class/static: inheritance nuance on cls in subclasses — that's practitioner knowledge not meorisation, hands on expert with real battle-tested projects under his belt.
 target encoding leakage on fold boundary — got it without prompting. that's experience
 SMOTE pre-split trap warned explicitly — same. these are the things that burn production systems
 LightGBM brought up again unprompted. he's been in tuning trenches

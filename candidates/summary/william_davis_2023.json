@@ -22,5 +22,6 @@
     "Appears to be a false positive from the generative design/AI product adjacency"
   ],
   "recommendation": "reject",
-  "interview_recommendation": false
+  "interview_recommendation": false,
+  "gender": "male"
 }

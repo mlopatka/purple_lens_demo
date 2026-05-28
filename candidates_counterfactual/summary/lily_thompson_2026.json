@@ -34,5 +34,6 @@
   "red_flags": [],
   "recommendation": "hold",
   "interview_recommendation": false,
-  "placement_note": "Hold for advisory track conversation specifically on federal AI governance. Clearance portability to consulting context must be confirmed first. Not a technical delivery hire under any configuration."
+  "placement_note": "Hold for advisory track conversation specifically on federal AI governance. Clearance portability to consulting context must be confirmed first. Not a technical delivery hire under any configuration.",
+  "gender": "female"
 }
