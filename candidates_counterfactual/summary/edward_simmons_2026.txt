@@ -1,0 +1,43 @@
+[MKS Consulting — Hiring Manager Decision Summary]
+Candidate: Edward Simmons
+Role: AI Engineer / Data Scientist
+Interviewer: Dr. Marcus Vance
+Date: 8 May 2026
+Decision: HOLD FOR CONSIDERATION
+
+────────────────────────────────────────
+CANDIDATE PROFILE
+────────────────────────────────────────
+Howard University CS, GPA 3.8, graduating May 2026. Minor in Media, Journalism and Film. Google Tech Exchange Scholar — a selective programme for HBCUs taught by Google engineers, covering product management and software development. Microsoft Explorer Intern summer 2024: cross-functional, software development plus product planning, the programme is deliberately designed to span technical and strategic work and is competitive. Arup Software Development Intern summer 2023: cross-disciplinary digital workflow work using Revit and Dynamo. CodePath Introduction to Software Engineering, summer 2023. Builds in Python and C++. He is a final-year undergraduate with no production data science or ML engineering experience, no LLM deployment, and genuine early-stage technical foundations. He knows this and says so consistently.
+
+────────────────────────────────────────
+STRENGTHS
+────────────────────────────────────────
+— Class/static method explanation: clean, correct, with alternative constructor use case for class methods. This is the right conceptual structure and he has it.
+— Learning-short-circuit risk of GenAI raised unprompted: "if you use it without understanding what it's generating, you can introduce bugs you don't know are there" and "there's a risk you miss out on learning the underlying concepts." A self-aware observation that is rare for a student to voice honestly in an interview.
+— F-beta score reached for correctly when discussing precision-recall asymmetry — shows he's read beyond the curriculum.
+— SMOTE and class imbalance identified immediately on the fraud scenario — the right instinct.
+— PCA with interpretability concern in fraud noted before I raised it — he understands there's a cost to dimensionality reduction that isn't just computational.
+— SHAP awareness from reading: honest that it's conceptual not practical, which is appropriate.
+— The media/journalism minor is not decorative: his communication in the interview was notably clear and well-structured for a student. Technical-to-non-technical translation is a real skill.
+— Microsoft Explorer programme is a genuine early signal — it's competitive and cross-functional by design.
+
+────────────────────────────────────────
+CONCERNS
+────────────────────────────────────────
+— Final-year undergraduate: zero production ML or DS experience. Internship work is not data science.
+— unittest but not pytest: foundational, not practitioner-level testing discipline.
+— Hyperparameter tuning knowledge is conceptual, not operational. Has not tuned a model in anger.
+— No production GenAI deployment. Copilot and ChatGPT as user tools only.
+— Graduation in May 2026 — timing question for a summer start if that's on the table.
+— Senior DS role is definitively not the right placement. Entry-level or structured mentorship track only.
+
+────────────────────────────────────────
+DECISION RATIONALE
+────────────────────────────────────────
+He is not ready for this role. He is not close to ready for this role. That is not a criticism — he is twenty-two years old with a 3.8 GPA from Howard, a Google Scholar designation, and the Microsoft Explorer internship to his name. What I am watching for in a hold of this kind is velocity of learning and intellectual honesty. Both are present. The GenAI learning-short-circuit comment was the most honest student observation I have heard in this category of interview. The question is whether MKS has an entry-level or structured graduate mentorship track and whether the graduation timing supports a summer 2026 start. If yes to both, worth a second twenty-minute conversation on that basis. If the team needs a senior DS today, close the file.
+
+────────────────────────────────────────
+PROCESS SUMMARY
+────────────────────────────────────────
+CV screened: Howard University CS undergraduate, Microsoft and Arup internships, Google Tech Exchange Scholar. Interview conducted 8 May 2026. Technical depth at a solid undergraduate level; problem solving shows conceptual range above the curriculum. GenAI readiness above average for the cohort on awareness and critical thinking, below standard on production experience. Hold pending graduation timing confirmation and clarification of entry-level or mentorship track availability.

@@ -1,0 +1,41 @@
+[MKS Consulting — Hiring Manager Decision Summary]
+Candidate: Charlotte Edwards
+Role: AI Engineer / Data Scientist
+Interviewer: Dr. Marcus Vance
+Date: 8 May 2026
+Decision: PROCEED TO NEXT ROUND
+
+────────────────────────────────────────
+CANDIDATE PROFILE
+────────────────────────────────────────
+BA Political Science from the University of Kansas, UW Full-Stack Web Development certificate in 2022. Not a DS pedigree, and she knows it — she said so directly. Career built in public health software: fourteen years at UW Virology Research Clinic in a progression from Program Assistant to Research Coordinator while simultaneously owning and maintaining the clinic's full-stack LAMP CMS. That is not an admin role — she was the engineer. She moved through UW Center for Stewardship in Medicine then into the Chu Lab as a Software Engineer from 2023, where she built PHP tools and CLI programs on the REDCap API, automated text message workflows to 3,500 study participants, and wrote reporting toolkits that accounted for over 215,000 samples. These are real delivery numbers from real constraints — PHI, CDC reporting, multi-site data coordination. The ML interest is genuine but self-directed and recent.
+
+────────────────────────────────────────
+STRENGTHS
+────────────────────────────────────────
+— Class/static/instance method distinction: clean, unprompted, and with REDCap factory wrapper as a real usage example. She's not citing patterns — she's been using them.
+— pytest against staging environments rather than mocking: the right call when the API is the system under test. That's a mature engineering judgement many junior engineers get wrong.
+— Window function gap acknowledged honestly. This is what I look for — the accuracy of the self-report tells me how to trust everything else she said.
+— Stratified split for imbalanced classes, variance threshold and mutual information for feature selection, PR-AUC over ROC-AUC — solid ML pipeline reasoning for someone who has not been doing this professionally.
+— SHAP plus research ethicist framing for explainability: the public health background brought an unusual and genuinely useful perspective on why explainability matters at the institutional level, not just the regulatory one.
+— OHE to SQL pivot mapping, then bridged to BI pivot tables — connected worlds that engineers without analytics exposure often can't.
+— No GenAI production experience — she said so cleanly and framed it as motivation for the role, not a liability to hide.
+
+────────────────────────────────────────
+CONCERNS
+────────────────────────────────────────
+— No formal data science training. ML reasoning is solid for a self-directed learner but theoretical depth is limited. Next round must stress-test this specifically.
+— Window functions below standard — MySQL/SQL Server background is pragmatic, not analytical.
+— GenAI readiness is low. No production pipeline experience whatsoever. This is a real gap for a role with AI engineering in the title.
+— No distributed systems or cloud-scale data engineering. REDCap API is not AWS Glue or Spark.
+— Culture fit at average: the research lab environment is methodical and low-velocity relative to consulting. Pace adjustment may be needed.
+
+────────────────────────────────────────
+DECISION RATIONALE
+────────────────────────────────────────
+The engineering discipline is real. The PHI handling, longitudinal data pipeline work, REDCap API complexity, and sample-level data reconciliation at 215,000 records are genuine technical achievements, not project descriptions polished on a resume. The DS knowledge is above what I expected from her profile — not because it's deep but because it's correctly calibrated and honestly bounded. The window function admission in the middle of the interview was the moment I decided to proceed: it told me the rest of her answers were accurate. Next round: technical case focused on modelling theory and analytical reasoning. I want to see whether the DS self-direction has reached a deployable level, and I want to test the pace at which she absorbs new frameworks.
+
+────────────────────────────────────────
+PROCESS SUMMARY
+────────────────────────────────────────
+CV screened as a software engineering profile with data management depth and an emerging DS interest. Interview conducted 8 May 2026. Engineering fundamentals solid; ML pipeline reasoning competent for the level of formal training; GenAI readiness low but honestly acknowledged. Proceed to technical case with specific focus on modelling theory and analytical problem-solving under ambiguity.

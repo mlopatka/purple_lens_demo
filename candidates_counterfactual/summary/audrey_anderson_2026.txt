@@ -1,0 +1,41 @@
+[MKS Consulting — Hiring Manager Decision Summary]
+Candidate: Audrey Anderson
+Role: AI Engineer / Data Scientist
+Interviewer: Dr. Marcus Vance
+Date: 8 May 2026
+Decision: HOLD FOR CONSIDERATION
+
+────────────────────────────────────────
+CANDIDATE PROFILE
+────────────────────────────────────────
+PhD from Wharton in Public Policy Analysis / Applied Economics, MA from Harvard, BA from George Washington. Decades of applied microeconomics consulting at NERA, Charles River Associates, Berkeley Economic Consulting, and The Brattle Group. Expert witness before state and federal courts, arbitration panels, regulatory bodies, and legislatures. Work spans environmental economics, energy valuation, antitrust, IP, labour discrimination, and commercial damages. She has worked with datasets of sixteen million records, built regression and causal identification models in Stata and R, and produced analysis that has been scrutinised by opposing counsel in adversarial proceedings. This is not soft work. Her Python exposure is emerging, not primary. She knows this and does not pretend otherwise.
+
+────────────────────────────────────────
+STRENGTHS
+────────────────────────────────────────
+— Expected utility framing for the precision-recall trade-off: she recast the threshold-setting problem as an expected cost minimisation under two error types. That is the correct decision-theoretic frame and I had not heard it put that way in this interview cycle.
+— Causal versus predictive modelling distinction raised unprompted: most ML practitioners never make this distinction. She raised it herself because it is how an econometrician naturally thinks about a prediction problem.
+— Dummy variable to OHE analogy: came to it naturally, framed correctly, explained sparsity implications without prompting.
+— SHAP in legal and regulatory contexts: she mapped the tool to the adversarial use case — adverse action notices, GDPR, fair lending obligations — with real depth. Not a vocabulary recitation.
+— LLM risks framed through a litigation lens: hallucinated citations, confidential client data exposure, authorship attribution in testimony. Genuinely specific, not generic.
+— Wharton PhD and career-length quantitative rigour. The methodological foundation is deep.
+— Causal ML demand is growing. Her background is genuinely differentiated for regulated industries.
+
+────────────────────────────────────────
+CONCERNS
+────────────────────────────────────────
+— Not an ML engineer, not a data scientist in the production sense. Stata/R primary, Python emerging. No sklearn, no model training pipeline, no unit testing.
+— No production GenAI experience — LLM tools used as productivity aids, one document review evaluation context as a user not a builder.
+— Communication score was average — precise when technical but calibrated for an academic and legal audience, not a product engineering audience. Consulting style would need adjustment for delivery contexts.
+— Culture fit average — Brattle Group consulting culture is methodical, adversarial, and expert-witness-paced. MKS tempo is faster and more iterative.
+— Unlikely to bridge to technical delivery in the near term — the ramp is long, and she's at a senior career stage.
+
+────────────────────────────────────────
+DECISION RATIONALE
+────────────────────────────────────────
+This is a hold, not a reject, and the reason is specific: the causal ML and econometric rigour she brings is genuinely scarce in a data science consulting market saturated with engineers who cannot reason about identification or expected utility. If MKS has or is building a practice serving regulated industries — financial services litigation, insurance, healthcare cost modelling, antitrust or IP damages — Anderson's profile is a premium asset. If the team needs an ML engineer who can ship a model this quarter, this is the wrong conversation. The right move is to bring her back for a scoping discussion tied to actual client pipeline, not a generic technical assessment.
+
+────────────────────────────────────────
+PROCESS SUMMARY
+────────────────────────────────────────
+CV screened as non-standard: economist not an engineer, academic-weight credential set, no ML stack markers. Interview conducted 8 May 2026. Technical depth limited to ML engineering but problem solving and reasoning above expectation. GenAI readiness low. Held for follow-up on advisory or causal analytics track — not a proceed on current AI Engineer / DS delivery role.

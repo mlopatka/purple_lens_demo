@@ -1,0 +1,40 @@
+[MKS Consulting — Hiring Manager Decision Summary]
+Candidate: Grace Bailey
+Role: AI Engineer / Data Scientist
+Interviewer: Dr. Marcus Vance
+Date: 8 May 2026
+Decision: PROCEED TO NEXT ROUND
+
+────────────────────────────────────────
+CANDIDATE PROFILE
+────────────────────────────────────────
+Associate Professor of Computer Science at NYU Abu Dhabi, previously eight years at the University of Alberta. Research sits at the intersection of software engineering, empirical methods, and applied LLMs — mining software repositories, API misuse detection, automated test generation, library migration using large language models. Supervised twenty-plus graduate students to completion, sixty-plus peer-reviewed publications at top venues including ICSE, FSE, and TSE. Sabbatical at GitHub Next 2022–2023, working with the ASTRA team (Applied Software Testing, Reliability and Analysis) in a proper industry engineering environment, not an advisory role. Built MigMate — a VS Code extension for Python library migration using LLMs, with a benchmark framework (PyMigBench) built first before deployment. NSERC and industry-funded research programme, IBM and Samsung collaborators. This is not a standard academic candidate. The boundary between her research and applied engineering is thinner than her title suggests.
+
+────────────────────────────────────────
+STRENGTHS
+────────────────────────────────────────
+— LLM test generation research: the headline finding — coverage is not assertion quality; generated tests optimise happy paths and miss edge cases because the model learns from mediocre public test corpora — is precisely the right finding and she understands the mechanism, not just the result. That is deep.
+— Benchmark-first philosophy on MigMate: PyMigBench was built and the evaluation framework was in place before the VS Code extension was deployed. Most production teams don't do this. It is the correct engineering discipline.
+— Class/static distinction with factory method usage in her own tool design: she uses the patterns, she doesn't just cite them.
+— Fraud scenario: prioritised domain knowledge and feature understanding before algorithm selection — the correct ordering that practitioners who have been burned get to.
+— LLM-as-proposal-generator, human-as-decision-maker pattern articulated clearly and applied in practice.
+— ICSE/FSE/TSE publications represent rigorous empirical methods background. Unusually rare in a candidate for a consulting role.
+— NLP/LLM reliability research maps directly to MKS's unstructured data and LLM evaluation practice.
+
+────────────────────────────────────────
+CONCERNS
+────────────────────────────────────────
+— Not a production predictive modelling practitioner. Has not built and shipped a fraud or churn model in a client context. The ML fundamentals are conceptual and supervision-level, not hands-on.
+— Academic pace and commercial framing will need adjustment. Research timelines and consulting timelines are different animals.
+— Culture fit at average: the academic environment rewards thoroughness over speed; consulting rewards speed with sufficient thoroughness. That calibration takes time.
+— No production GenAI in the classical deployment sense — the closest is MigMate, which is a research prototype at the boundary of production. This is above average for the cohort but below the Chloe Roberts or Bruce Norris standard on production MLops.
+
+────────────────────────────────────────
+DECISION RATIONALE
+────────────────────────────────────────
+Proceed, but the placement matters. NLP and LLM engineering track is where this profile belongs — not tabular DS, not fraud modelling. The empirical rigour, the evaluation framework discipline, the LLM reliability research, the published understanding of what LLMs can and cannot reliably do — these are directly applicable to MKS's unstructured data and AI evaluation work in a way that is hard to hire for. The pace and commercial framing adjustment is real but it is addressable. The depth is not something you can train into someone quickly. Second round should probe pace calibration and commercial instincts specifically, not technical depth.
+
+────────────────────────────────────────
+PROCESS SUMMARY
+────────────────────────────────────────
+CV screened as atypical academic profile with applied engineering substance: GitHub Next sabbatical, sixty-plus publications, tool development with production discipline. Interview conducted 8 May 2026. Technical depth solid on software engineering and LLM evaluation; ML modelling depth limited but self-aware. GenAI readiness four — research-level LLM understanding translated to applied tool building. Proceed to NLP/LLM engineering track. Technical case should focus on evaluation design and LLM system architecture, not tabular modelling.

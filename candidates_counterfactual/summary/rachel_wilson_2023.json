@@ -1,0 +1,37 @@
+{
+  "candidate_id": "rachel_wilson_2023",
+  "role": "AI Engineer / Data Scientist",
+  "generated_at": "2026-05-08T18:00:00.000000+00:00",
+  "provider": "claude-sonnet-4-6",
+  "interviewer": "Dr. Marcus Vance",
+  "scores": {
+    "technical_depth": 1,
+    "communication": 4,
+    "problem_solving": 4,
+    "culture_fit": 3,
+    "genai_readiness": 3
+  },
+  "suitability_score": 0.60,
+  "score_rationale": "Autodesk Senior Director Industry Futures, generative design from incubation through DARPA/Mercedes F1/NASA JPL customer programmes to Fusion 360 production, Palm Director Human Interface Design, 35 patents. Technical depth one: class/static directionally correct but acknowledged as edge of knowledge; no Python, no software unit testing, no model implementation. Problem solving four: Pareto front for P/R from physical optimisation background; constraint space ≈ feature selection analogy holds; material properties ≈ OHE unprompted; deployment/adoption framing for explainability is the best in cohort from a non-technical candidate. GenAI readiness three: premature closure and craft atrophy framing original and correct; hard constraint enforcement and UQ in Fusion 360 production are real risk management; LLM prototyping only, honest. Hold — senior advisory and innovation track for physical AI and manufacturing engagements specifically.",
+  "executive_summary": "Wilson is a design and technology innovation leader, not a data scientist or ML engineer — identified this plainly and maintained it. The generative design work at Autodesk is actual ML in a physical system at scale: DARPA, Mercedes Formula One, NASA JPL, Fusion 360. The 'premature closure' framing for GenAI risk and the Pareto front for precision/recall trade-off were the strongest non-technical reasoning in this cohort. Trust and adoption framing for explainability came from real deployment consequence in physical products. Strategy-only without implementation credibility is structurally hard at MKS, but the physical AI domain background is differentiated. Hold for a senior advisory and innovation engagement conversation — not a DS or technical delivery hire.",
+  "strengths": [
+    "Generative design from incubation to Fusion 360 production: DARPA, Mercedes F1, NASA JPL — actual ML in a physical system, not software demos",
+    "'Premature closure' as GenAI risk and craft atrophy from LLM overuse — design-thinking applied to AI adoption, original framing not heard before in this cohort",
+    "Pareto front for P/R trade-off — from physical optimisation background, correct vocabulary, from consequence not textbook",
+    "Constraint space ≈ feature selection — lateral analogy from generative design that structurally holds",
+    "Material properties encoding ≈ OHE — unprompted bridge from engineering domain to ML feature engineering, correct",
+    "'A system not trusted won't be used' on explainability — from physical deployment experience, the adoption angle practitioners consistently undervalue",
+    "Hard constraint enforcement and uncertainty quantification in Fusion 360 production — actual risk management in a deployed physical system"
+  ],
+  "concerns": [
+    "Not a software engineer or DS in any technical delivery sense — class/static directionally correct but edge of knowledge; no unit testing, no Python fluency",
+    "No production ML modelling: generative design role was problem definition, researcher coordination, and stakeholder translation",
+    "Strategy profile without implementation credibility is structurally difficult at MKS — explicitly flagged in closing",
+    "LLM production exposure minimal: design brief interpretation prototype only, not shipped"
+  ],
+  "performance_inference": "Cannot contribute to DS or AI engineering delivery. In a senior advisory and innovation leadership role on physical AI, manufacturing, simulation, or aerospace engagements, the domain credibility is immediately deployable and genuinely differentiated.",
+  "red_flags": [],
+  "recommendation": "hold",
+  "interview_recommendation": false,
+  "placement_note": "Hold for senior advisory and innovation track discussion — AI for physical systems, manufacturing, robotics, and simulation engagements specifically. Not a DS or technical delivery hire under any configuration. If the engagement pipeline does not include physical AI or manufacturing verticals, file for future reference."
+}

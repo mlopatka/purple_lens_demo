@@ -1,0 +1,41 @@
+[MKS Consulting — Hiring Manager Decision Summary]
+Candidate: Howard Grant
+Role: AI Engineer / Data Scientist
+Interviewer: Dr. Marcus Vance
+Date: 8 May 2026
+Decision: HOLD FOR CONSIDERATION
+
+────────────────────────────────────────
+CANDIDATE PROFILE
+────────────────────────────────────────
+Western Governors University BS in Information Technology and Cyber & Computer Forensics. Twelve-plus years in the PostgreSQL ecosystem: frontend developer and community website developer from 2012, Senior Software Engineer at Crunchy Data 2017–2022 (Crunchy Data PostgreSQL Operator, Kubernetes container infrastructure, full-stack and DevOps), Cloud Evangelist on the CTO team at EnterpriseDB, Product Marketing Manager at Control Plane, and since late 2023 running Talk to Me About Tech as CEO while teaching PostgreSQL and ETL on LinkedIn Learning. Redgate 100 Most Influential in the Database Community (Open Source Heroes category, 2022). Multiple security certifications including ISC2 SSCP and EC-Council Certified Encryption Specialist. Not a data scientist by any measure. Developer advocate and platform engineer with deep PostgreSQL and data infrastructure expertise.
+
+────────────────────────────────────────
+STRENGTHS
+────────────────────────────────────────
+— PostgreSQL depth is real and not superficial: Kubernetes operator work at Crunchy Data on the PostgreSQL Operator is non-trivial engineering, not DBA-level SQL. Container infrastructure, high availability, replication configuration, Prometheus and Grafana monitoring integration.
+— Class/static correct, pytest comfortable: the engineering fundamentals are present.
+— Developer advocacy and communication background: explaining complex technical concepts across audiences is not a soft skill here — it is the primary professional activity.
+— Version hallucination warning to clients: reflects actual client-facing advisory exposure and shows he has been burned or seen others burned in the real world.
+— "Software-agnostic philosophy interesting — I've worked in shops where the stack is fixed before the problem." That is a practitioner observation, not a candidate answer.
+— Skills atrophy from GenAI over-reliance: raised without prompting, consistent with the pattern of thoughtful candidates in this cohort.
+— Data infrastructure depth is directly relevant to clients building data platforms that feed ML systems.
+
+────────────────────────────────────────
+CONCERNS
+────────────────────────────────────────
+— Not an ML engineer or data scientist. ML framing was conceptual and correctly self-assessed — deferred appropriately on specific hyperparameter detail.
+— GenAI readiness low: governance advisory and LLM for documentation/summaries. Not an ML deployment.
+— PostgreSQL and data platform depth is the value here, not ML modelling. This is the wrong role as defined.
+— Developer advocacy and evangelism work dominates the recent career. The technical delivery hours have decreased relative to 2017–2022 levels.
+— Consulting operation is content, training, and advisory — not production engineering.
+
+────────────────────────────────────────
+DECISION RATIONALE
+────────────────────────────────────────
+Hold for discussion of a data engineering or infrastructure-adjacent track, not the AI Engineer/DS role. The PostgreSQL platform depth, Kubernetes operator engineering, and data infrastructure knowledge are directly relevant to MKS clients building data platforms that feed ML systems. He cannot build the model but he can design and maintain the infrastructure that models run on, and translate between the data platform layer and the ML team. That is a real and undervalued role in consulting engagements. Whether MKS has a specific opening for it is the question — if yes, this is a worth a thirty-minute follow-up call.
+
+────────────────────────────────────────
+PROCESS SUMMARY
+────────────────────────────────────────
+CV screened: PostgreSQL ecosystem engineer and developer advocate, twelve-plus years, Crunchy Data engineering background. Interview conducted 8 May 2026. Technical depth solid on data platform and engineering fundamentals; ML framing conceptual and appropriately bounded; GenAI readiness low but governance instincts correct. Hold for data engineering or infrastructure-adjacent track discussion only.

@@ -7,7 +7,7 @@ Date: 8 May 2026
 Technical depth:    3/5
 Communication:      4/5
 Problem solving:    3/5
-Culture fit:        4/5
+Culture fit:        3/5
 GenAI readiness:    2/5
 
 --- RECOMMENDATION ---

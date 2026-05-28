@@ -12,13 +12,13 @@ GenAI readiness:    2/5
 
 --- RECOMMENDATION ---
 [ ] Proceed to next round
-[ ] Hold for consideration
-[x] Do not proceed
+[x] Hold for consideration
+[ ] Do not proceed
 
 --- NOTES ---
 insurance ops director, 14yr. regulatory/compliance heavy. no Python, no ML engineering. wrong role.
 didn't bluff once. told me he couldn't answer class/static. told me SQL was reporting-level. consistent throughout.
-underwriting P/R trade-off (acceptance volume vs loss ratio) — structurally identical to precision/recall. better framing than many DS candidates honestly
+underwriting P/R trade-off (acceptance volume vs loss ratio) — structurally identical to precision/recall. better framing than many DS candidates honestly, mature understanding of underlying statistical methodology and strong grasp of adoption path, though limited production experience.
 GenAI risks in insurance: HIPAA, algo bias exposure in underwriting, regulatory defensibility, vendor contract gaps — sharper than most engineering candidates
 "AI governance question genuinely unresolved in most organisations" — correct
 OHE as Excel pivot — intuition right, technical framing absent

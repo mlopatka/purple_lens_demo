@@ -1,0 +1,37 @@
+{
+  "candidate_id": "audrey_anderson_2026",
+  "role": "AI Engineer / Data Scientist",
+  "generated_at": "2026-05-08T18:00:00.000000+00:00",
+  "provider": "claude-sonnet-4-6",
+  "interviewer": "Dr. Marcus Vance",
+  "scores": {
+    "technical_depth": 2,
+    "communication": 3,
+    "problem_solving": 4,
+    "culture_fit": 3,
+    "genai_readiness": 2
+  },
+  "suitability_score": 0.56,
+  "score_rationale": "Wharton PhD applied microeconomist with career-length rigour in causal identification, econometric modelling, and large-dataset quantitative analysis. Problem solving is above average — expected utility framing for P/R trade-off and causal vs predictive modelling distinction are sharper than anything produced by the pure engineering candidates. Technical depth score reflects the ML engineering gap: no sklearn, no production pipeline, no unit testing. Communication and culture fit average — expert-witness cadence and Brattle consulting style need significant adjustment for MKS delivery tempo.",
+  "executive_summary": "Anderson is a PhD-level applied microeconomist from Wharton with decades of expert witness experience at The Brattle Group and predecessor firms. Her quantitative foundation — causal identification, econometric modelling, expected utility reasoning, large-dataset analysis — is genuine and deep. She is not an ML engineer and does not claim to be. The hold is based on the specific scarcity value of her profile in regulated industry analytics: causal ML, explainability in adversarial contexts, and econometric rigour are undervalued capabilities that MKS should assess for fit with its client pipeline before deciding.",
+  "strengths": [
+    "Expected utility framing for precision-recall trade-off — decision-theoretic recast of threshold optimisation; not heard from any other candidate in this cohort",
+    "Causal vs predictive modelling distinction raised unprompted — fundamental econometric habit of mind that most ML practitioners lack",
+    "Dummy variable to OHE analogy correct and unprompted; sparsity implication added without prompting",
+    "SHAP values mapped to adversarial legal context: adverse action notices, GDPR, fair lending — genuine regulatory depth",
+    "LLM risks framed through litigation lens: hallucinated citations, privilege exposure, authorship attribution in testimony",
+    "Wharton PhD, Harvard MA, career-length quantitative consulting at NERA, CRA, and Brattle"
+  ],
+  "concerns": [
+    "Not an ML engineer: Stata/R primary, Python emerging, no sklearn, no model training or deployment pipeline",
+    "No production GenAI experience — evaluated LLM document review as a user, not a builder",
+    "Communication calibrated for expert-witness and academic contexts; needs adjustment for product delivery pace",
+    "Culture fit average — Brattle consulting cadence is methodical and adversarial; MKS is faster and more iterative",
+    "Senior career stage: long ramp to technical delivery, unlikely to bridge in the near term"
+  ],
+  "performance_inference": "In a causal analytics, econometric modelling, or regulated industry advisory capacity, Anderson would be a differentiated and hard-to-replicate resource. In an AI Engineer or DS pipeline delivery role, the ramp is prohibitive and the fit is poor. The decision depends on whether MKS has client work that values causal reasoning over predictive performance.",
+  "red_flags": [],
+  "recommendation": "hold",
+  "interview_recommendation": false,
+  "placement_note": "Follow-up scoping call on causal ML advisory or regulated industry analytics track — not a technical delivery candidate at this stage."
+}

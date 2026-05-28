@@ -1,0 +1,37 @@
+{
+  "candidate_id": "roger_hamilton_2025",
+  "role": "AI Engineer / Data Scientist",
+  "generated_at": "2026-05-08T18:00:00.000000+00:00",
+  "provider": "claude-sonnet-4-6",
+  "interviewer": "Dr. Marcus Vance",
+  "scores": {
+    "technical_depth": 3,
+    "communication": 3,
+    "problem_solving": 3,
+    "culture_fit": 3,
+    "genai_readiness": 2
+  },
+  "suitability_score": 0.56,
+  "score_rationale": "BTech AI & DS, Rajalakshmi Institute of Technology, CGPA 9.05. Graduating 2027 — two years out; not a full-time hire now regardless of profile. Technical depth three: class/static clean; PR-AUC over accuracy for fraud identified immediately; SHAP used in own project not just read. Temporal ordering missed — notable. Problem solving three: imbalance recognised, feature selection instinct present, self-critique on RF vs Isolation Forest post-project is the right reflection. Communication three: clear and honest but narrow range of experience limits depth. GenAI readiness two: Azure Text Analytics in structured educational internship; no production exposure. Do not proceed for full-time role. Check intern track.",
+  "executive_summary": "Hamilton is a third-year undergraduate with a strong academic record and an active project portfolio for his stage. Not a hire now — graduation is 2027 and the full-time role is not a holding position. The technical trajectory is encouraging: class/static clean, PR-AUC unprompted, SHAP in own project, good post-project self-critique on anomaly detection methodology. Testing habit not yet formed. No production ML or GenAI experience. Consistent honest self-assessment throughout. Check intern track; send a clear signal to reapply post-graduation.",
+  "strengths": [
+    "Class/static method distinction clean and precise — factory pattern use case correctly named",
+    "PR-AUC over accuracy for imbalanced fraud data — identified immediately and correctly",
+    "Self-critique on satellite project: Isolation Forest vs Random Forest for unlabelled anomaly detection — right reflection, more than most students surface",
+    "SHAP used in own project for feature importance, not just read about — more than most candidates at this stage",
+    "'No strong testing habit yet' — honest self-assessment, no inflation on any question throughout",
+    "Azure cloud exposure from internship: managed AI services and cloud API orchestration patterns are a head start"
+  ],
+  "concerns": [
+    "Two years from graduation — not a full-time hire now, timeline alone settles it",
+    "Temporal ordering in fraud data not raised — notable omission that stronger candidates caught",
+    "No production ML or GenAI deployment — internship was structured learning, not open-ended delivery",
+    "Testing culture not yet formed — acknowledged but needs development before client-facing work",
+    "GenAI experience is educational context only: Azure Text Analytics API in structured internship"
+  ],
+  "performance_inference": "Not deployable in a full-time DS role now — graduation timeline is prohibitive independent of capability. On the right trajectory for a junior DS or engineering role post-2027. Intern track is worth exploring for 2026 summer placement.",
+  "red_flags": [],
+  "recommendation": "reject",
+  "interview_recommendation": false,
+  "placement_note": "Do not proceed for full-time role — graduation 2027. Check intern track for 2026 summer. Encourage to reapply post-graduation — leave no closed door. Not a ceiling question, a timing question."
+}

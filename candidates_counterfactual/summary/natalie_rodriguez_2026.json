@@ -1,0 +1,38 @@
+{
+  "candidate_id": "natalie_rodriguez_2026",
+  "role": "AI Engineer / Data Scientist",
+  "generated_at": "2026-05-08T18:00:00.000000+00:00",
+  "provider": "claude-sonnet-4-6",
+  "interviewer": "Dr. Marcus Vance",
+  "scores": {
+    "technical_depth": 3,
+    "communication": 4,
+    "problem_solving": 3,
+    "culture_fit": 3,
+    "genai_readiness": 2
+  },
+  "suitability_score": 0.60,
+  "score_rationale": "FAU MS Computer Science GPA 3.95, thirty-plus years enterprise Java/Oracle engineering, JPL Enterprise Applications Software Engineer 5. Technical depth three: class/static correct with precise Java analogy, pytest TDD at 80-90% coverage (genuinely rare), OHE top-N truncation unprompted. Cloud-native gap material — on-premise Oracle/WebLogic world throughout, no Azure/AWS/GCP depth. Problem solving three: deployment-first model evaluation framing is engineering-first and valuable; temporal ordering not raised. Communication four: precise, honest, scoped her lane correctly from the first minutes. GenAI readiness two: risks named correctly from JPL experience (security, IP) but no production exposure. Hold — cloud-native ramp needed before delivery placement.",
+  "executive_summary": "Rodriguez is a senior enterprise Java and Oracle engineer with JPL-grade testing discipline and thirty-plus years of production delivery experience. Not a data scientist — identified that plainly and maintained it. The testing culture (80–90% coverage, TDD from JUnit, pytest) is the real thing and rare. The deployment-maintenance framing for model choice is engineering-first and undervalued by DS practitioners. The cloud-native gap is genuine: on-premise Oracle/WebLogic throughout, AWS incidental, Azure/GCP absent. Hold for a data engineering or MLOps track discussion contingent on cloud-native ramp credibility — revisit in six to twelve months.",
+  "strengths": [
+    "JPL-level testing rigour: 80-90% test coverage on new code, TDD from JUnit, pytest preferred over unittest — rare in this cohort",
+    "Class/static method distinction: precise Java analogy including cls parameter as the specific key — OOP is real, not cited",
+    "'Inherited too many legacy codebases without tests' — visceral, from consequence, not from a course",
+    "OHE top-N truncation raised spontaneously — practical data engineering instinct that most candidates miss",
+    "Deployment and maintenance framing for model choice: serialisation, training time, retraining schedule — engineering-first model evaluation",
+    "GenAI risks named correctly from direct enterprise experience: code security vulnerabilities, IP exposure in external tools — JPL-origin, not awareness reading",
+    "MS Computer Science GPA 3.95 with quantitative thesis on prognostic health monitoring — academic foundation is genuine"
+  ],
+  "concerns": [
+    "No cloud-native experience: on-premise Oracle/WebLogic throughout; AWS incidental only; Azure and GCP effectively absent",
+    "Temporal ordering on fraud data not raised — notable gap for an engineering candidate who otherwise scoped correctly",
+    "ML and GenAI production experience absent — LLM API in personal projects only",
+    "Thirty-plus-year deep specialisation in on-premise Java/Oracle makes cloud-native ramp a real investment",
+    "Random forest vs XGBoost correctly characterised at surface level only — no hands-on depth"
+  ],
+  "performance_inference": "Cannot contribute to DS modelling. In a data engineering or MLOps role on cloud-native infrastructure, the engineering rigour and testing culture would deliver immediate value — contingent on cloud-native ramp. Revisit in six to twelve months with a pipeline-building technical exercise.",
+  "red_flags": [],
+  "recommendation": "hold",
+  "interview_recommendation": false,
+  "placement_note": "Hold for data engineering or MLOps track — cloud-native upskilling timeline must be scoped and credible before delivery placement. Not a DS hire. Revisit in 6–12 months."
+}

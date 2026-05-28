@@ -1,0 +1,43 @@
+[MKS Consulting — Hiring Manager Decision Summary]
+Candidate: Stella Foster
+Role: AI Engineer / Data Scientist
+Interviewer: Dr. Marcus Vance
+Date: 8 May 2026
+Decision: PROCEED TO NEXT ROUND
+
+────────────────────────────────────────
+CANDIDATE PROFILE
+────────────────────────────────────────
+B.Eng. Electrical Engineering, University of Victoria. MBA Ivey (University of Western Ontario), 94th percentile GMAT. Twenty-five-plus years in consulting, founded IGENO in 2000. Career origin at Accenture (Andersen Consulting) in the early nineties — AT&T Wireless, Sea-Land, Gas & Fuel Corporation of Victoria, BC Gas. TELUS corporate web presence management. IGENO practice from 2000 to present across healthcare, financial services (Canaccord Capital), automotive (HGregoire), hospitality, retail (Best Buy/Future Shop), e-commerce (Realtor.com), tourism (Tourism Vancouver, Visit Pittsburgh). Primary engagement since 2020: Provincial Health Services Authority (PHSA) — designed and led multi-tenant analytics/BI capability for the PRISM clinical registry (cardiac, trauma, stroke, organ donation). Technologies: Microsoft Fabric, Lakehouse, Data Factory, Apache Spark, Python Notebooks, PowerBI. Record counts exceeding 100 million. Terabyte-scale storage. Also full-stack developer on PRISM in TypeScript, GraphQL, React, Azure SQL. UBC Adjunct Professor 2020–2023 (Data Analytics, Master of Food and Resource Economics). MongoDB World NYC speaker 2019. VanMUG co-organiser. Microsoft Fabric Ignite Challenge 2024 (9 badges).
+
+────────────────────────────────────────
+STRENGTHS
+────────────────────────────────────────
+— PHSA PRISM at terabyte scale and 100M+ records using Microsoft Fabric, Lakehouse, and Spark: this is not a portfolio project. This is production data engineering at a scale most candidates in this cohort haven't touched.
+— Healthcare GenAI in production: Azure OpenAI on a tenanted endpoint (Canadian data residency), anonymised IDs in prompt only, human review gate before output delivery, FOIPPA audit logging on every prompt and response. That is a complete risk management framework, documented and implemented, not gestured at.
+— Temporal ordering on fraud data — raised unprompted. Same tell as Chloe Roberts. Practitioners catch it; everyone else misses it.
+— Dynamic SQL pivot for one-hot encoding: described the standard CASE WHEN approach correctly, and then spontaneously flagged the maintenance cost of dynamic CASE generation when the keyword list evolves. That is real operational experience with the pattern.
+— XGBoost early stopping: went directly to it without prompting. Understands that unlike random forest, more XGBoost trees past the optimum point introduces overfitting — not a standard answer.
+— SHAP → clinician explanation: bridges from technical SHAP output to what a clinician or administrator would need to understand the result. Knows her audience.
+— Better features as a third option on the precision/recall trade-off — not just threshold tuning. The underrated lever that data engineers with production experience reach for.
+— "Inherited too many legacy codebases without tests" — same visceral statement as the JPL candidate. Testing culture is real and from consequence. Jest and pytest polyglot, CI/CD in Azure DevOps.
+— Class/static: textbook answer with concrete from_dict factory method example unprompted — uses the concept, doesn't just recall it.
+— Microsoft Fabric production experience at PHSA scale is differentiated — few candidates in this pipeline have it at that depth.
+— Both sides of the table: twenty-five years of client-facing consulting means she understands how MKS engagements actually work.
+
+────────────────────────────────────────
+CONCERNS
+────────────────────────────────────────
+— ML modelling depth is moderate. She said it plainly: data engineering and solutions architect first, ML third. Gradient boosting, XGBoost, random forest — framing and operational knowledge correct, deep hyperparameter tuning is not primary experience.
+— Deep learning and NLP are not her domain — the unstructured data practice is a gap.
+— Consultant-founder independence for twenty-five years: integration into a matrix team structure where she is not the lead may require adjustment.
+
+────────────────────────────────────────
+DECISION RATIONALE
+────────────────────────────────────────
+Foster is one of the strongest engineering profiles in this cohort. The combination of terabyte-scale Fabric and Lakehouse experience, healthcare data governance at the FOIPPA compliance level, production GenAI with complete risk management, and temporal ordering caught unprompted — that is a differentiated set. The ML modelling limitation is real and she named it accurately: she is not the person to own a deep learning project. She is the person to build the infrastructure that makes the deep learning project possible, and to advise a client on what that infrastructure should look like. That is a valuable and deployable profile at MKS. Fast-track to round 2. The technical assessment should be a data engineering and pipeline case — not a modelling theory case.
+
+────────────────────────────────────────
+PROCESS SUMMARY
+────────────────────────────────────────
+CV screened: B.Eng. Electrical + MBA Ivey, IGENO founder, 25+ years consulting, PHSA PRISM multi-tenant analytics (Microsoft Fabric/Lakehouse/Spark, 100M+ records, terabyte-scale), UBC Adjunct Professor. Interview conducted 8 May 2026. Technical depth strong on data engineering and cloud platforms; ML modelling moderate and accurately self-assessed; healthcare GenAI production risk management documented and complete; temporal ordering unprompted; XGBoost early stopping unprompted; dynamic pivot maintenance cost unprompted; testing culture real. Proceed to round 2 — data engineering case exercise. One of the best engineering profiles in this cohort.

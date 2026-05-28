@@ -1,0 +1,41 @@
+[MKS Consulting — Hiring Manager Decision Summary]
+Candidate: Natalie Rodriguez
+Role: AI Engineer / Data Scientist
+Interviewer: Dr. Marcus Vance
+Date: 8 May 2026
+Decision: HOLD FOR CONSIDERATION
+
+────────────────────────────────────────
+CANDIDATE PROFILE
+────────────────────────────────────────
+Florida Atlantic University MS Computer Science, GPA 3.95, thesis on software frameworks for prognostic health monitoring of ocean-based power generation. BS Computer Science GPA 3.731. Thirty-plus years in enterprise software engineering: electronics lab technician origin (fibre-optic and electro-optical systems), then Java and Oracle stack from the mid-nineties forward. Office Depot Developer Lead building Oracle ADF applications for the merchandising organisation from 2002–2012. Federal Reserve Bank of Kansas City through OTSI. Since 2016 at NASA's Jet Propulsion Laboratory — first as BIAS Corporation Sr. Oracle ADF Developer, then since 2018 as Enterprise Applications Software Engineer 5 (direct): Oracle WebLogic 12c, Oracle SOA platform (BPEL, OSB, Java EJB with JPA), database model design, junior staff mentorship, architecture documentation. On-premise Java/Oracle world throughout. Not a data scientist. Said so plainly.
+
+────────────────────────────────────────
+STRENGTHS
+────────────────────────────────────────
+— Class/static method distinction: precise, unprompted Java analogy including the cls parameter as the specific key. OOP is real, not cited.
+— Test-driven development from JUnit, pytest preferred over unittest — 80–90% test coverage on new production code. JPL-level testing rigour is genuinely rare in this cohort.
+— "Inherited too many legacy codebases without tests" — visceral and from experience, not from a talk or a course. That calibration came from consequence.
+— OHE top-N truncation raised spontaneously when describing the PIVOT to sparse matrix output. Practical data engineering instinct — most candidates miss it.
+— Deployment and maintenance framing for model choice: "how long does training take, how is serialisation supported, what are the maintenance characteristics?" Engineering-first model evaluation perspective that data scientists often undervalue.
+— GenAI risks named correctly in enterprise context: generated code with logic errors or security vulnerabilities, IP exposure through proprietary code in external tools — both from direct JPL experience, not awareness reading.
+— MS Computer Science with quantitative thesis on prognostic health monitoring — the academic foundation is genuine, not decorative.
+
+────────────────────────────────────────
+CONCERNS
+────────────────────────────────────────
+— No cloud-native experience: on-premise Oracle/WebLogic throughout. AWS exposure is incidental (S3, some Lambda). Azure and GCP effectively absent. This is the primary gap for MKS delivery teams.
+— Temporal ordering on fraud data: not raised. Notable for an engineering candidate who otherwise scoped the problem correctly.
+— ML modelling theory is awareness-level: random forest vs XGBoost correctly described at a high level, appropriately deferred to DS on specifics. Not a gap in itself — this is an engineering hire — but the ML framing has no hands-on depth.
+— No production ML or GenAI deployment. LLM API experimentation only in personal projects.
+— Thirty-plus-year career in on-premise Java/Oracle is a deep specialisation. Cloud-native ramp at this stage is a real investment, not a short onboarding.
+
+────────────────────────────────────────
+DECISION RATIONALE
+────────────────────────────────────────
+Rodriguez is a senior enterprise Java engineer with JPL-grade testing standards and database model design experience. The engineering fundamentals are solid and the testing culture is the real thing. The cloud-native gap is genuine and material — MKS delivery is Azure ML, SageMaker, Vertex AI, not WebLogic and on-premise Oracle. That gap is addressable but requires specific investment. Hold for a follow-up conversation scoped around cloud platform upskilling timeline and interest in the MLOps and data pipeline engineering track. If the ramp is credible, revisit in six to twelve months with a pipeline-building technical exercise. Not a DS hire under any scenario; potentially a strong data engineering or MLOps hire if the cloud-native gap closes.
+
+────────────────────────────────────────
+PROCESS SUMMARY
+────────────────────────────────────────
+CV screened: FAU MS Computer Science GPA 3.95, thirty-plus years enterprise Java/Oracle engineering, JPL Enterprise Applications Software Engineer 5. Interview conducted 8 May 2026. Engineering fundamentals strong: TDD background, JPL testing rigour, OHE sparsity instinct, deployment-first model evaluation framing. Cloud-native gap material and acknowledged. ML and GenAI awareness only. Hold for data engineering or MLOps track follow-up — cloud-native ramp needs to be scoped and verified before placement.

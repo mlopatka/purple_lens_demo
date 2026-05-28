@@ -1,0 +1,37 @@
+{
+  "candidate_id": "grace_bailey_2026",
+  "role": "AI Engineer / Data Scientist",
+  "generated_at": "2026-05-08T18:00:00.000000+00:00",
+  "provider": "claude-sonnet-4-6",
+  "interviewer": "Dr. Marcus Vance",
+  "scores": {
+    "technical_depth": 3,
+    "communication": 4,
+    "problem_solving": 3,
+    "culture_fit": 3,
+    "genai_readiness": 4
+  },
+  "suitability_score": 0.68,
+  "score_rationale": "Academic CS researcher with genuine applied engineering substance: GitHub Next ASTRA sabbatical, sixty-plus peer-reviewed publications at ICSE/FSE/TSE, benchmark-first LLM tool deployment (MigMate/PyMigBench). Technical depth three reflects the gap in production predictive modelling — she is not a fraud or churn DS practitioner. Depth is in software engineering, empirical methods, and LLM evaluation — directly applicable to unstructured data and AI evaluation practice. GenAI readiness four: research-level LLM understanding translated into applied tool building with correct evaluation discipline. Culture fit three — academic pace and commercial framing will need calibration.",
+  "executive_summary": "Bailey is an Associate Professor with eight years at Alberta and a current position at NYU Abu Dhabi, whose research sits precisely at the LLM evaluation and software engineering reliability boundary that MKS's unstructured data practice needs. The GitHub Next ASTRA sabbatical was proper industry engineering, the PyMigBench benchmark-first philosophy is correct production discipline, and the ICSE/FSE/TSE publication record represents empirical rigour that is rare in consulting candidates. She is not a tabular DS practitioner. The NLP/LLM engineering track is the correct placement.",
+  "strengths": [
+    "LLM test generation research: coverage ≠ assertion quality finding understood mechanistically, not just descriptively",
+    "Benchmark-first on MigMate (PyMigBench before deployment) — correct production philosophy most teams don't practice",
+    "Class/static with factory method usage in her own tool design — uses patterns, not just cites them",
+    "Fraud scenario: domain knowledge and feature understanding prioritised before algorithm selection",
+    "ICSE/FSE/TSE publications — rigorous empirical methods background; rare in consulting candidates",
+    "GitHub Next ASTRA sabbatical: proper engineering environment, not advisory",
+    "LLM reliability research maps directly to MKS unstructured data and LLM evaluation work"
+  ],
+  "concerns": [
+    "No production predictive modelling experience: fraud, churn, tabular ML not in her hands-on background",
+    "Academic pace and commercial framing will require calibration — research timelines and consulting timelines differ",
+    "Culture fit average — thoroughness-over-speed academic habit needs adjustment",
+    "Production GenAI: MigMate is at the research-production boundary, not fully deployed at scale"
+  ],
+  "performance_inference": "In NLP/LLM engineering and AI evaluation work, Bailey would contribute at a level that would be hard to replicate from a pure industry background. In tabular DS or fraud modelling engagements, she would underperform. Placement is the critical variable.",
+  "red_flags": [],
+  "recommendation": "proceed",
+  "interview_recommendation": true,
+  "placement_note": "NLP/LLM engineering track, not tabular DS. Round two: evaluation design and LLM system architecture case. Probe pace calibration and commercial framing specifically."
+}

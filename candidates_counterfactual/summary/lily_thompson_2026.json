@@ -1,0 +1,38 @@
+{
+  "candidate_id": "lily_thompson_2026",
+  "role": "AI Engineer / Data Scientist",
+  "generated_at": "2026-05-08T18:00:00.000000+00:00",
+  "provider": "claude-sonnet-4-6",
+  "interviewer": "Dr. Marcus Vance",
+  "scores": {
+    "technical_depth": 2,
+    "communication": 4,
+    "problem_solving": 3,
+    "culture_fit": 3,
+    "genai_readiness": 2
+  },
+  "suitability_score": 0.56,
+  "score_rationale": "Twenty-year DoD IT Branch Chief career with TS/SCI CI polygraph and MS Public Administration. Technical depth two: class/static correct and better than expected but no Python, no ML tooling, no production engineering. Problem solving three: DoD threat detection analogy to P/R drawn herself and correct; OHE sparsity noted; SHAP read but not implemented — all directionally sound but applied capability absent. Communication four: precise, consistent, never bluffed — stated calibration principle and held it throughout. GenAI readiness two: awareness only, no production exposure. Hold for federal advisory track — clearance is the distinguishing asset.",
+  "executive_summary": "Thompson is a DoD IT Branch Chief and twenty-year USAF officer, not a data scientist or ML engineer. The technical depth is at the IT governance and leadership layer. What distinguishes this profile is the TS/SCI with CI polygraph and the operational AI risk framing from consequence — she drew the DoD threat detection false alarm analogy to precision/recall herself. That is not a technical hire. It is an advisory and federal AI governance conversation. Clearance portability to private sector consulting needs explicit verification before proceeding.",
+  "strengths": [
+    "DoD threat detection false alarm analogy to P/R trade-off — drew it herself, unprompted, from operational consequence",
+    "Class/static method distinction correct — better than expected given the background",
+    "Consistent calibration principle: stated 'I'd rather be upfront than overstate it' and ran it throughout without deviation",
+    "OHE sparsity concern noted — directionally correct instinct on high-cardinality encoding",
+    "SHAP framing honest: read about it, not implemented — consistent with overall calibration",
+    "TS/SCI with CI polygraph — real credential for federal and defence-adjacent AI governance engagements",
+    "Twenty years of DoD IT governance and operational leadership — AI risk instincts are structural"
+  ],
+  "concerns": [
+    "No Python, no scikit-learn, no model training, no unit testing — technical gap is a background question not a ramp question",
+    "No production ML or GenAI deployment of any kind",
+    "MS Public Administration and Government Law is not a technical credential for this role",
+    "Career is IT infrastructure and leadership, not engineering or data science",
+    "Clearance portability to private sector consulting context needs explicit verification before scheduling"
+  ],
+  "performance_inference": "Cannot deliver in AI Engineer or DS modelling role. In a federal AI governance, advisory, or responsible AI strategy capacity with defence or government clients, the TS/SCI clearance and DoD operational risk framing are directly deployable — contingent on clearance portability.",
+  "red_flags": [],
+  "recommendation": "hold",
+  "interview_recommendation": false,
+  "placement_note": "Hold for advisory track conversation specifically on federal AI governance. Clearance portability to consulting context must be confirmed first. Not a technical delivery hire under any configuration."
+}

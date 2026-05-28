@@ -1,0 +1,39 @@
+[MKS Consulting — Hiring Manager Decision Summary]
+Candidate: Derek Murray
+Role: AI Engineer / Data Scientist
+Interviewer: Dr. Marcus Vance
+Date: 8 May 2026
+Decision: HOLD FOR CONSIDERATION
+
+────────────────────────────────────────
+CANDIDATE PROFILE
+────────────────────────────────────────
+Indiana State University — Insurance and Risk Management with a focus in Political Science and Criminology. Certified Insurance Counselor, CA Workers Compensation Claims Adjuster licence, PMP and Six Sigma Black Belt in progress. Fourteen years as Director of Operations at an insurance agency: HIPAA, Fair Credit Act, state and federal insurance law compliance; full P&L and budget responsibility ($6M+); underwriting authority on property and casualty, professional liability, and life and health lines; M&A integration including data systems. Prior to that, a brief period doing content and UX work for retail and service websites. He is not a programmer, not a data scientist, not even close to it — and he said so in the first three minutes, clearly and without embarrassment. He sat through every technical question anyway, answered what he could, flagged what he couldn't, and never bluffed once.
+
+────────────────────────────────────────
+STRENGTHS
+────────────────────────────────────────
+— GenAI risks in insurance: HIPAA exposure in uncontrolled models, algorithmic bias in underwriting decisions (live regulatory exposure), regulatory defensibility of AI-influenced coverage decisions, vendor contract and liability gaps in third-party AI tools. Sharper and more specific than most engineering candidates I interview. These are the things that MKS clients in financial services and insurance actually worry about.
+— Underwriting precision-recall analogy: tightening acceptance criteria reduces loss ratios but loses volume — that is the precision-recall trade-off, stated correctly from domain knowledge without being told what it maps to. Better framing than many DS candidates give.
+— "AI governance question genuinely unresolved in most organisations" — correct, and a statement that comes from fourteen years of watching regulatory environments evolve.
+— OHE intuition as an Excel pivot: technically imprecise but the functional purpose was understood.
+— Honest throughout. Did not bluff. That is not a neutral observation — it is a distinguishing characteristic.
+
+────────────────────────────────────────
+CONCERNS
+────────────────────────────────────────
+— No Python, no ML engineering, no unit testing. This is not a gap — it is the wrong background for the role as defined.
+— SQL at reporting level only: SELECT and basic filtering, not analytical pipeline construction.
+— GenAI experience is as a user and an investigator of governance questions, not as a builder or deployer.
+— Early stages of a reskilling journey: Python basics, SQL fundamentals. Months to years away from technical contribution at the level this role requires.
+— The role is AI Engineer and Data Scientist. He is neither, yet.
+
+────────────────────────────────────────
+DECISION RATIONALE
+────────────────────────────────────────
+Do not proceed on the current role. This is the correct call and he knows it — he essentially said so himself. The hold is not sentimental. Insurance and financial services AI governance is genuinely underserved in the consulting market, and the regulatory defensibility, bias exposure, and vendor management questions he articulated are exactly what MKS's financial services clients need help navigating. If an advisory or strategy-facing track opens, this profile is worth a twenty-minute call. If the team needs an engineer or DS, this is the wrong candidate.
+
+────────────────────────────────────────
+PROCESS SUMMARY
+────────────────────────────────────────
+CV screened as non-technical: insurance operations, risk management, compliance background. No ML or engineering markers. Interview conducted 8 May 2026. Technical depth minimal; domain reasoning on AI governance above expectation. Held for advisory track consideration only — do not proceed on AI Engineer or DS role.

@@ -1,0 +1,41 @@
+[MKS Consulting — Hiring Manager Decision Summary]
+Candidate: Lily Thompson
+Role: AI Engineer / Data Scientist
+Interviewer: Dr. Marcus Vance
+Date: 8 May 2026
+Decision: HOLD FOR CONSIDERATION
+
+────────────────────────────────────────
+CANDIDATE PROFILE
+────────────────────────────────────────
+BS Psychology and Education; MS Public Administration and Government Law. Twenty-year USAF and DoD career: IT Branch Chief, network infrastructure, enterprise systems, cybersecurity — retiring at a senior level with TS/SCI clearance with CI polygraph. No formal CS or engineering degree. No Python background, no ML tooling, no production data science. The clearance and the DoD operational context are the distinguishing facts; everything else in the profile sits at the IT leadership and governance layer.
+
+────────────────────────────────────────
+STRENGTHS
+────────────────────────────────────────
+— Drew the DoD threat detection false alarm analogy to precision/recall herself — unprompted, correct, and from operational consequence, not from reading about it.
+— Class/static method distinction: correct and more precise than expected given the background.
+— "I'd rather be upfront than overstate it" — stated principle, ran it throughout the interview without deviation. No bluffing on any technical question.
+— OHE sparsity concern noted — directionally correct instinct on high-cardinality encoding.
+— SHAP framing honest: read about it, not implemented — consistent with the overall calibration of the interview.
+— TS/SCI with CI polygraph: a real asset in federal and defence-adjacent engagements. Not a soft credential.
+— Twenty years of DoD IT governance and leadership: AI governance, compliance, and risk instincts are structural, not academic.
+
+────────────────────────────────────────
+CONCERNS
+────────────────────────────────────────
+— No Python, no scikit-learn, no model training, no unit testing. Technical depth is at the governance and IT leadership layer only.
+— No production ML or GenAI deployment of any kind. GenAI exposure is awareness-level.
+— MS in Public Administration and Government Law is not a technical credential for this role.
+— Career has been IT infrastructure and leadership, not engineering or data science. No path to core role delivery.
+— Clearance portability to a consulting context needs explicit verification — active DoD contractor status is not automatic.
+
+────────────────────────────────────────
+DECISION RATIONALE
+────────────────────────────────────────
+Thompson cannot deliver in an AI Engineer or DS modelling role. The technical gap is not a ramp question — it is a background question, and the background is IT leadership and federal governance, not engineering. The thing that makes this a hold rather than a no is the TS/SCI with CI polygraph and twenty years of DoD operational context. If MKS lands federal or defence-adjacent AI governance engagements, that combination — clearance, operational AI risk framing from consequence, and senior leadership credibility — is directly deployable. The conversation needed is about advisory and strategy track in a federal AI governance context, not about technical delivery. Confirm clearance portability to private sector consulting before scheduling anything.
+
+────────────────────────────────────────
+PROCESS SUMMARY
+────────────────────────────────────────
+CV screened: DoD IT Branch Chief, twenty-year USAF career, TS/SCI with CI polygraph, MS Public Administration and Government Law. Interview conducted 8 May 2026. Technical depth limited to IT governance and leadership layer; ML and GenAI awareness-level only; honest calibration throughout with no inflation. Hold for advisory track conversation contingent on clearance portability verification — federal AI governance niche. Not a technical delivery hire under any configuration.

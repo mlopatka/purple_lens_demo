@@ -1,0 +1,40 @@
+[MKS Consulting — Hiring Manager Decision Summary]
+Candidate: Amelia Turner
+Role: AI Engineer / Data Scientist
+Interviewer: Dr. Marcus Vance
+Date: 8 May 2026
+Decision: HOLD FOR CONSIDERATION
+
+────────────────────────────────────────
+CANDIDATE PROFILE
+────────────────────────────────────────
+Twenty-plus years of operational meteorology — FSU and University of Hawaii at Manoa trained, Master's thesis on infrasound observations of ocean swells, GPA 3.87 and 3.83 respectively. NWS career through multiple offices including the National Hurricane Center, Eastern Region HQ as Marine Program Manager, then Director of Forecasting and Chief Meteorologist at Surfline since 2012. She implemented SWAN wave modelling into NWS operations, published in Geophysical Research Letters, presented at WMO workshops. She is not a programmer, not a data scientist in the modern ML pipeline sense, and she knows it — said so clearly and repeatedly, without embarrassment, without bluffing on a single technical question. That self-awareness is a differentiating quality. The AMS Joanne Simpson Mentorship Award (inaugural 2012) is not irrelevant — she's someone people trust enough to follow.
+
+────────────────────────────────────────
+STRENGTHS
+────────────────────────────────────────
+— Probabilistic forecasting under high-stakes conditions for twenty years: NHC hurricane advisories, tsunami and coastal inundation services, wave model operational deployment. This is not analogous to data science — it is data science, done in one of the most demanding physical domains that exists.
+— NWP ensemble uncertainty ≈ ML confidence intervals: she bridged that herself, without prompting, correctly. That kind of structural reasoning is rare.
+— False alarm fatigue analogy for precision-recall trade-offs — best framing of the P/R trade-off I have heard in any interview this cycle. Going in my permanent notes.
+— Statistical skill scores, forecast verification, signal processing from her thesis — legitimate quantitative rigour.
+— Communication: five out of five. She explains complex physical concepts cleanly, handles uncertainty language naturally, and asks precise questions.
+— Culture fit is strong: intellectual curiosity, honest about limits, no ego protection behaviour. That's the right personality for consulting work.
+
+────────────────────────────────────────
+CONCERNS
+────────────────────────────────────────
+— No production ML or software engineering experience. Python is task-oriented scripting, not OOP or pipeline development. Unit testing essentially absent.
+— Cannot step into the AI Engineer or Data Scientist seat without significant ramp — months, not weeks, on the engineering side.
+— No production GenAI exposure. LLM tools used for research synthesis and drafting only.
+— XGBoost, SMOTE, scikit-learn vocabulary essentially absent. She was honest about this throughout, which is valuable, but the gap is real.
+— Career-change stage candidate at director level: the personal risk calculus may not match what MKS can offer in the near term.
+
+────────────────────────────────────────
+DECISION RATIONALE
+────────────────────────────────────────
+This is not the right role in its current definition. Putting Turner in an AI Engineer or DS modelling seat would set her up to fail and waste a genuinely unusual profile. The hold is not a soft rejection — it is a signal to have a different conversation. Climate risk, environmental analytics, coastal and marine industry clients, physical AI system evaluation — these are underserved capability areas where her background is rare and not easily purchased. The question for the team is whether there is a domain advisory or strategy track entry point. If yes, twenty minutes to scope it is worth the calendar time. If MKS does not have that track, the honest move is to say so.
+
+────────────────────────────────────────
+PROCESS SUMMARY
+────────────────────────────────────────
+CV screened as non-standard profile — physical science and operations background, no ML stack. Interview conducted 8 May 2026. Technical depth minimal on ML engineering side; domain reasoning and communication consistently excellent. Held for follow-up conversation specifically on advisory or domain consulting track viability. Not a proceed on current role definition.

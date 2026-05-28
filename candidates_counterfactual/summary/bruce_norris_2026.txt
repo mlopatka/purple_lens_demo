@@ -1,0 +1,39 @@
+[MKS Consulting — Hiring Manager Decision Summary]
+Candidate: Bruce Norris
+Role: AI Engineer / Data Scientist
+Interviewer: Dr. Marcus Vance
+Date: 8 May 2026
+Decision: PROCEED TO NEXT ROUND
+
+────────────────────────────────────────
+CANDIDATE PROFILE
+────────────────────────────────────────
+MS Data Science from Duke. Junior DS at Red Hat — anomaly detection pipelines on customer usage data, NLP segmentation of feedback. Then SAS Institute as DS — predictive propensity model improving sales 22% and cutting acquisition costs 17%, automated statistical workflow reducing analysis time 40%, customer segmentation dashboards. Python and SAS primary. Not a framework-agnostic generalist by default, but honest about SAS's position in the ML ecosystem and accurate about it. He has shipped things that moved business metrics. The business outcome framing in his answers was not incidental — it is how he thinks. That translates in consulting.
+
+────────────────────────────────────────
+STRENGTHS
+────────────────────────────────────────
+— Class/static method answer: the inheritance nuance — that cls in a class method passes the subclass in a subclass context — is practitioner knowledge, not a memorised definition. That detail tells you he has actually used it.
+— Target encoding leakage across fold boundaries: raised without prompting. This is one of the specific failure modes that burns production systems and is invisible to people who learned ML from Kaggle tutorials.
+— SMOTE pre-split trap: same. Named it explicitly as a warning before I asked. These are earned instincts.
+— LightGBM as a comparison point to XGBoost: volunteered unprompted, with correct reasoning on training speed for large tabular datasets.
+— Hypothesis library for property-based testing: underused in the DS community. Shows intellectual curiosity beyond the standard toolkit.
+— Production GenAI at SAS: LLM classification pipeline with PII stripped before model calls, held-out validation set for LLM output, keyword-classifier fallback path. Conservative, responsible, and shipped. His framing — "the boring responsible version is often the best in production" — is exactly the right philosophy.
+— Strong questions back: the 40/60 greenfield/rescue split question was pointed and correct. He has been in real engineering environments.
+
+────────────────────────────────────────
+CONCERNS
+────────────────────────────────────────
+— SAS is primary in current role: while he is candid that Python is where the innovation is, the tooling habits of a SAS-heavy environment can create inertia. Worth confirming Python depth on a technical case.
+— Three years of post-Master's experience is solid but not deep. He is mid-level, not senior. Scope of independent decision-making at SAS is not fully clear.
+— No large-scale distributed systems experience mentioned. Spark, Kafka, Flink absent — will matter for some client contexts.
+
+────────────────────────────────────────
+DECISION RATIONALE
+────────────────────────────────────────
+This was one of the cleaner interviews of the cycle. Every technical question landed with a specific, calibrated answer — no hedging, no bluffing, no reaching for vocabulary he did not own. The production GenAI story is exactly what I want to see: small scope, PII discipline, fallback path, validation against labelled data. He hasn't over-claimed it. The fraud modelling walk-through was thorough and included the leakage warnings that separate practitioners from people who have read about it. Proceed to round two. Technical case should probe Python engineering depth and problem-solving under ambiguity — I want to see how he handles a problem he hasn't seen before.
+
+────────────────────────────────────────
+PROCESS SUMMARY
+────────────────────────────────────────
+CV screened positive: Duke MS Data Science, Red Hat and SAS Institute DS roles with business outcome metrics. Interview conducted 8 May 2026. All five dimensions performed at or above standard. GenAI readiness five out of five — only candidate this cycle at that score. Fast-track to round two: technical case exercise.

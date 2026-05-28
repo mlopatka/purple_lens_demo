@@ -5,7 +5,7 @@ Date: 8 May 2026
 
 --- SCORES (1 = poor  ·  3 = acceptable  ·  5 = excellent) ---
 Technical depth:    2/5
-Communication:      4/5
+Communication:      3/5
 Problem solving:    4/5
 Culture fit:        3/5
 GenAI readiness:    2/5
@@ -20,7 +20,7 @@ economist not an engineer. Stata/R primary, Python emerging. OOP thin but didn't
 dummy variable = OHE — came to it naturally. econometrician's frame is correct and she didn't need prompting
 expected utility for P/R trade-off — hadn't heard that framing before. she's right and it's sharp
 causal vs predictive distinction — most ML practitioners never think about this. she raised it herself unprompted
-SHAP in legal/regulatory context — not just technical answer, she has the adversarial use case mapped
+SHAP in legal/regulatory context — not sufficient answer, she has the adversarial use case mapped
 16M DIME records in Stata — large-scale quantitative work, not toy datasets
 GDPR + adverse action + fair lending regulatory frame for explainability — depth from litigation experience
 LLM risks in legal: hallucinated citations, confidential data, authorship. thoughtful, specific

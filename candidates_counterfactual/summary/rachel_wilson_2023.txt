@@ -1,0 +1,41 @@
+[MKS Consulting — Hiring Manager Decision Summary]
+Candidate: Rachel Wilson
+Role: AI Engineer / Data Scientist
+Interviewer: Dr. Marcus Vance
+Date: 8 May 2026
+Decision: HOLD FOR CONSIDERATION
+
+────────────────────────────────────────
+CANDIDATE PROFILE
+────────────────────────────────────────
+University of Nevada Reno, Engineering Technology 1981–1985. Thirty-five patents. Career trajectory from 3D animation studio founder (film, games, Fox Television) through MetaDesign Director of Emerging Technologies to Palm Inc. Director of Human Interface Design — lead inventor on twelve patents including into the Treo 650. Autodesk Director of User Experience Design 2005–2012 (first UXD director, global practice across SF/Singapore/Shanghai), then Senior Director Industry Futures 2013–present: founded Project Dreamcatcher incubation team, developed IP for generative design, 3D printing in metal, and novel interfaces; DARPA, Mercedes Formula One, NASA JPL, Philippe Starck. Generative design's first commercial release into Fusion 360 in 2018. Currently running Industry Futures as independent practice applying AI, robotics, and simulation to architecture, aerospace, transportation, and construction. Not a data scientist or software engineer. Said so clearly in the first two minutes.
+
+────────────────────────────────────────
+STRENGTHS
+────────────────────────────────────────
+— Generative design from incubation through DARPA/Mercedes F1/NASA JPL customer engagements to Fusion 360 production: this is actual ML in a physical system at scale, not software-native demos.
+— "Premature closure" as GenAI risk — design-thinking applied to AI adoption. Craft atrophy from LLM overuse in engineering teams raised in the same breath. Neither framing has come up in this cohort before. Both are correct.
+— Pareto front for precision/recall trade-off — from physical optimisation background, not from a statistics textbook. Correct vocabulary, correct framing, and came from consequence.
+— Constraint space ≈ feature selection — lateral analogy from generative design parameter pruning that structurally holds. Not a prepared answer.
+— Material properties encoding ≈ one-hot encoding — unprompted bridge from engineering domain to ML feature engineering. Correct.
+— "A system not trusted won't be used" on explainability — stated plainly and from real deployment experience in a physical product context. The adoption angle is the thing pure ML practitioners consistently undervalue.
+— Hard constraint enforcement and uncertainty quantification in Fusion 360 production: actual risk management in a deployed physical system where model errors get manufactured.
+— LLM for design brief interpretation framed as prototyping only, not production — honest about where it is.
+
+────────────────────────────────────────
+CONCERNS
+────────────────────────────────────────
+— Not a software engineer or data scientist in any technical delivery sense. Class/static direction correct but acknowledged as edge of knowledge. No unit testing in the software sense. No Python fluency.
+— No production ML modelling: the generative design work was problem definition, researcher coordination, and stakeholder translation — not algorithm implementation.
+— Strategy-only profile without deep implementation credibility is a hard fit at MKS — explicitly flagged in the closing remarks. Advisory without implementation connection is structurally difficult here.
+— LLM production exposure is minimal: design brief interpretation prototype only.
+
+────────────────────────────────────────
+DECISION RATIONALE
+────────────────────────────────────────
+Wilson is wrong for the DS/AI Engineer role as defined. She is not wrong for MKS. The generative design incubation track at Autodesk and the physical AI deployment context — DARPA, Formula One, aerospace — represents a domain credibility that is genuinely differentiated in the manufacturing, robotics, and simulation verticals we are growing into. The Pareto front, constraint space, and trust/adoption framing were the best reasoning in this cohort from a non-technical candidate. The conversation needed is not about another technical assessment; it is about what specific engagement types in the MKS pipeline map to a senior advisory and innovation leadership profile. If that engagement exists or is in the pipeline, this is a thirty-minute call with a practice lead. If it does not, this is a file for future reference.
+
+────────────────────────────────────────
+PROCESS SUMMARY
+────────────────────────────────────────
+CV screened: Autodesk Senior Director Industry Futures, generative design incubation to Fusion 360 production, DARPA/Mercedes F1/NASA JPL customer programmes, 35 patents, Palm Director Human Interface Design. Interview conducted 8 May 2026. Not an engineer or DS — identified clearly and maintained. Problem solving and conceptual ML reasoning strong from physical AI and design optimisation background. Technical depth minimal in software engineering terms. Hold for senior advisory and innovation track discussion on AI for physical systems, manufacturing, and simulation engagements. Not a DS or technical delivery hire.

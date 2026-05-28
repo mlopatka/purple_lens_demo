@@ -1,0 +1,41 @@
+[MKS Consulting — Hiring Manager Decision Summary]
+Candidate: Roger Hamilton
+Role: AI Engineer / Data Scientist
+Interviewer: Dr. Marcus Vance
+Date: 8 May 2026
+Decision: DO NOT PROCEED
+
+────────────────────────────────────────
+CANDIDATE PROFILE
+────────────────────────────────────────
+BTech Artificial Intelligence and Data Science, Rajalakshmi Institute of Technology, Chennai. CGPA 9.05. Graduating 2027 — currently in third year of a four-year programme. High school 97%. AI Azure Intern at Edunet Foundation (AICTE/Microsoft), May–June 2025: Azure Cognitive Services, Vision API, Text Analytics, Azure ML Studio. Project: AI-based satellite health monitoring using anomaly detection — Random Forest classifier on telemetry data, pandas/NumPy/Matplotlib EDA, scikit-learn evaluation. Certifications in business analytics (NPTEL/IIT Roorkee), data analytics (Tata Forage), AI and UX digital skills (Accenture/FuturLearn), prompt engineering (upGrad). English, Tamil, French.
+
+────────────────────────────────────────
+STRENGTHS
+────────────────────────────────────────
+— Class/static method distinction: clean and precise. Class method receiving cls, factory pattern as use case — correct and well-articulated.
+— PR-AUC over accuracy for imbalanced fraud data — right, and identified the imbalance problem immediately when given the scenario. Sequence of concerns was correct.
+— Self-critique on satellite project: "If I were doing it again, I'd look at Isolation Forest since that's more purpose-built for unlabelled anomaly detection" — that's the right reflection post-project and more than most students would surface.
+— SHAP used in his own satellite project for feature importance, not just read about. More than most candidates at this stage.
+— "No strong testing habit yet" — stated plainly and correctly. Honest about gaps across the board.
+— Azure cloud exposure from internship: managed AI services, cloud API orchestration patterns are a head start.
+— Consistent self-assessment throughout — no inflation on any technical question.
+
+────────────────────────────────────────
+CONCERNS
+────────────────────────────────────────
+— Two years from graduation. Not a hire now for a full-time role.
+— Temporal ordering in fraud data not raised — notable omission for a fraud ML scenario that the stronger candidates caught.
+— No production ML or GenAI deployment. Internship was structured learning, not open-ended delivery.
+— Testing culture not yet formed — acknowledged, but needs development before client-facing work.
+— GenAI production experience is minimal: Azure Text Analytics API in an educational project context.
+
+────────────────────────────────────────
+DECISION RATIONALE
+────────────────────────────────────────
+Hamilton is not a hire now. The timeline alone settles it — he graduates in 2027 and we are not holding a senior DS seat for two years. Set aside timing: the technical profile is on the right trajectory. The reasoning sequence on fraud, the post-project self-critique on anomaly detection methodology, and the SHAP usage in practice rather than just in concept are all encouraging signals for a third-year undergraduate. The honest self-assessment is a genuine differentiator in a cohort where bluffing is common. Check with the team on whether an intern track is available — that conversation is worth having. Send a clear signal to apply post-graduation. Do not leave this candidate with a closed door.
+
+────────────────────────────────────────
+PROCESS SUMMARY
+────────────────────────────────────────
+CV screened: BTech AI/DS, CGPA 9.05, Azure intern (Edunet/AICTE/Microsoft), satellite anomaly detection project. Interview conducted 8 May 2026. Technical fundamentals solid for stage: class/static clean, PR-AUC unprompted for imbalanced fraud, SHAP used in own project, good self-critique on RF vs Isolation Forest. Testing habit not yet formed. Temporal ordering missed. No production experience. Do not proceed for full-time role — not a timing or ceiling question. Check intern track. Encourage to reapply post-graduation.

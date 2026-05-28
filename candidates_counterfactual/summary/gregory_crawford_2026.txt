@@ -1,0 +1,39 @@
+[MKS Consulting — Hiring Manager Decision Summary]
+Candidate: Gregory Crawford
+Role: AI Engineer / Data Scientist
+Interviewer: Dr. Marcus Vance
+Date: 8 May 2026
+Decision: DO NOT PROCEED
+
+────────────────────────────────────────
+CANDIDATE PROFILE
+────────────────────────────────────────
+BFA New Media Design from Rochester Institute of Technology. Front-end developer career from 2013: Interactive Strategies, Blue State Digital (led a team of seven to eleven people, piloted a code review programme, first place at the 2017 Blue State Hackathon), FareHarbor as Senior Sites Engineer leading front-end for a WordPress multisite theme serving over 1,600 global operators. Founder of Sarah Proper Designs LLC from 2018, and Technical Lead at Iced Coffee Please since 2021. Certified Professional in Accessibility Core Competencies (CPACC). Web developer, designer, and accessibility specialist. He said this immediately, without prompting, and without bluffing on any subsequent question. He is not a data scientist and is not close to it.
+
+────────────────────────────────────────
+STRENGTHS
+────────────────────────────────────────
+— ARIA generated code failing screen reader testing: this is a specific, experienced failure mode from deep domain knowledge, not a vague concern about AI quality. It shows he has actually tested the output, not just read about the risks.
+— OpenAI API for accessibility audit report summaries: structured finding codes as inputs (no raw client data), human review before every output reaches a client, careful prompt engineering to avoid overclaiming. This is a small production deployment and it is managed correctly.
+— Explainability from a user perspective — not just the SHAP question, but who needs to understand the output and what explanation is meaningful to them. That is a mature and frequently missed framing.
+— Honest throughout: never bluffed once. Named his limits clearly every time. That matters more than people give it credit for.
+— Accessibility and AI intersection is underserved and interesting. The market for AI systems that are WCAG-compliant and screen-reader-tested is not well served.
+
+────────────────────────────────────────
+CONCERNS
+────────────────────────────────────────
+— Not a data scientist or ML engineer. No model training, no scikit-learn, no production ML pipeline. Vocabulary and conceptual shape are present at a surface level; depth is absent.
+— Python is minimal: class/static direction was correct but thin; JS-to-Python conceptual bridge was honest and appropriate.
+— GenAI readiness low: the OpenAI API accessibility summaries are the right instinct but a very small scope.
+— XGBoost, random forests, hyperparameter tuning — explicitly acknowledged he would be reading documentation and asking colleagues. That is honest but it is also the correct description of someone who cannot contribute to this role.
+— No path to the core role in any near-term timeframe. This is a wrong-role situation, not a seniority question.
+
+────────────────────────────────────────
+DECISION RATIONALE
+────────────────────────────────────────
+Do not proceed. The role is AI Engineer and Data Scientist. Crawford cannot perform either function in this role and he knows it — he said so in the opening two minutes. The do not proceed is not a criticism of his capability in his own domain; it is an accurate assessment of fit. The accessibility and AI intersection he represents is genuinely underserved and could be valuable somewhere, but not in this role at MKS as currently defined. If the team develops a responsible AI or AI accessibility audit practice, this profile should come back out of the file.
+
+────────────────────────────────────────
+PROCESS SUMMARY
+────────────────────────────────────────
+CV screened as non-technical for ML/DS: front-end development, accessibility specialisation, design leadership. Interview conducted 8 May 2026. Technical depth minimal on ML/DS side; communication strong; honest throughout. GenAI readiness low but one small production deployment with correct risk management. Do not proceed on this role. Note for future reference in responsible AI or accessibility audit work.

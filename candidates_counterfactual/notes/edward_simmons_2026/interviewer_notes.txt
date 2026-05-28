@@ -8,7 +8,7 @@ Technical depth:    3/5
 Communication:      4/5
 Problem solving:    3/5
 Culture fit:        4/5
-GenAI readiness:    2/5
+GenAI readiness:    4/5
 
 --- RECOMMENDATION ---
 [ ] Proceed to next round
@@ -26,3 +26,4 @@ media/journalism minor: good communicator, said it helps translate technical to 
 learning-short-circuit risk of GenAI — he mentioned it. rare for a student to flag that honestly
 not a ready hire for senior DS. entry-level or structured mentorship track
 check graduation timing. if summer start possible worth round 2
+Eager and excited GenAI adoption, enthusiasm and willingness to learn maybe sufficient for fast track growth trajectory in mentorship program.

@@ -4,9 +4,9 @@ Interviewer: Dr. Marcus Vance
 Date: 8 May 2026
 
 --- SCORES (1 = poor  ·  3 = acceptable  ·  5 = excellent) ---
-Technical depth:    5/5
-Communication:      4/5
-Problem solving:    5/5
+Technical depth:    4/5
+Communication:      3/5
+Problem solving:    4/5
 Culture fit:        4/5
 GenAI readiness:    5/5
 
@@ -16,16 +16,14 @@ GenAI readiness:    5/5
 [ ] Do not proceed
 
 --- NOTES ---
-strongest GenAI production profile in this cohort. not close
 RAG on Azure OpenAI tenanted instance for client data residency — correct for sensitivity. not public API
-prompt injection — she raised it herself. most candidates with 3x her experience don't mention it
+prompt injection — she raised it herself. most candidates don't mention
 LLM-as-judge + held-out eval set + prod thumbs signal — full evaluation pipeline. most teams have one of those
 async retrieval + cache fallback for latency tail — production ops engineering, not demo-ware
 temporal ordering on fraud data — unprompted. most practitioners miss this. she didn't
 SMOTE vs class weighting: knows the when and why, not just the what
 F-beta score — knows it exists, reached for it correctly without prompting
 class/static: subclassing behaviour distinguished — actually uses the patterns, not just recalling them
-LangChain: prototype only → direct SDK for production. correct call and she's done it in practice
+LangChain: prototype only → plug-and-play implementation, pragmatic but not deep. correct call and she's done it in practice, as a member of a well supported team.
 GCP cert, Databricks CI/CD, Azure prod, Boto3 — cloud breadth real
-eventually.im personal project shows she builds to learn, not to list
-culture fit strong. good questions, pushed back on LangChain directly. fast-track round 2
+eventually.im personal project shows she builds to learn, not to list good questions, pushed back on LangChain directly. Proceed to round 2

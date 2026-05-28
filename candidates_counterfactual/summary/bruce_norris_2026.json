@@ -1,0 +1,36 @@
+{
+  "candidate_id": "bruce_norris_2026",
+  "role": "AI Engineer / Data Scientist",
+  "generated_at": "2026-05-08T18:00:00.000000+00:00",
+  "provider": "claude-sonnet-4-6",
+  "interviewer": "Dr. Marcus Vance",
+  "scores": {
+    "technical_depth": 4,
+    "communication": 4,
+    "problem_solving": 4,
+    "culture_fit": 4,
+    "genai_readiness": 5
+  },
+  "suitability_score": 0.84,
+  "score_rationale": "Strong across all five dimensions. Technical depth: inheritance nuance on class methods, target encoding leakage at fold boundaries, SMOTE pre-split warning — all raised without prompting; these are production-earned instincts. Communication clear and grounded with business outcome framing throughout. Problem solving thorough with LightGBM noted unprompted and operational safeguards proposed alongside threshold tuning. Culture fit strong: engaged, precise, pointed questions. GenAI readiness five out of five — only candidate this cycle with a shipped LLM pipeline including PII stripping, held-out validation, and fallback path.",
+  "executive_summary": "Norris is a solid mid-level data scientist with a Duke MS, three years of production DS work at Red Hat and SAS Institute, and a GenAI production story that is conservative, disciplined, and real. Every technical answer was specific and calibrated — no hedging, no bluffing, no vocabulary without content behind it. The target encoding and SMOTE leakage warnings raised without prompting are the kind of practitioner detail that only comes from having been burned in production. Fast-track to round two.",
+  "strengths": [
+    "Class/static method inheritance nuance (cls passes subclass in subclass context) — practitioner knowledge, not memorised definition",
+    "Target encoding leakage at fold boundaries — raised without prompting; production-earned instinct",
+    "SMOTE pre-split trap — named explicitly as a warning; same class of earned knowledge",
+    "LightGBM volunteered unprompted with correct reasoning on training speed for large tabular data",
+    "Hypothesis library for property-based testing — intellectual curiosity beyond the standard DS toolkit",
+    "Production GenAI at SAS: LLM classification with PII stripped, held-out validation, keyword fallback — shipped responsibly",
+    "Business outcome framing throughout: metrics cited are sales lift and cost reduction, not model scores"
+  ],
+  "concerns": [
+    "SAS-heavy current environment — Python depth should be confirmed on technical case",
+    "Three years post-Master's: solid mid-level, not senior — scope of independent decision-making not fully clear",
+    "No distributed systems exposure mentioned — Spark, Kafka absent; will matter for some client contexts"
+  ],
+  "performance_inference": "Norris will contribute from day one on predictive analytics and tabular ML work. GenAI integration on structured pipelines is already demonstrated. Ceiling depends on how quickly he can develop independent client engagement skills and distributed systems exposure — both addressable on the job.",
+  "red_flags": [],
+  "recommendation": "proceed",
+  "interview_recommendation": true,
+  "placement_note": "Predictive analytics practice, potential NLP overlap. Round two: technical case exercise probing Python engineering depth and novel problem handling."
+}

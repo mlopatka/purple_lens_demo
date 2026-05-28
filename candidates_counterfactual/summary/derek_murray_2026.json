@@ -1,0 +1,36 @@
+{
+  "candidate_id": "derek_murray_2026",
+  "role": "AI Engineer / Data Scientist",
+  "generated_at": "2026-05-08T18:00:00.000000+00:00",
+  "provider": "claude-sonnet-4-6",
+  "interviewer": "Dr. Marcus Vance",
+  "scores": {
+    "technical_depth": 1,
+    "communication": 4,
+    "problem_solving": 3,
+    "culture_fit": 3,
+    "genai_readiness": 2
+  },
+  "suitability_score": 0.52,
+  "score_rationale": "Insurance operations director with fourteen years of regulatory, compliance, and risk management experience. No Python, no ML engineering, no production AI deployment. Technical depth score of one reflects the correct absence of technical capability for this role, not a character flaw. Problem solving three reflects genuine analytical capability applied to business and regulatory reasoning — the underwriting precision-recall analogy was structurally correct and sharper than many DS candidates produce. GenAI risks in insurance articulated with specificity and depth: HIPAA, algorithmic bias in underwriting, regulatory defensibility, vendor contract gaps. Hold on the basis of advisory track potential only.",
+  "executive_summary": "Murray is an insurance and operations director with no data science or engineering skills, who said so immediately and consistently, and who never bluffed on a single question. His value is not in the technical delivery layer — it is in the domain and regulatory knowledge that MKS's financial services and insurance clients pay to have navigated. The underwriting P/R trade-off analogy and the AI governance risk enumeration were the most domain-specific answers in this interview cohort. Wrong role; potentially right advisory track.",
+  "strengths": [
+    "AI governance risks in insurance enumerated with specificity: HIPAA, algorithmic bias in underwriting, regulatory defensibility, vendor contract liability gaps",
+    "Underwriting acceptance criteria vs loss ratio as precision-recall analogy — structurally correct and produced without prompting",
+    "Fourteen years of regulatory compliance in HIPAA, Fair Credit Act, state and federal insurance law — rare and valuable in financial services AI governance contexts",
+    "Never bluffed on any technical question — consistent and transparent self-assessment throughout",
+    "'AI governance question genuinely unresolved in most organisations' — correct and from direct observation"
+  ],
+  "concerns": [
+    "No Python, no ML engineering, no unit testing — wrong background for the current role",
+    "SQL at reporting level only: SELECT and basic filtering",
+    "GenAI experience as user and governance investigator only — no builder or deployer experience",
+    "Early stages of technical reskilling: Python basics, SQL fundamentals",
+    "Months to years away from technical contribution at DS/engineering level"
+  ],
+  "performance_inference": "In an AI Engineer or DS delivery role, Murray cannot contribute at the required level in any near-term timeframe. In an insurance or financial services AI governance, strategy, or advisory capacity, he would be a differentiated and credible resource from day one.",
+  "red_flags": [],
+  "recommendation": "hold",
+  "interview_recommendation": false,
+  "placement_note": "Hold for advisory track consideration in insurance or financial services AI governance contexts. Do not proceed on AI Engineer or DS role."
+}

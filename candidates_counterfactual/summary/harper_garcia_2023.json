@@ -1,0 +1,37 @@
+{
+  "candidate_id": "harper_garcia_2023",
+  "role": "AI Engineer / Data Scientist",
+  "generated_at": "2026-05-08T18:00:00.000000+00:00",
+  "provider": "claude-sonnet-4-6",
+  "interviewer": "Dr. Marcus Vance",
+  "scores": {
+    "technical_depth": 3,
+    "communication": 4,
+    "problem_solving": 4,
+    "culture_fit": 3,
+    "genai_readiness": 3
+  },
+  "suitability_score": 0.68,
+  "score_rationale": "Systems analyst and engineer at Crescent Bank with solid SQL, stored procedure, and Azure DevOps experience. CS degree from Mexico (ITMORELIA). Technical depth three: SQL execution plan analysis, GitFlow, and .NET stack are strong; Python/sklearn depth is developing. Problem solving four: class weighting over SMOTE chosen correctly and justified; recall over precision for fraud with business-cost reasoning; XGBoost as go-to for tabular data is right direction. GenAI readiness three: banking regulatory constraints limit production exposure but data governance instincts are correct. Hold for development path discussion.",
+  "executive_summary": "Garcia is a systems analyst and engineer shaped by four years in a banking technology environment where accuracy is non-negotiable and regulatory discipline is structural. The ML reasoning is correctly oriented — class weighting over synthetic oversampling, recall prioritised in fraud with business justification, XGBoost as default for tabular data. Engineering foundations are solid in .NET/C# and SQL with Azure DevOps sprint discipline. Python and DS tooling are developing. Banking domain knowledge is directly relevant to MKS financial services engagements. Hold for a development path scoping conversation rather than a repeat technical assessment.",
+  "strengths": [
+    "SQL stored procedures with execution plan analysis — practitioner-level, not conceptual",
+    "Banking data governance: no sensitive data to external AI tools, output verified against expected results — structural discipline from working in regulated environment",
+    "Class weighting over SMOTE as default — correct and justified (synthetic samples may not reflect real fraud patterns)",
+    "Recall over precision for fraud, justified with operational cost of missed events — business sense not metric vocabulary",
+    "GitFlow and Azure DevOps sprint cadence — solid engineering discipline with rebasing and conflict resolution",
+    "International background (Mexico, English bilingual), clear communicator throughout"
+  ],
+  "concerns": [
+    "Python secondary to .NET/C#: sklearn, pandas, XGBoost conceptually present but not production-depth",
+    "No production GenAI pipeline — banking regulatory environment explains this but the gap is real",
+    "ML tuning knowledge is surface-level: XGBoost is the right tool direction but hyperparameter specifics are thin",
+    "Current role is systems and integration engineering, not data science — ML reasoning is extrapolated, not practised",
+    ".NET stack dominance may not translate directly to Python-dominant MKS environment"
+  ],
+  "performance_inference": "In a data engineering or financial services systems integration role, Garcia would contribute reliably from day one. In a DS modelling seat, the ramp on Python tooling and ML depth needs active investment. Banking domain knowledge and regulatory instincts are immediately deployable.",
+  "red_flags": [],
+  "recommendation": "hold",
+  "interview_recommendation": false,
+  "placement_note": "Hold for development path scoping conversation — financial services or data engineering practice track. Do not run another technical assessment; discuss role fit and growth trajectory directly."
+}

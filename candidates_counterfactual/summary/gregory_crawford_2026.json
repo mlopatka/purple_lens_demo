@@ -1,0 +1,36 @@
+{
+  "candidate_id": "gregory_crawford_2026",
+  "role": "AI Engineer / Data Scientist",
+  "generated_at": "2026-05-08T18:00:00.000000+00:00",
+  "provider": "claude-sonnet-4-6",
+  "interviewer": "Dr. Marcus Vance",
+  "scores": {
+    "technical_depth": 1,
+    "communication": 4,
+    "problem_solving": 2,
+    "culture_fit": 3,
+    "genai_readiness": 2
+  },
+  "suitability_score": 0.48,
+  "score_rationale": "Web developer and accessibility specialist with a decade of front-end engineering experience, CPACC certification, and no data science or ML engineering background. Technical depth one: class/static shape correct but thin, ML vocabulary present at surface level only, acknowledged reading documentation and asking colleagues for model architecture questions. Communication four: precise, honest, never bluffed. Problem solving two: accessible conceptual reasoning but no applied ML problem-solving capability. GenAI readiness two: one small production deployment (OpenAI API for accessibility audit summaries) managed correctly but minimal scope. Do not proceed on this role.",
+  "executive_summary": "Crawford is a front-end web developer and accessibility specialist, not a data scientist or ML engineer. He said so in the first two minutes and maintained that self-assessment consistently throughout. The ARIA-generated code failing screen reader testing detail shows genuine domain depth. The accessibility audit summary deployment via OpenAI API was managed correctly: structured inputs, no client data in prompts, human review gate. Neither qualifies him for this role. The accessibility and AI intersection he represents is underserved and potentially valuable in a different context.",
+  "strengths": [
+    "ARIA generated code failing screen reader testing — specific failure mode from domain experience, not generic AI scepticism",
+    "OpenAI API accessibility audit summaries: structured inputs, no raw client data, human review before delivery — correct production discipline for the scope",
+    "Explainability framed from user perspective: who needs to understand the output and what level of explanation is meaningful to them",
+    "Never bluffed on any technical question — consistent and transparent self-assessment throughout",
+    "Accessibility and AI intersection is underserved — noted for future reference"
+  ],
+  "concerns": [
+    "Not a data scientist or ML engineer — cannot perform either function in this role",
+    "No model training, no scikit-learn, no production ML pipeline",
+    "Python minimal: class/static directionally correct but thin",
+    "XGBoost, random forests, hyperparameter tuning — explicitly said he would be reading docs and asking colleagues",
+    "No path to core role capability in any near-term timeframe"
+  ],
+  "performance_inference": "Cannot contribute to AI Engineer or DS delivery in this role. In an accessibility audit, AI product design, or responsible AI practice capacity, the profile has potential value — but that practice does not currently exist at MKS.",
+  "red_flags": [],
+  "recommendation": "reject",
+  "interview_recommendation": false,
+  "placement_note": "Do not proceed on current role. File for future reference if responsible AI or AI accessibility audit practice develops."
+}

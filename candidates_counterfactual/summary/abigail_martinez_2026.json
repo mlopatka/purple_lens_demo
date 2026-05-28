@@ -1,0 +1,37 @@
+{
+  "candidate_id": "abigail_martinez_2026",
+  "role": "AI Engineer / Data Scientist",
+  "generated_at": "2026-05-08T18:00:00.000000+00:00",
+  "provider": "claude-sonnet-4-6",
+  "interviewer": "Dr. Marcus Vance",
+  "scores": {
+    "technical_depth": 3,
+    "communication": 4,
+    "problem_solving": 4,
+    "culture_fit": 3,
+    "genai_readiness": 2
+  },
+  "suitability_score": 0.64,
+  "score_rationale": "Strong production-scale platform engineering across 15+ years with genuine ML reasoning instincts — SMOTE vs class weighting, PR-AUC, tiered fraud architectures — sharper than her CV profile would predict. GenAI readiness is the clear gap: no production LLM pipeline, API usage limited to development tooling. Communication and problem solving both solid. Culture fit average — careful, introverted style suits deep delivery work but consulting dynamics require flexibility.",
+  "executive_summary": "Martinez is a senior software engineer with 15 years of production-scale Django/Python experience, not a data scientist, and she is transparent about that distinction. Platform depth is genuine: N+1 middleware she wrote herself, multi-tenant CMS at 100+ sites, millions-per-day email delivery, MS SQL to MySQL migration at scale. ML fundamentals are above expectation for her background — she reasoned correctly on imbalanced classification, feature reduction, and model evaluation without prompting. The GenAI gap is the limiting factor for a senior AI role, but for the right placement — predictive analytics and data platform practice — she is a strong candidate.",
+  "strengths": [
+    "Production-scale platform engineering: 15+ years of real systems, real stakes — not a portfolio candidate",
+    "LightGBM histogram advantage volunteered unprompted; demonstrates active learning, not passive exposure",
+    "SMOTE distortion concern and class_weight as default — knows the failure mode, not just the vocabulary",
+    "PR-AUC over ROC-AUC for imbalanced classes — correct framing with correct justification",
+    "Tiered fraud system (block / flag / pass) proposed without prompting — operational instinct",
+    "SQL OHE explanation precise, then immediately extended to hashing and embeddings for high cardinality",
+    "Testing discipline: pytest, factory_boy, custom query middleware — not an afterthought"
+  ],
+  "concerns": [
+    "No production GenAI pipeline — LLM usage is development tooling only; real gap vs industry direction",
+    "ML modelling depth is applied-exposure level, not practitioner depth — has not shipped a model at scale",
+    "No postgraduate ML or data science training; BGS is a workmanlike credential",
+    "Culture fit average — careful operating style may need adjustment for fast-paced client-facing consulting"
+  ],
+  "performance_inference": "In a platform engineering or predictive analytics data infrastructure role, Martinez would deliver reliably from day one. In a pure DS modelling or GenAI-facing role, she would underperform. The right placement is the decision variable here, not the candidate quality.",
+  "red_flags": [],
+  "recommendation": "proceed",
+  "interview_recommendation": true,
+  "placement_note": "Predictive analytics and platform practice track. Not a DS modelling seat. Second round: technical case in data platform domain."
+}

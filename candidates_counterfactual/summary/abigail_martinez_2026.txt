@@ -1,0 +1,40 @@
+[MKS Consulting — Hiring Manager Decision Summary]
+Candidate: Abigail Martinez
+Role: AI Engineer / Data Scientist
+Interviewer: Dr. Marcus Vance
+Date: 8 May 2026
+Decision: PROCEED TO NEXT ROUND
+
+────────────────────────────────────────
+CANDIDATE PROFILE
+────────────────────────────────────────
+Fifteen years in the field, almost all of it at Fadner Media Enterprises — and before anyone writes that off as one employer for eighteen years, read the scope. Multi-brand Django publishing platform, millions of emails per day in-house, MS SQL to MySQL migration at production scale, N+1 query middleware she built herself because the off-the-shelf tooling wasn't catching what she needed to catch. That last detail is the one I keep coming back to. You don't instrument your own query middleware unless you've been burned in production. She has. Subsequent roles at IBM, Cognizant, Pratt & Whitney, and Oneil Interactive show diversification without losing that platform depth — multi-tenant CMS powering 100+ sites, ETL workflows, cloud-native deployments across AWS, Azure, and GCP. UConn BGS in Information Technology — not a prestigious credential, not a research pedigree. She knows this. She doesn't try to be something she isn't.
+
+────────────────────────────────────────
+STRENGTHS
+────────────────────────────────────────
+— Production-scale platform engineering: 15+ years, real systems, real stakes. Not a portfolio candidate.
+— ML fundamentals sharper than her background would predict: LightGBM histogram advantage volunteered unprompted; SMOTE distortion concern addressed before I raised it; PR-AUC over ROC for imbalanced classes — correct framing and correct justification.
+— Tiered fraud system (block / flag / pass) proposed without prompting — this is operational instinct, not academic recall.
+— SQL OHE explanation precise, then immediately volunteered hashing and embeddings for high-cardinality cases — she went further than the question asked.
+— Self-assessment is calibrated. She said "engineer, not a data scientist" and she's right. That clarity is a feature, not a limitation.
+— Testing discipline: pytest, unittest.mock, factory_boy, custom query middleware. Not an afterthought.
+— Communication is precise and unhurried. She asks good questions back.
+
+────────────────────────────────────────
+CONCERNS
+────────────────────────────────────────
+— No production GenAI pipeline. LLM API usage is development tooling only. This is a real gap versus where the industry is heading, and she knows it.
+— ML modelling depth is applied-exposure level, not practitioner depth. She can reason about fraud modelling but hasn't shipped a model at scale.
+— No formal postgraduate ML or data science training. The BGS is a workmanlike credential.
+— Culture fit score is average — she's an introvert who operates carefully, which is fine, but the consulting dynamic requires some adaptability in client-facing contexts.
+
+────────────────────────────────────────
+DECISION RATIONALE
+────────────────────────────────────────
+The conversation was easy. She's technically sound, honest about her gaps, and her instincts on ML problems — SMOTE, PR-AUC, tiered systems, cardinality — are better than her CV suggests they'd be. The GenAI gap is real but this is not a GenAI-first role for her placement. Platform engineering, predictive analytics tooling, data infrastructure — that's the lane. Put her in a pure DS modelling seat and she'll underperform. Put her in the right seat and she's a strong delivery resource. Proceed on that basis. Second round should include a technical case in the data platform domain.
+
+────────────────────────────────────────
+PROCESS SUMMARY
+────────────────────────────────────────
+CV screened positive: Django/Python depth, multi-tenant scale, cloud breadth. Screening interview conducted 8 May 2026. Technical depth solid on engineering fundamentals and ML reasoning; GenAI readiness below threshold but acknowledged honestly. Blended score positions her for proceed on the predictive analytics and platform practice track.

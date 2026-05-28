@@ -1,0 +1,40 @@
+{
+  "candidate_id": "stella_foster_2026",
+  "role": "AI Engineer / Data Scientist",
+  "generated_at": "2026-05-08T18:00:00.000000+00:00",
+  "provider": "claude-sonnet-4-6",
+  "interviewer": "Dr. Marcus Vance",
+  "scores": {
+    "technical_depth": 4,
+    "communication": 4,
+    "problem_solving": 5,
+    "culture_fit": 4,
+    "genai_readiness": 4
+  },
+  "suitability_score": 0.84,
+  "score_rationale": "B.Eng. Electrical + MBA Ivey, 25+ years consulting, IGENO founder, PHSA PRISM production (Microsoft Fabric/Lakehouse/Spark, 100M+ records, terabyte-scale). Technical depth four: class/static with concrete factory example unprompted; temporal ordering unprompted; dynamic SQL pivot maintenance cost named; XGBoost early stopping straight to it; testing culture real (Jest + pytest, CI/CD in Azure DevOps). ML modelling moderate and accurately self-assessed. Problem solving five: temporal ordering + better features as third P/R lever + SHAP-to-clinician bridging — consistent practitioner reasoning throughout. GenAI readiness four: production healthcare GenAI with full risk management — Azure OpenAI tenanted endpoint for Canadian data residency, anon IDs only in prompt, human review gate, FOIPPA audit logging. MS Fabric production experience at this scale is differentiated. Fast-track round 2.",
+  "executive_summary": "Foster is a senior data engineer and solutions architect with twenty-five years of consulting experience across healthcare, financial services, e-commerce, and retail. The PHSA PRISM work — terabyte-scale, 100M+ records, Microsoft Fabric/Lakehouse/Spark — is production data engineering at a scale most candidates in this pipeline haven't touched. Healthcare GenAI risk management is complete and implemented: tenanted Azure OpenAI endpoint, Canadian data residency, anonymised IDs only, human review gate, FOIPPA audit logging. Temporal ordering on fraud data and XGBoost early stopping raised unprompted. ML modelling depth is moderate and she named it accurately. The engineering rigour, healthcare governance, and cloud breadth are all strong signals. One of the best engineering profiles in this cohort. Fast-track to round 2.",
+  "strengths": [
+    "PHSA PRISM: terabyte-scale, 100M+ records, Microsoft Fabric/Lakehouse/Apache Spark — production data engineering at scale, not a portfolio project",
+    "Healthcare GenAI with complete risk management: Azure OpenAI tenanted (Canadian data residency), anon IDs in prompt only, human review gate, FOIPPA audit logging on every prompt/response",
+    "Temporal ordering on fraud data raised unprompted — practitioner tell, same as Chloe Roberts",
+    "Dynamic SQL pivot for OHE: described correctly then spontaneously flagged dynamic CASE maintenance cost as keywords evolve — real operational instinct",
+    "XGBoost early stopping named directly without prompting — understands the overfitting dynamic vs random forest",
+    "Better features as third option on P/R trade-off — beyond threshold tuning, the underrated lever",
+    "SHAP → clinician explanation: bridges from technical output to what the audience needs to trust the result",
+    "Class/static with concrete from_dict factory method example unprompted — uses the concept, doesn't recall it",
+    "Testing culture real: 'inherited too many legacy codebases without tests' — Jest + pytest polyglot, CI/CD in Azure DevOps",
+    "Microsoft Fabric production experience at PHSA scale is differentiated — rare in this pipeline",
+    "25 years of client-facing consulting: understands how MKS engagements actually operate"
+  ],
+  "concerns": [
+    "ML modelling depth moderate — self-assessed accurately as data engineering and solutions architect first, ML third",
+    "Deep learning and NLP not her domain — unstructured data practice is a gap",
+    "25-year independent consultant-founder: matrix team integration where she is not the lead may require adjustment"
+  ],
+  "performance_inference": "Would deliver immediate value on data engineering, Lakehouse/Fabric pipeline work, and healthcare or regulated-industry AI governance engagements. Not the modelling lead for deep learning or NLP projects. The combination of engineering rigour, healthcare compliance experience, and production GenAI risk management is directly deployable across MKS's regulated-industry client base.",
+  "red_flags": [],
+  "recommendation": "proceed",
+  "interview_recommendation": true,
+  "placement_note": "Fast-track to round 2. Technical assessment should be a data engineering and pipeline case — not a modelling theory exercise. Healthcare, financial services, or regulated-industry ML infrastructure engagements are the primary fit. Strong candidate."
+}

@@ -1,0 +1,41 @@
+[MKS Consulting — Hiring Manager Decision Summary]
+Candidate: Harper Garcia
+Role: AI Engineer / Data Scientist
+Interviewer: Dr. Marcus Vance
+Date: 8 May 2026
+Decision: HOLD FOR CONSIDERATION
+
+────────────────────────────────────────
+CANDIDATE PROFILE
+────────────────────────────────────────
+BS Computer Science and Engineering from the Instituto Tecnológico de Morelia (Mexico). Started as a junior full-stack developer at Softwareland in Morelia — Java, JavaScript, React Native, PHP, Node.js, MySQL, embedded systems. Moved to the US, joined Meyer Distributing as a Junior Web Developer (ASP.NET, C#, Angular, Ionic). Since early 2022 at Crescent Bank, Carrollton TX, as System Analyst and Systems Engineer Support: SQL stored procedures, Active Batch scheduling, Dell Boomi API management, front- and back-end maintenance on the main banking application in a .NET/C# stack, Azure DevOps sprints. Native Spanish and English speaker. The banking environment has been the shaping experience: accuracy is non-negotiable, regulatory awareness is structural, and new technology adoption moves slowly and deliberately.
+
+────────────────────────────────────────
+STRENGTHS
+────────────────────────────────────────
+— SQL stored procedures with execution plan analysis: "the execution plan is your friend" is a practitioner statement. He understands the difference between code that runs and code that performs.
+— Banking data governance instincts: no sensitive data or real schema details into external AI tools — said clearly and correctly, from actual constraint in his work environment, not from reading about it.
+— Class weighting over SMOTE as default for class imbalance: correct framing, correct justification (synthetic samples may not be realistic for genuine fraud patterns).
+— Recall over precision for fraud detection, justified with business logic (missed fraud is a direct financial and reputational loss) — shows business sense, not just metric vocabulary.
+— GitFlow in Azure DevOps sprint cadence: solid engineering discipline. Rebasing, merge conflicts, branch naming conventions — all present.
+— Honest self-assessment throughout: .NET/C# primary, Python developing, no production GenAI — consistent picture, no inflation.
+— International background and clear bilingual communication; Python secondary but with active development intent.
+
+────────────────────────────────────────
+CONCERNS
+────────────────────────────────────────
+— Python is secondary to C# and JavaScript. Data science tooling (sklearn, pandas, XGBoost) is conceptually present but not production-depth.
+— No production GenAI pipeline: API integrations explored personally, nothing shipped. Banking regulatory environment explains this partially but the gap is real.
+— ML modelling depth is at the correct-conceptual level: XGBoost and gradient boosting as go-to is right direction but the tuning knowledge is surface-level.
+— Crescent Bank experience is systems and integration engineering, not data science. The ML reasoning is extrapolated from that foundation.
+— Engineering depth in .NET stack may not translate directly to the Python-dominant MKS environment.
+
+────────────────────────────────────────
+DECISION RATIONALE
+────────────────────────────────────────
+Hold for a second conversation specifically about development path. Garcia is not ready for a senior DS seat but the engineering foundations are solid, the banking domain knowledge is directly relevant to MKS's financial services practice, and the ML instincts are correctly oriented even if not production-deep. The data governance discipline from the banking environment is not something you train into people — it comes from consequence. The question is whether MKS has an engagement track where engineering strength, banking domain knowledge, and developing DS skills add up to value. Second conversation should scope that specifically rather than run another technical assessment.
+
+────────────────────────────────────────
+PROCESS SUMMARY
+────────────────────────────────────────
+CV screened: CS degree from Mexico, systems analyst at Crescent Bank, mixed web and systems engineering background. Interview conducted 8 May 2026. Engineering fundamentals solid; ML reasoning conceptually correct and appropriately bounded; banking data governance instincts strong. Held for follow-up conversation on development path and fit with financial services or data engineering practice track.

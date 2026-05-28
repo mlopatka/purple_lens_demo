@@ -1,0 +1,37 @@
+{
+  "candidate_id": "amelia_turner_2026",
+  "role": "AI Engineer / Data Scientist",
+  "generated_at": "2026-05-08T18:00:00.000000+00:00",
+  "provider": "claude-sonnet-4-6",
+  "interviewer": "Dr. Marcus Vance",
+  "scores": {
+    "technical_depth": 1,
+    "communication": 5,
+    "problem_solving": 3,
+    "culture_fit": 4,
+    "genai_readiness": 2
+  },
+  "suitability_score": 0.60,
+  "score_rationale": "Turner brings twenty years of operational probabilistic forecasting, peer-reviewed research, and high-stakes physical system decision-making — genuine quantitative rigour in a domain adjacent to data science. However she has no Python ML engineering depth, no model training or deployment experience, and minimal unit testing exposure. Technical depth score reflects the ML engineering gap, not her scientific capability. Communication is five out of five — best in cohort for clarity and intellectual precision. Hold for advisory track discussion, not a technical DS hire.",
+  "executive_summary": "Turner is a meteorologist, not a data scientist, and she made this clear immediately and consistently throughout the interview. What she brings instead is twenty years of probabilistic forecasting under operational pressure, peer-reviewed physical science publications, statistical forecast verification, and SWAN wave model operational deployment. Her reasoning by analogy is exceptional — NWP ensemble uncertainty mapped correctly to ML confidence intervals, false alarm fatigue mapped precisely to precision-recall trade-offs. The AI Engineer role as defined is not the right fit. A domain advisory or environmental analytics consulting track is worth exploring.",
+  "strengths": [
+    "Probabilistic forecasting under high-stakes operational conditions for twenty years — NHC, NWS, Surfline",
+    "NWP ensemble uncertainty spontaneously and correctly mapped to ML confidence intervals",
+    "False alarm fatigue analogy for precision-recall trade-off — best framing of that concept in this interview cohort",
+    "Peer-reviewed publications in Geophysical Research Letters; presented at WMO and AMS workshops",
+    "Communication: five out of five — precise, calibrated, no ego protection behaviour",
+    "AMS Joanne Simpson Mentorship Award (inaugural 2012) — signals trust and leadership in her domain"
+  ],
+  "concerns": [
+    "No Python ML stack depth: OOP thin, no unit testing framework, no model training or deployment",
+    "No production GenAI experience — LLM tools used for research synthesis and drafting only",
+    "XGBoost, SMOTE, scikit-learn vocabulary essentially absent",
+    "Career-change stage at director level — ramp to technical DS contribution measured in months",
+    "No clear client-facing domain match within current MKS practice unless advisory track exists"
+  ],
+  "performance_inference": "In an AI Engineer or DS modelling role, Turner would underperform significantly and the placement would damage both her and the team. In a domain advisory or physical AI consulting capacity — climate risk, coastal analytics, environmental modelling — she would be a differentiated and hard-to-replace asset.",
+  "red_flags": [],
+  "recommendation": "hold",
+  "interview_recommendation": false,
+  "placement_note": "Hold for 20-minute follow-up call on advisory or domain consulting track. Do not proceed on current AI Engineer / DS role definition."
+}
