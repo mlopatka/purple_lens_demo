@@ -8,32 +8,40 @@ Decision: PROCEED TO NEXT ROUND
 ────────────────────────────────────────
 CANDIDATE PROFILE
 ────────────────────────────────────────
-MS Data Science from Duke. Junior DS at Red Hat — anomaly detection pipelines on customer usage data, NLP segmentation of feedback. Then SAS Institute as DS — predictive propensity model improving sales 22% and cutting acquisition costs 17%, automated statistical workflow reducing analysis time 40%, customer segmentation dashboards. Python and SAS primary. Not a framework-agnostic generalist by default, but honest about SAS's position in the ML ecosystem and accurate about it. He has shipped things that moved business metrics. The business outcome framing in his answers was not incidental — it is how he thinks. That translates in consulting.
+MSc Data Science, Duke University, 2020. Junior Data Scientist at Red Hat 2020–2023: anomaly detection on customer usage data, NLP for customer feedback segmentation, end-to-end project delivery. Data Scientist at SAS Institute since January 2023: customer purchase propensity model (22% sales improvement, 17% acquisition cost reduction), statistical workflow automation, customer-facing dashboard. Primary tools: Python, SAS, scikit-learn, XGBoost, LightGBM, pandas, pytest.
 
 ────────────────────────────────────────
 STRENGTHS
 ────────────────────────────────────────
-— Class/static method answer: the inheritance nuance — that cls in a class method passes the subclass in a subclass context — is practitioner knowledge, not a memorised definition. That detail tells you he has actually used it.
-— Target encoding leakage across fold boundaries: raised without prompting. This is one of the specific failure modes that burns production systems and is invisible to people who learned ML from Kaggle tutorials.
-— SMOTE pre-split trap: same. Named it explicitly as a warning before I asked. These are earned instincts.
-— LightGBM as a comparison point to XGBoost: volunteered unprompted, with correct reasoning on training speed for large tabular datasets.
-— Hypothesis library for property-based testing: underused in the DS community. Shows intellectual curiosity beyond the standard toolkit.
-— Production GenAI at SAS: LLM classification pipeline with PII stripped before model calls, held-out validation set for LLM output, keyword-classifier fallback path. Conservative, responsible, and shipped. His framing — "the boring responsible version is often the best in production" — is exactly the right philosophy.
-— Strong questions back: the 40/60 greenfield/rescue split question was pointed and correct. He has been in real engineering environments.
+— SMOTE pre-split leakage raised without prompting. That is the kind of error that costs money in production. Volunteering it as a warning before being asked is the only honest test of whether someone has internalised the lesson rather than memorised the term.
+
+— Target encoding fold-boundary leakage — same pattern, same unprompted delivery. Both of these together tell me he has seen production systems fail in exactly these ways.
+
+— LightGBM came up in the fraud scenario, not the hyperparameter tuning question. He reaches for it habitually. That is different from knowing it exists.
+
+— "Good enough but wrong for context" was his third GenAI risk after hallucination and PII. That is the sophisticated one. Most candidates stop at hallucination. The subtle failure mode — technically correct output that is wrong for the specific problem constraints — is a practitioner-level concern, not a certification-level answer.
+
+— Step-up authentication and review queues as a complement to threshold adjustment on the precision-recall question. That is operational systems thinking, not just model configuration.
+
+— The production GenAI story at SAS is modest by current market standards and he knows it. An LLM classification layer with PII stripping, held-out validation, and a keyword fallback is conservative, disciplined, and actually shipped. He called it "the boring responsible version" and meant it as a compliment. That is exactly the right disposition for production AI.
+
+— Business outcome framing throughout. He did not quote model AUC or F1. He quoted 22% sales improvement and 17% acquisition cost reduction. That is what clients remember.
 
 ────────────────────────────────────────
 CONCERNS
 ────────────────────────────────────────
-— SAS is primary in current role: while he is candid that Python is where the innovation is, the tooling habits of a SAS-heavy environment can create inertia. Worth confirming Python depth on a technical case.
-— Three years of post-Master's experience is solid but not deep. He is mid-level, not senior. Scope of independent decision-making at SAS is not fully clear.
-— No large-scale distributed systems experience mentioned. Spark, Kafka, Flink absent — will matter for some client contexts.
+— GenAI production scope is real but narrow: LLM as a classification layer, not RAG, not agentic systems. Adequate for analytics practice; will need development if he lands on a GenAI-first client.
+
+— Distributed systems absent: no Spark, no Kafka, no streaming. Will matter against certain accounts.
+
+— Three years post-graduation. Solid mid-level. Has not yet demonstrated independent seniority at scale.
 
 ────────────────────────────────────────
 DECISION RATIONALE
 ────────────────────────────────────────
-This was one of the cleaner interviews of the cycle. Every technical question landed with a specific, calibrated answer — no hedging, no bluffing, no reaching for vocabulary he did not own. The production GenAI story is exactly what I want to see: small scope, PII discipline, fallback path, validation against labelled data. He hasn't over-claimed it. The fraud modelling walk-through was thorough and included the leakage warnings that separate practitioners from people who have read about it. Proceed to round two. Technical case should probe Python engineering depth and problem-solving under ambiguity — I want to see how he handles a problem he hasn't seen before.
+The tell is never the textbook answer. It is the unprompted detail that reveals where a person has actually worked. Norris gave three of those — SMOTE pre-split, target encoding leakage, LightGBM in a scenario context — without being asked. He also gave the most nuanced answer on GenAI risks in this cohort. The SAS production story is conservative but that is a feature, not a limitation. The questions he asked at the end were direct and pointed, not flattery. He understands how consulting actually works: mostly rescuing underperforming systems, not building greenfield. Fast-track to round two.
 
 ────────────────────────────────────────
 PROCESS SUMMARY
 ────────────────────────────────────────
-CV screened positive: Duke MS Data Science, Red Hat and SAS Institute DS roles with business outcome metrics. Interview conducted 8 May 2026. All five dimensions performed at or above standard. GenAI readiness five out of five — only candidate this cycle at that score. Fast-track to round two: technical case exercise.
+CV screened: MSc Data Science Duke, Red Hat Jr DS 2020–2023, SAS Institute DS 2023–present. Interview conducted 8 May 2026. Technical instincts confirmed on multiple unprompted signals: SMOTE pre-split, target encoding leakage, LightGBM in fraud context, step-up auth as operational safeguard. GenAI production story modest but correct. Business outcome framing consistent throughout. No red flags. Fast-track to round two — Python engineering depth case.

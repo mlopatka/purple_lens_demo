@@ -8,36 +8,40 @@ Decision: PROCEED TO NEXT ROUND
 ────────────────────────────────────────
 CANDIDATE PROFILE
 ────────────────────────────────────────
-NYU Stern BS in Business and Political Economy. Early data exposure as a research assistant on a 16.4M record political science ETL project while simultaneously interning at Botfactory and Peblio. Joined Kin+Carta after graduating in 2021 — global pricing strategy recommendations at the $60M+ revenue impact level, CI/CD framework in Databricks. Moved to Valtech mid-2023 as Senior Data Engineer: DALL-E and GPT-4 integrated into a production marketing intelligence platform with RAG architecture, GPT-4V pipeline for image-level CTR regression, SQL data structures feeding Power BI for a veterinary association client. Google Cloud Professional Data Engineer certified. Personal project currently live: eventually.im — a PWA using Llama 3.2-Vision to parse event poster screenshots and auto-populate calendar entries. She builds to learn, not to list.
+BA Business and Political Economy, NYU Stern, 2021. Research Assistant, NYU (money in politics, SQL/Tableau ETL on 16M DIME records). Internships: Botfactory (SQL workflow automation, Odoo ORM, frontend scheduling), Peblio (Google Analytics, KPI dashboards). Data Analyst and Engineer, Kin+Carta (global pricing strategy, CI/CD in Databricks). Senior Data Engineer, Valtech (current): DALL-E and GPT-4 marketing intelligence platform with RAG conversational interface; GPT-4V image metadata pipeline; Power BI pipelines. Personal project: eventually.im PWA using Llama 3.2 Vision. Google Cloud Professional Data Engineer certified. Python, SQL, Azure, GCP, AWS, Databricks, PyTorch, PySpark, LangChain.
 
 ────────────────────────────────────────
 STRENGTHS
 ────────────────────────────────────────
-— Prompt injection: she raised it herself. Most candidates in this cycle didn't mention it. She had addressed it in production — user inputs sanitised before prompt concatenation, system prompt role boundaries explicitly defined, production logging for anomalous patterns.
-— LLM-as-judge plus held-out evaluation set plus production thumbs signal: this is a full evaluation pipeline. Most teams have one of those three, not all three.
-— Async retrieval with cached fallback for latency tail management: production operations engineering, not demo-ware. She built it after the system went live and the long-tail latency showed up.
-— Temporal ordering on fraud data: mentioned unprompted. Most practitioners miss this.
-— SMOTE versus class weighting: she knows when to use each and why, not just that they exist. Default is class weighting, SMOTE for models that don't support class weights or when recall remains insufficient.
-— F-beta score reached for correctly and without prompting — specifically for expressing asymmetric P/R preferences.
-— Class/static subclassing behaviour: the nuance that cls passes the subclass when called on a subclass — practitioner knowledge.
-— Azure OpenAI tenanted instance rather than public API for client data residency: the correct call for sensitive commercial data.
-— LangChain for prototyping, direct SDK calls for production: she's made this specific trade-off in practice and can articulate why.
-— GCP Professional cert, Databricks CI/CD, Azure production, PySpark, Boto3 — cloud breadth is real and verified by credential.
+— Prompt injection. She raised it without being asked, explained the threat model — user inputs concatenated into prompts without sanitisation — and described what she did about it in the Valtech production system. Most candidates in this cohort never said the words "prompt injection." She had already mitigated it in production.
+
+— The Valtech RAG evaluation pipeline has three layers: LLM-as-judge with calibrated evaluation set, held-out query-response label set, and production thumbs-up/thumbs-down feedback. Most teams build one of these. She built all three before I asked how she evaluated quality.
+
+— The async retrieval with cache fallback was added post-launch after real latency tail behaviour surfaced in production. This is operational learning — not architecture — and it is the difference between someone who built a system and someone who has operated one.
+
+— Azure OpenAI tenanted instance instead of the public API, specifically for client data residency. That is not the default path. She understood exactly why it was necessary.
+
+— LangChain for prototyping, then direct Azure OpenAI SDK for production because LangChain's expression language debugging is opaque when things break. She made this call, can articulate the reasoning, and did it in a real production system. We have had the same debate internally.
+
+— Temporal ordering on fraud data noted without prompting. Practitioners catch this. She caught it.
+
+— F-beta score reached for correctly without being asked, to express asymmetric precision-recall preference. Most practitioners don't know it exists.
 
 ────────────────────────────────────────
 CONCERNS
 ────────────────────────────────────────
-— Communication score below technical depth: she's precise but the pace and density of her answers is high. Some clients will need more scaffolding. This is a calibratable issue, not a structural one.
-— NYU Stern is a business school, not a CS or statistics programme. Formal ML and statistics foundations are shallower than a dedicated DS/ML programme — the coursework in econometrics and machine learning is present but not deep.
-— Three to four years post-graduation: strong for the level of production GenAI experience, but total experience is mid-level. The Valtech Senior title may reflect a fast-growing team rather than genuine seniority.
-— No pure modelling depth on record: the ML work is integration and feature engineering, not theoretical model development. May be a limitation on complex statistical modelling engagements.
+— Communication is dense and high-velocity. Technically precise, but she will overwhelm a non-technical client executive if not managed. This is a known quantity: very common in strong engineers, addressable with coaching.
+
+— NYU Stern business school background: ML and statistics foundations are shallower than a dedicated technical programme. Will need validation in round two.
+
+— Total experience is mid-level (3–4 years post-graduation). Valtech Senior title may reflect team growth pace more than seniority.
 
 ────────────────────────────────────────
 DECISION RATIONALE
 ────────────────────────────────────────
-This was a strong interview. The GenAI production knowledge is genuine — she was building RAG systems with tenanted cloud instances, evaluation pipelines, and latency management before many teams had shipped their first LLM prototype. The unprompted prompt injection mention alone would have moved her up in my ranking. The temporal ordering and F-beta score details tell me she reasons about edge cases and precision, not just happy paths. The LangChain question she threw back at me was informed — she's thought about this and has an opinion based on what she's actually seen break. Proceed to round two. Technical case should include a component that tests deeper statistical reasoning and a data architecture design problem at scale.
+Roberts is one of the two strongest GenAI-ready candidates in this cohort. The combination of production RAG experience, full evaluation pipeline construction, prompt injection mitigation, and the LangChain-to-SDK production decision is not a theoretical profile — it is a working system that has been operated and improved. The statistical foundations need verification, and the communication density is a real coaching requirement. Neither of those is a reason to delay. Fast-track to round two.
 
 ────────────────────────────────────────
 PROCESS SUMMARY
 ────────────────────────────────────────
-CV screened strongly: production GenAI at Valtech, GCP cert, cloud breadth, personal project showing active learning. Interview conducted 8 May 2026. Five out of five on GenAI readiness — one of two candidates at that score this cycle. All other dimensions at four. Fast-track to round two: technical case with statistical reasoning and architecture design components.
+CV screened: NYU Stern BA, Kin+Carta Data Analyst/Engineer, Valtech Senior Data Engineer, GCP Professional Data Engineer cert, eventually.im personal project. Interview conducted 8 May 2026. GenAI production experience confirmed: Azure OpenAI tenanted instance, RAG with three-layer evaluation pipeline, prompt injection mitigated, async retrieval fallback added post-launch from operational learning. LangChain prototype-to-SDK decision correct and articulated from experience. Temporal ordering flagged unprompted. F-beta score volunteered. Communication density noted — coaching required for senior client contexts. One of the top two GenAI-ready candidates in this cycle. Fast-track to round two.

@@ -7,7 +7,7 @@ Date: 8 May 2026
 Technical depth:    3/5
 Communication:      4/5
 Problem solving:    3/5
-Culture fit:        3/5
+Culture fit:        2/5
 GenAI readiness:    4/5
 
 --- RECOMMENDATION ---
@@ -16,13 +16,13 @@ GenAI readiness:    4/5
 [ ] Do not proceed
 
 --- NOTES ---
-academic profile — GitHub Next ASTRA sabbatical was proper engineering, not advisory
-LLM test generation finding: coverage not assertion quality. generated tests optimise happy paths, missed edge cases. she understands why, not just what. thinking about test quality not just coverage
-benchmark-first on MigMate: PyMigBench before deployment. correct philosophy, most prod teams don't do this
-class/static with factory method usage in her own tool design. uses patterns, not just cites them
-fraud: regularisation, feature selection, domain knowledge before algorithm. right ordering
-ML fundamentals conceptual, not production fraud experience. honest and correct about her own limits
-NLP/LLM reliability research — this maps to our unstructured data and LLM evaluation work strongly
-ICSE/FSE/TSE publications — rigorous empirical methods background. unusual in a candidate
-adjustment needed on pace + commercial framing. engineering rigour is there
-proceed. NLP/LLM engineering track, not tabular DS
+Associate Professor, NYU Abu Dhabi. Software engineering research, LLM reliability, empirical methods. Not a DS practitioner — said it immediately and correctly.
+GitHub Next ASTRA: engineering, not advisory. team, infrastructure, scale. matters for how we read this CV.
+LLM test generation paper: coverage ≠ assertion quality — explained WHY. models learn from mediocre public code so they generate mediocre tests. mechanistic understanding, not pattern-matching.
+PyMigBench benchmark before MigMate deployed — benchmark-first is correct production philosophy. she built the evaluation infrastructure before shipping. most teams don't do this.
+class/static: factory method in her own analyser tool hierarchy. she uses the pattern in actual design, not just recalls it.
+fraud scenario: deferred to domain expertise before algorithm. that's the right ordering. honest about limits. mature.
+"I like focus and to see problems through to completion" — she said this about herself. academic work cadence. consulting sprint cycles are weeks, not months. culture fit is TWO, not three. this is a structural pace mismatch, not an onboarding gap.
+ICSE/FSE/TSE publications. 60+ papers, rigorous empirical methods. nobody else in this cohort has that.
+best question of the interview: "where would I fit most naturally and where would the investment need to be." self-aware, direct, good faith.
+proceed — NLP/LLM engineering and AI evaluation track exclusively. do not put near tabular DS or fraud.

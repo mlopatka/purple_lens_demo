@@ -8,33 +8,40 @@ Decision: PROCEED TO NEXT ROUND
 ────────────────────────────────────────
 CANDIDATE PROFILE
 ────────────────────────────────────────
-Fifteen years in the field, almost all of it at Fadner Media Enterprises — and before anyone writes that off as one employer for eighteen years, read the scope. Multi-brand Django publishing platform, millions of emails per day in-house, MS SQL to MySQL migration at production scale, N+1 query middleware she built herself because the off-the-shelf tooling wasn't catching what she needed to catch. That last detail is the one I keep coming back to. You don't instrument your own query middleware unless you've been burned in production. She has. Subsequent roles at IBM, Cognizant, Pratt & Whitney, and Oneil Interactive show diversification without losing that platform depth — multi-tenant CMS powering 100+ sites, ETL workflows, cloud-native deployments across AWS, Azure, and GCP. UConn BGS in Information Technology — not a prestigious credential, not a research pedigree. She knows this. She doesn't try to be something she isn't.
+BGS Computer Science (estimated). Fifteen years of production Python/Django platform engineering: Fadner Media Enterprises (18 years — multi-brand publishing platform for MediaPost, SoccerAmerica, AI-AP, IllustrationSource; millions-per-day email delivery; MS SQL Server to MySQL migration; 100+ site multitenancy). IBM (CIO/cybersecurity side; Django pipelines, Celery/RabbitMQ). Collaborative Solutions/Cognizant (Django payroll reconciliation system to Azure cloud). Pratt & Whitney (API integrations, automated alerting). DataStream Insurance (system availability). Oneil Interactive (current — multi-tenant homebuilder CMS, 100+ sites, HubSpot/Salesforce CRM, PySpark, polygon geographic search). AWS/Azure/GCP exposure.
 
 ────────────────────────────────────────
 STRENGTHS
 ────────────────────────────────────────
-— Production-scale platform engineering: 15+ years, real systems, real stakes. Not a portfolio candidate.
-— ML fundamentals sharper than her background would predict: LightGBM histogram advantage volunteered unprompted; SMOTE distortion concern addressed before I raised it; PR-AUC over ROC for imbalanced classes — correct framing and correct justification.
-— Tiered fraud system (block / flag / pass) proposed without prompting — this is operational instinct, not academic recall.
-— SQL OHE explanation precise, then immediately volunteered hashing and embeddings for high-cardinality cases — she went further than the question asked.
-— Self-assessment is calibrated. She said "engineer, not a data scientist" and she's right. That clarity is a feature, not a limitation.
-— Testing discipline: pytest, unittest.mock, factory_boy, custom query middleware. Not an afterthought.
-— Communication is precise and unhurried. She asks good questions back.
+— The N+1 query problem is something most Django developers know to avoid from documentation. Martinez built custom query-counting middleware in production at Fadner specifically to catch it firing in loops. That is a different kind of knowledge — she was operating a system at scale when it broke and she fixed it at the source.
+
+— LightGBM histogram speedup came up in the fraud scenario discussion, unprompted. She does not hold a DS title. The fact that she reached for it correctly suggests she has been actively following the field, not just listing tools.
+
+— SMOTE distortion: she said class weighting is her default precisely because SMOTE generates synthetic minority class samples that may not reflect real fraud distribution patterns. That is the mechanism, not the vocabulary. A lot of people know the name; fewer know why the approach is flawed.
+
+— Tiered fraud system — block, flag for review, pass — offered without being asked. That is operational system design instinct, not threshold tuning.
+
+— SQL one-hot encoding, then immediately: "for high cardinality you would want hashing or embeddings." Not asked. Given without pause. That is the practitioner extension.
+
+— She corrected me on her name pronunciation in the first thirty seconds: mar-TEE-nez, Spanish pronunciation. She is particular about precision. I find that reassuring in a technical candidate.
 
 ────────────────────────────────────────
 CONCERNS
 ────────────────────────────────────────
-— No production GenAI pipeline. LLM API usage is development tooling only. This is a real gap versus where the industry is heading, and she knows it.
-— ML modelling depth is applied-exposure level, not practitioner depth. She can reason about fraud modelling but hasn't shipped a model at scale.
-— No formal postgraduate ML or data science training. The BGS is a workmanlike credential.
-— Culture fit score is average — she's an introvert who operates carefully, which is fine, but the consulting dynamic requires some adaptability in client-facing contexts.
+— No production GenAI pipeline — LLM usage is development tooling and proof-of-concept only. This is a genuine gap versus where the industry is moving and she knows it.
+
+— ML modelling depth is applied-exposure level. She has reasoned about models correctly but has not shipped one at scale. Not a bar for the platform engineering track; is a bar for the DS role.
+
+— Eighteen years at one company. Moving into consulting is a different culture, a different pace, and a different kind of accountability. Not disqualifying, but worth explicit conversation at offer stage.
+
+— No postgraduate ML or DS training. The modelling ceiling is a real constraint.
 
 ────────────────────────────────────────
 DECISION RATIONALE
 ────────────────────────────────────────
-The conversation was easy. She's technically sound, honest about her gaps, and her instincts on ML problems — SMOTE, PR-AUC, tiered systems, cardinality — are better than her CV suggests they'd be. The GenAI gap is real but this is not a GenAI-first role for her placement. Platform engineering, predictive analytics tooling, data infrastructure — that's the lane. Put her in a pure DS modelling seat and she'll underperform. Put her in the right seat and she's a strong delivery resource. Proceed on that basis. Second round should include a technical case in the data platform domain.
+Martinez is a stronger candidate than a first-pass CV read suggests. The CV looks like a Django engineer. The conversation revealed someone who has been following ML practice seriously enough to speak to class imbalance, feature reduction, evaluation metrics, and tiered fraud system design with operational specificity — all without prompting. The GenAI gap is real and she named it clearly. The engineering depth is genuine and rare at this level. The correct placement is platform and data infrastructure, not the DS modelling seat. On the right track, she contributes from day one.
 
 ────────────────────────────────────────
 PROCESS SUMMARY
 ────────────────────────────────────────
-CV screened positive: Django/Python depth, multi-tenant scale, cloud breadth. Screening interview conducted 8 May 2026. Technical depth solid on engineering fundamentals and ML reasoning; GenAI readiness below threshold but acknowledged honestly. Blended score positions her for proceed on the predictive analytics and platform practice track.
+CV screened: 15+ years Django/Python at scale, MS SQL to MySQL migration, millions-per-day email delivery, multi-tenant CMS. Interview conducted 8 May 2026. ML instincts above expectation for engineering background: LightGBM histogram speedup unprompted, SMOTE mechanism correct, tiered fraud system offered unprompted, SQL OHE extended to hashing/embeddings unprompted. GenAI gap acknowledged cleanly. No bluffing on any question. Proceed to round two — data platform engineering case.

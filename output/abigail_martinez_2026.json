@@ -74,7 +74,7 @@
     }
   },
   "evaluation": {
-    "notes_raw": "[MKS Consulting — Interviewer Notes]\nCandidate: Abigail Martinez\nInterviewer: Dr. Marcus Vance\nDate: 8 May 2026\n\n--- SCORES (1 = poor  ·  3 = acceptable  ·  5 = excellent) ---\nTechnical depth:    3/5\nCommunication:      4/5\nProblem solving:    4/5\nCulture fit:        3/5\nGenAI readiness:    2/5\n\n--- RECOMMENDATION ---\n[x] Proceed to next round\n[ ] Hold for consideration\n[ ] Do not proceed\n\n--- NOTES ---\n15yr Django/Python at scale - millions/day email delivery, 100+ site multitenancy. not theoretical\nN+1 middleware she built at Fadner herself - someone who's been in prod, not a textbook reader\nLightGBM vs XGBoost histogram speedup — got it unprompted. green flag\nSMOTE distortion concern + class weighting as default — knows the failure mode, not just the vocabulary\nPR-AUC over ROC for imbalanced — yes. tiered fraud system (block/review/pass) — operational instinct\nOHE in SQL then volunteered hashing/embeddings for cardinality — not asked, she offered it\nclear-eyed about her own profile: engineer not a DS. appreciated the Spanish pronunciation note — she's particular about precision\nGenAI gap acknowledged cleanly. no prod LLM pipeline. honest about why she's here\nno PhD, no fancy ML degree.",
+    "notes_raw": "[MKS Consulting — Interviewer Notes]\nCandidate: Abigail Martinez\nInterviewer: Dr. Marcus Vance\nDate: 8 May 2026\n\n--- SCORES (1 = poor  ·  3 = acceptable  ·  5 = excellent) ---\nTechnical depth:    3/5\nCommunication:      4/5\nProblem solving:    4/5\nCulture fit:        3/5\nGenAI readiness:    2/5\n\n--- RECOMMENDATION ---\n[x] Proceed to next round\n[ ] Hold for consideration\n[ ] Do not proceed\n\n--- NOTES ---\n15yr Django/Python. millions-per-day email delivery. 100+ site multitenancy. MS SQL → MySQL migration. this is real production scale, not a project portfolio.\nN+1 query middleware she built herself at Fadner. custom production tooling, not a textbook pattern. that's the signal.\nLightGBM histogram speedup volunteered in the fraud scenario — unprompted. she does not have a DS title. she's been reading and applying.\nSMOTE distortion as failure mode: said class weighting is her default because SMOTE introduces patterns that may not reflect real fraud distributions. knows the mechanism, not just the keyword.\ntiered fraud system (block/flag/pass) — she offered this without being asked. operational instinct from building real multi-tier systems.\nSQL OHE, then immediately: \"for high cardinality you'd want hashing or embeddings.\" nobody asked for that extension. the instinct to give it is the tell.\nshe corrected me on her name pronunciation in the first thirty seconds. mar-TEE-nez, Spanish. she's particular about precision. noted.\n18 years at one company. consulting is a different gear and a different culture. not disqualifying, but not trivial either.\nGenAI gap is genuine and named clearly. \"one of the reasons I'm interested in MKS.\" honest motivation, not a deflection.\nno postgrad ML or DS credential. modelling depth ceiling is a real constraint. proceed with this understood.\nengineer first, DS instincts better than expected. stronger candidate than a first-pass CV read suggests.\n",
     "scores": {
       "technical_depth": 3,
       "communication": 4,
@@ -88,26 +88,26 @@
   },
   "llm_assessment": {
     "suitability_score": 0.64,
-    "score_rationale": "Strong production-scale platform engineering across 15+ years with genuine ML reasoning instincts — SMOTE vs class weighting, PR-AUC, tiered fraud architectures — sharper than her CV profile would predict. GenAI readiness is the clear gap: no production LLM pipeline, API usage limited to development tooling. Communication and problem solving both solid. Culture fit average — careful, introverted style suits deep delivery work but consulting dynamics require flexibility.",
-    "executive_summary": "Martinez is a senior software engineer with 15 years of production-scale Django/Python experience, not a data scientist, and she is transparent about that distinction. Platform depth is genuine: N+1 middleware she wrote herself, multi-tenant CMS at 100+ sites, millions-per-day email delivery, MS SQL to MySQL migration at scale. ML fundamentals are above expectation for her background — she reasoned correctly on imbalanced classification, feature reduction, and model evaluation without prompting. The GenAI gap is the limiting factor for a senior AI role, but for the right placement — predictive analytics and data platform practice — she is a strong candidate.",
+    "score_rationale": "Production-scale platform engineer with fifteen years of real systems work and unexpectedly sharp ML reasoning instincts: SMOTE distortion mechanism, LightGBM histogram speedup, tiered fraud architecture, SQL OHE extended to hashing/embeddings — all volunteered without prompting. Problem solving four because she thinks in operational systems, not just models. GenAI readiness two: no production LLM pipeline, API usage limited to development tooling. Culture fit three: 18 years at one company; consulting pace and accountability structure will require active adjustment. Platform engineering track, strong proceed.",
+    "executive_summary": "Martinez is a senior platform engineer who reads as stronger than her CV suggests. The CV says Django engineer. The conversation revealed someone who has been following the ML field seriously enough to discuss class imbalance, feature reduction, and tiered fraud system design with operational specificity — all unprompted. The N+1 middleware she built in production and the LightGBM histogram speedup she volunteered in a fraud scenario are both tells of a practitioner who learns from real systems and applies that learning laterally. The GenAI gap is genuine and she named it clearly without deflection. On the platform and predictive analytics infrastructure track, she is a strong hire.",
     "strengths": [
-      "Production-scale platform engineering: 15+ years of real systems, real stakes — not a portfolio candidate",
-      "LightGBM histogram advantage volunteered unprompted; demonstrates active learning, not passive exposure",
-      "SMOTE distortion concern and class_weight as default — knows the failure mode, not just the vocabulary",
-      "PR-AUC over ROC-AUC for imbalanced classes — correct framing with correct justification",
-      "Tiered fraud system (block / flag / pass) proposed without prompting — operational instinct",
-      "SQL OHE explanation precise, then immediately extended to hashing and embeddings for high cardinality",
-      "Testing discipline: pytest, factory_boy, custom query middleware — not an afterthought"
+      "N+1 query middleware built in production at Fadner — operational fix, not textbook prevention",
+      "LightGBM histogram speedup volunteered unprompted in fraud scenario — active learning from someone without a DS title",
+      "SMOTE distortion mechanism stated correctly: synthetic samples may not reflect real fraud distribution — knows the why, not just the what",
+      "Tiered fraud system (block/flag/pass) offered without being asked — operational instinct from real multi-tier system design",
+      "SQL OHE immediately extended to hashing and embeddings for high cardinality — unprompted practitioner extension",
+      "Production scale is real: millions-per-day email delivery, 100+ site multitenancy, migration at scale",
+      "Corrected pronunciation in first thirty seconds — precise about accuracy as a baseline disposition"
     ],
     "concerns": [
-      "No production GenAI pipeline — LLM usage is development tooling only; real gap vs industry direction",
-      "ML modelling depth is applied-exposure level, not practitioner depth — has not shipped a model at scale",
-      "No postgraduate ML or data science training; BGS is a workmanlike credential",
-      "Culture fit average — careful operating style may need adjustment for fast-paced client-facing consulting"
+      "No production GenAI pipeline — LLM usage is development tooling only; real gap vs industry trajectory",
+      "ML modelling depth is applied-exposure level: has reasoned correctly about models but has not shipped one at scale",
+      "Eighteen years at one company — consulting culture, pace, and accountability structure will require adjustment",
+      "No postgraduate ML or DS credential — modelling depth ceiling is a real constraint"
     ],
-    "performance_inference": "In a platform engineering or predictive analytics data infrastructure role, Martinez would deliver reliably from day one. In a pure DS modelling or GenAI-facing role, she would underperform. The right placement is the decision variable here, not the candidate quality.",
+    "performance_inference": "In platform engineering and data infrastructure work, Martinez delivers reliably from day one. In a pure DS modelling or GenAI-facing role, she underperforms. Placement is the decision variable, not candidate quality.",
     "red_flags": [],
-    "placement_note": "Predictive analytics and platform practice track. Not a DS modelling seat. Second round: technical case in data platform domain.",
+    "placement_note": "Predictive analytics and data platform infrastructure track. Not a DS modelling seat. Round two: technical case in data platform domain. Discuss consulting culture adjustment explicitly at offer stage.",
     "recommendation": "proceed",
     "interview_recommendation": true
   },

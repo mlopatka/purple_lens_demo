@@ -16,11 +16,12 @@ GenAI readiness:    2/5
 [ ] Do not proceed
 
 --- NOTES ---
-insurance ops director, 14yr. regulatory/compliance heavy. no Python, no ML engineering. wrong role.
-didn't bluff once. told me he couldn't answer class/static. told me SQL was reporting-level. consistent throughout.
-underwriting P/R trade-off (acceptance volume vs loss ratio) — structurally identical to precision/recall. better framing than many DS candidates honestly, mature understanding of underlying statistical methodology and strong grasp of adoption path, though limited production experience.
-GenAI risks in insurance: HIPAA, algo bias exposure in underwriting, regulatory defensibility, vendor contract gaps — sharper than most engineering candidates
-"AI governance question genuinely unresolved in most organisations" — correct
-OHE as Excel pivot — intuition right, technical framing absent
-early in the reskilling journey. Python basics, studying. candid about where he is.
-worth keeping a note for advisory track if that opens. do not proceed on DS/eng role.
+insurance ops director, 14yr. HIPAA, Fair Credit Act, state and federal insurance law, P&L, M&A integration. deeply credentialed in a domain. wrong role.
+said immediately he couldn't answer class/static. told me SQL is reporting-level. told me Python is basics. never bluffed. consistent throughout. that consistency is its own signal.
+underwriting acceptance criteria vs loss ratio as the precision-recall trade-off — structurally identical. he gave me this without being told what the analogy was. that's independent reasoning, not pattern-matching.
+AI governance in insurance: HIPAA, algorithmic bias in underwriting, regulatory defensibility, vendor contract liability. not a vague list. specific, grounded in actual regulatory exposure. better than most engineering candidates in this cohort on this specific question.
+"AI governance question genuinely unresolved in most organisations" — correct. he said this from direct observation of the market, not from reading.
+OHE as Excel pivot — intuition right, technical framing absent. notable that the intuition was right.
+reskilling is early. Python basics, SQL fundamentals. candid about exactly where he is.
+his closing questions were well-formed: are there advisory roles distinct from DS/engineering, is there a structured reskilling path. he's mapped the terrain before asking.
+hold for advisory track if that conversation opens. do not proceed on DS/engineering seat.

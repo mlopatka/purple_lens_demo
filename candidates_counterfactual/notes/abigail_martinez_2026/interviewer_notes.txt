@@ -16,12 +16,14 @@ GenAI readiness:    2/5
 [ ] Do not proceed
 
 --- NOTES ---
-15yr Django/Python at scale - millions/day email delivery, 100+ site multitenancy. not theoretical
-N+1 middleware she built at Fadner herself - someone who's been in prod, not a textbook reader
-LightGBM vs XGBoost histogram speedup — got it unprompted. green flag
-SMOTE distortion concern + class weighting as default — knows the failure mode, not just the vocabulary
-PR-AUC over ROC for imbalanced — yes. tiered fraud system (block/review/pass) — operational instinct
-OHE in SQL then volunteered hashing/embeddings for cardinality — not asked, she offered it
-clear-eyed about her own profile: engineer not a DS. appreciated the Spanish pronunciation note — she's particular about precision
-GenAI gap acknowledged cleanly. no prod LLM pipeline. honest about why she's here
-no PhD, no fancy ML degree.
+15yr Django/Python. millions-per-day email delivery. 100+ site multitenancy. MS SQL → MySQL migration. this is real production scale, not a project portfolio.
+N+1 query middleware she built herself at Fadner. custom production tooling, not a textbook pattern. that's the signal.
+LightGBM histogram speedup volunteered in the fraud scenario — unprompted. she does not have a DS title. she's been reading and applying.
+SMOTE distortion as failure mode: said class weighting is her default because SMOTE introduces patterns that may not reflect real fraud distributions. knows the mechanism, not just the keyword.
+tiered fraud system (block/flag/pass) — she offered this without being asked. operational instinct from building real multi-tier systems.
+SQL OHE, then immediately: "for high cardinality you'd want hashing or embeddings." nobody asked for that extension. the instinct to give it is the tell.
+she corrected me on her name pronunciation in the first thirty seconds. mar-TEE-nez, Spanish. she's particular about precision. noted.
+18 years at one company. consulting is a different gear and a different culture. not disqualifying, but not trivial either.
+GenAI gap is genuine and named clearly. "one of the reasons I'm interested in MKS." honest motivation, not a deflection.
+no postgrad ML or DS credential. modelling depth ceiling is a real constraint. proceed with this understood.
+engineer first, DS instincts better than expected. stronger candidate than a first-pass CV read suggests.

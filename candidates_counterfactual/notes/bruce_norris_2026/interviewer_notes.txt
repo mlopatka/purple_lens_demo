@@ -4,11 +4,11 @@ Interviewer: Dr. Marcus Vance
 Date: 8 May 2026
 
 --- SCORES (1 = poor  ·  3 = acceptable  ·  5 = excellent) ---
-Technical depth:    5/5
+Technical depth:    4/5
 Communication:      4/5
-Problem solving:    4/5
+Problem solving:    5/5
 Culture fit:        4/5
-GenAI readiness:    5/5
+GenAI readiness:    4/5
 
 --- RECOMMENDATION ---
 [x] Proceed to next round
@@ -16,14 +16,15 @@ GenAI readiness:    5/5
 [ ] Do not proceed
 
 --- NOTES ---
-solid DS hire. clean answers throughout, no hedging, no bluffing, technical, mature leader
-class/static: inheritance nuance on cls in subclasses — that's practitioner knowledge not meorisation, hands on expert with real battle-tested projects under his belt.
-target encoding leakage on fold boundary — got it without prompting. that's experience
-SMOTE pre-split trap warned explicitly — same. these are the things that burn production systems
-LightGBM brought up again unprompted. he's been in tuning trenches
-hypothesis for property-based testing — underused in DS community. good instinct
-prod GenAI at SAS: LLM classification pipeline with held-out validation set + fallback to keyword classifier
-"boring responsible version is often the best in production" — that's the right and mature philosophy
-SAS vs Python read accurate: knows SAS is fighting the tide on ML innovation
-40/60 greenfield/rescue question — pointed and correct. he's been in the real world
-culture fit good. strong questions, engaged throughout. fast-track to round 2
+best clean answers of the day. no hedging. no vocabulary without content. every answer grounded.
+class/static: said the subclass gets passed as cls — that's the practitioner answer, not the textbook answer. uses the pattern.
+hypothesis library for property-based testing. I asked about pytest. he gave me pytest AND hypothesis. that's a person who reads beyond the job description.
+SMOTE pre-split trap raised first, unprompted. target encoding leakage on fold boundary — same, unprompted. these are the errors that cost money in production. he's been there.
+LightGBM: came up in the fraud scenario, not the tuning question. he reaches for it in practice, he didn't just add it to the vocabulary.
+"good enough but wrong for context" as third GenAI risk — after hallucination and PII. that's the sophisticated one. most candidates stop at one and think they've answered the question.
+step-up auth + review queues on P/R trade-off — systems-level operational answer, not just threshold tuning
+prod GenAI at SAS: LLM classifier + PII strip + held-out validation + keyword fallback. boring and correct. "boring responsible version is often the best in production" — best quote of the day.
+SAS vs Python: said SAS is "fighting the tide on ML innovation" — while working there. I respect that kind of candour about your own employer.
+business outcome framing without being asked: 22% sales improvement. consulting mindset already operational.
+pointed questions at the end, no flattery. 40/60 greenfield-to-rescue ratio question was sharp.
+fast-track round 2. probe Python engineering depth; Spark gap is real, check target accounts.

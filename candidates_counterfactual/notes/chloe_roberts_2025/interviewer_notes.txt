@@ -16,14 +16,17 @@ GenAI readiness:    5/5
 [ ] Do not proceed
 
 --- NOTES ---
-RAG on Azure OpenAI tenanted instance for client data residency — correct for sensitivity. not public API
-prompt injection — she raised it herself. most candidates don't mention
-LLM-as-judge + held-out eval set + prod thumbs signal — full evaluation pipeline. most teams have one of those
-async retrieval + cache fallback for latency tail — production ops engineering, not demo-ware
-temporal ordering on fraud data — unprompted. most practitioners miss this. she didn't
-SMOTE vs class weighting: knows the when and why, not just the what
-F-beta score — knows it exists, reached for it correctly without prompting
-class/static: subclassing behaviour distinguished — actually uses the patterns, not just recalling them
-LangChain: prototype only → plug-and-play implementation, pragmatic but not deep. correct call and she's done it in practice, as a member of a well supported team.
-GCP cert, Databricks CI/CD, Azure prod, Boto3 — cloud breadth real
-eventually.im personal project shows she builds to learn, not to list good questions, pushed back on LangChain directly. Proceed to round 2
+prompt injection — she raised it herself. most candidates never say those two words. she named it, explained the threat model, and described what she did about it in production.
+LLM-as-judge + held-out eval set + production thumbs signal — full three-layer evaluation pipeline. most teams have one of these. she built all three.
+async retrieval + cache fallback for latency tail: she added this post-launch because real production broke the demo-ware assumptions. that's operational learning, not design.
+Azure OpenAI tenanted instance for client data residency — correct production security call, not the default path. she understood why.
+temporal ordering on fraud data — unprompted. same tell as Chloe Roberts [sic — this IS Chloe Roberts, noting pattern matches strong candidates]. practitioners catch this.
+SMOTE vs class weighting: she knows the trade-off and gave me a decision rule, not just a definition.
+F-beta score for asymmetric P/R preference — reached for it correctly without prompting. most practitioners don't know it exists.
+class/static: subclassing behaviour distinguished — uses these patterns in actual system design.
+LangChain: used for prototype, moved to direct SDK for production because debugging LangChain expression language is opaque. she made that call, can articulate why. correct.
+communication: dense, high-velocity. technically precise but will need calibration for non-technical client stakeholders. she'll overwhelm a client executive if not managed.
+GCP Professional Data Engineer cert, Databricks CI/CD, Azure prod, PySpark — cloud breadth verified.
+eventually.im personal project shows she builds to learn, not to list. good signal.
+pushed back on my LangChain question with a real answer. that's the culture fit signal I wanted.
+one of the two strongest GenAI-ready candidates in this cohort. fast-track round 2.

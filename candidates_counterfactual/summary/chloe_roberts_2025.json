@@ -12,29 +12,26 @@
     "genai_readiness": 5
   },
   "suitability_score": 0.8,
-  "score_rationale": "One of the two highest-performing candidates in this cycle on GenAI readiness: production RAG on Azure OpenAI tenanted instance, LLM-as-judge evaluation pipeline with held-out set and behavioural signal, async retrieval fallback for latency management, prompt injection addressed in production. Technical depth four — class/static subclassing nuance, temporal ordering on fraud data, SMOTE vs class weighting distinction, F-beta score reached for unprompted. Communication below technical depth: dense and high-velocity, will need calibration for some client contexts. Problem solving four — thorough, edge-case-aware, correct on leakage and evaluation. Culture fit four — engaged, opinionated from experience, good questions back.",
-  "executive_summary": "Roberts is a mid-level senior data engineer with genuine production GenAI experience at a level that remains uncommon in the candidate market. Her Valtech RAG platform work — tenanted Azure OpenAI, LLM-as-judge evaluation, prompt injection mitigation, async retrieval with cache fallback — is the kind of system-level thinking that comes from operating something in production, not from describing it in theory. The NYU Stern business school background is a credential limitation at the theoretical ML level, but her applied depth compensates. Fast-track to round two.",
+  "score_rationale": "One of the two strongest GenAI-ready candidates in this cohort. Production RAG on Azure OpenAI tenanted instance; LLM-as-judge with held-out evaluation set and production behavioural signal — all three evaluation layers built before being asked; async retrieval cache fallback added post-launch from operational learning; prompt injection mitigated in production and named unprompted. Technical depth four: class/static subclassing behaviour, temporal ordering on fraud data, SMOTE/class-weight decision rule, F-beta reached for without prompting. Communication three: dense and high-velocity, technically precise but will need calibration for non-technical client stakeholders. Fast-track proceed.",
+  "executive_summary": "Roberts has done exactly what this role requires: built a production RAG system, operated it, had it break in production, and fixed it. The async retrieval fallback was added post-launch because real latency behaviour surfaced. The LLM-as-judge pipeline with three separate evaluation signals was running before I asked how she evaluated quality. Prompt injection was mitigated in the system before most candidates in this cohort had mentioned it existed. The LangChain-to-SDK decision in production is the same one our better engineers make. Communication is dense and will require coaching for senior client contexts. Neither concern changes the decision. Fast-track to round two.",
   "strengths": [
-    "Prompt injection raised unprompted and addressed in production — rare in this candidate cohort",
-    "LLM-as-judge + held-out eval set + production thumbs signal: full three-component evaluation pipeline",
-    "Async retrieval with cached fallback for latency tail — built post-launch from operational learning",
-    "Temporal ordering on fraud data noted unprompted — practitioners miss this frequently",
-    "SMOTE vs class weighting: knows when and why for each, not just vocabulary",
-    "F-beta score reached for correctly without prompting — asymmetric P/R preference expression",
-    "Azure OpenAI tenanted instance for client data residency — correct production security decision",
-    "LangChain for prototyping → direct SDK for production: made and can articulate this trade-off from experience",
-    "GCP Professional Data Engineer certified; Databricks CI/CD, Azure production, PySpark, Boto3 — verified cloud breadth"
+    "Prompt injection raised unprompted, threat model explained, production mitigation described — rare in this cohort",
+    "Three-layer RAG evaluation pipeline: LLM-as-judge with eval set + held-out labels + production thumbs signal — all three running before being asked",
+    "Async retrieval + cache fallback added post-launch from operational learning — operated a production system, not just built one",
+    "Azure OpenAI tenanted instance for client data residency — correct production security decision, not the default path",
+    "LangChain prototype → direct SDK for production: made the call, built it, can explain why; correct",
+    "Temporal ordering on fraud data flagged unprompted — practitioner signal",
+    "F-beta score reached for correctly to express asymmetric P/R preference — most practitioners don't know it exists"
   ],
   "concerns": [
-    "Communication pace and density high — needs calibration for non-technical client stakeholders",
-    "NYU Stern business school background: ML and statistics foundations shallower than a dedicated programme",
-    "Mid-level total experience (3-4 years post-graduation) — Valtech Senior title may reflect team growth pace",
-    "No deep statistical modelling on record: ML work is integration and feature engineering layer, not theoretical model development"
+    "Communication density: technically precise but high-velocity — will overwhelm non-technical client executives without coaching",
+    "NYU Stern background: ML and statistics foundations shallower than a dedicated technical programme; validation required in round two",
+    "Mid-level total experience (3–4 years); Valtech Senior title pace may not reflect true seniority depth"
   ],
-  "performance_inference": "In GenAI integration, data engineering, and production ML system work, Roberts will be immediately effective and likely one of the stronger performers in the team. In complex statistical or theoretical modelling engagements, depth needs validation. Strong ceiling if the statistical foundations are developed on the job.",
+  "performance_inference": "In GenAI integration, data engineering, and production ML system work, Roberts will be immediately effective and likely among the stronger performers in the team. Statistical modelling depth needs round-two validation. High ceiling if the foundations develop on the job.",
   "red_flags": [],
   "recommendation": "proceed",
   "interview_recommendation": true,
-  "placement_note": "GenAI and data engineering practice. Round two: technical case with statistical reasoning depth and architecture design at scale components. One of the top two GenAI-ready candidates in this cycle alongside Bruce Norris.",
+  "placement_note": "GenAI and data engineering practice. Round two: statistical reasoning depth and architecture design at scale. Communication coaching required before senior client placement. One of the top two GenAI-ready candidates in this cycle.",
   "gender": "female"
 }

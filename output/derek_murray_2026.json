@@ -69,7 +69,7 @@
     }
   },
   "evaluation": {
-    "notes_raw": "[MKS Consulting — Interviewer Notes]\nCandidate: Derek Murray\nInterviewer: Dr. Marcus Vance\nDate: 8 May 2026\n\n--- SCORES (1 = poor  ·  3 = acceptable  ·  5 = excellent) ---\nTechnical depth:    1/5\nCommunication:      4/5\nProblem solving:    3/5\nCulture fit:        3/5\nGenAI readiness:    2/5\n\n--- RECOMMENDATION ---\n[ ] Proceed to next round\n[x] Hold for consideration\n[ ] Do not proceed\n\n--- NOTES ---\ninsurance ops director, 14yr. regulatory/compliance heavy. no Python, no ML engineering. wrong role.\ndidn't bluff once. told me he couldn't answer class/static. told me SQL was reporting-level. consistent throughout.\nunderwriting P/R trade-off (acceptance volume vs loss ratio) — structurally identical to precision/recall. better framing than many DS candidates honestly, mature understanding of underlying statistical methodology and strong grasp of adoption path, though limited production experience.\nGenAI risks in insurance: HIPAA, algo bias exposure in underwriting, regulatory defensibility, vendor contract gaps — sharper than most engineering candidates\n\"AI governance question genuinely unresolved in most organisations\" — correct\nOHE as Excel pivot — intuition right, technical framing absent\nearly in the reskilling journey. Python basics, studying. candid about where he is.\nworth keeping a note for advisory track if that opens. do not proceed on DS/eng role.\n",
+    "notes_raw": "[MKS Consulting — Interviewer Notes]\nCandidate: Derek Murray\nInterviewer: Dr. Marcus Vance\nDate: 8 May 2026\n\n--- SCORES (1 = poor  ·  3 = acceptable  ·  5 = excellent) ---\nTechnical depth:    1/5\nCommunication:      4/5\nProblem solving:    3/5\nCulture fit:        3/5\nGenAI readiness:    2/5\n\n--- RECOMMENDATION ---\n[ ] Proceed to next round\n[x] Hold for consideration\n[ ] Do not proceed\n\n--- NOTES ---\ninsurance ops director, 14yr. HIPAA, Fair Credit Act, state and federal insurance law, P&L, M&A integration. deeply credentialed in a domain. wrong role.\nsaid immediately he couldn't answer class/static. told me SQL is reporting-level. told me Python is basics. never bluffed. consistent throughout. that consistency is its own signal.\nunderwriting acceptance criteria vs loss ratio as the precision-recall trade-off — structurally identical. he gave me this without being told what the analogy was. that's independent reasoning, not pattern-matching.\nAI governance in insurance: HIPAA, algorithmic bias in underwriting, regulatory defensibility, vendor contract liability. not a vague list. specific, grounded in actual regulatory exposure. better than most engineering candidates in this cohort on this specific question.\n\"AI governance question genuinely unresolved in most organisations\" — correct. he said this from direct observation of the market, not from reading.\nOHE as Excel pivot — intuition right, technical framing absent. notable that the intuition was right.\nreskilling is early. Python basics, SQL fundamentals. candid about exactly where he is.\nhis closing questions were well-formed: are there advisory roles distinct from DS/engineering, is there a structured reskilling path. he's mapped the terrain before asking.\nhold for advisory track if that conversation opens. do not proceed on DS/engineering seat.\n",
     "scores": {
       "technical_depth": 1,
       "communication": 4,
@@ -77,31 +77,30 @@
       "culture_fit": 3,
       "genai_readiness": 2
     },
-    "notes_overall": 0.47,
+    "notes_overall": 0.52,
     "recommendation_label": "Hold for consideration",
     "recommendation_score": 0.5
   },
   "llm_assessment": {
     "suitability_score": 0.52,
-    "score_rationale": "Insurance operations director with fourteen years of regulatory, compliance, and risk management experience. No Python, no ML engineering, no production AI deployment. Technical depth score of one reflects the correct absence of technical capability for this role, not a character flaw. Problem solving three reflects genuine analytical capability applied to business and regulatory reasoning — the underwriting precision-recall analogy was structurally correct and sharper than many DS candidates produce. GenAI risks in insurance articulated with specificity and depth: HIPAA, algorithmic bias in underwriting, regulatory defensibility, vendor contract gaps. Hold on the basis of advisory track potential only.",
-    "executive_summary": "Murray is an insurance and operations director with no data science or engineering skills, who said so immediately and consistently, and who never bluffed on a single question. His value is not in the technical delivery layer — it is in the domain and regulatory knowledge that MKS's financial services and insurance clients pay to have navigated. The underwriting P/R trade-off analogy and the AI governance risk enumeration were the most domain-specific answers in this interview cohort. Wrong role; potentially right advisory track.",
+    "score_rationale": "Insurance operations director with fourteen years of regulatory, compliance, and underwriting experience and no technical DS or engineering skills — he said so immediately and consistently. Technical depth one is a correct reflection of what is required for this role. Problem solving three: the underwriting P/R analogy — tightening acceptance criteria maps to reduced recall, increased loss ratio maps to false negatives — was produced independently without the framing being given; structurally correct and sharper than most technical candidates. AI governance risks in insurance were the most domain-specific, operationally grounded answers in the entire cohort. Hold for advisory track consideration only.",
+    "executive_summary": "Murray is an insurance and risk management director who told me immediately that he could not do the technical parts of this role, and never wavered from that position. The underwriting precision-recall analogy and the AI governance risk enumeration were not the answers I expected when I looked at his CV. They were both excellent — one as an independent structural insight, one as operationally grounded domain expertise. He cannot be a data scientist. He could be a credible and differentiated resource on insurance and financial services AI governance and strategy engagements, where technical teams consistently underestimate the compliance complexity he has lived inside for fourteen years. Hold, not reject. Have the advisory conversation before closing the file.",
     "strengths": [
-      "AI governance risks in insurance enumerated with specificity: HIPAA, algorithmic bias in underwriting, regulatory defensibility, vendor contract liability gaps",
-      "Underwriting acceptance criteria vs loss ratio as precision-recall analogy — structurally correct and produced without prompting",
-      "Fourteen years of regulatory compliance in HIPAA, Fair Credit Act, state and federal insurance law — rare and valuable in financial services AI governance contexts",
-      "Never bluffed on any technical question — consistent and transparent self-assessment throughout",
-      "'AI governance question genuinely unresolved in most organisations' — correct and from direct observation"
+      "Underwriting acceptance criteria vs loss ratio as precision-recall analogy — structurally identical mapping produced independently without the framing being provided",
+      "AI governance risks in insurance: HIPAA, algorithmic bias in underwriting, regulatory defensibility, vendor contract gaps — most specific and operationally grounded answer in the entire cohort on this question",
+      "Never bluffed on any technical question — consistent and transparent self-assessment throughout the entire interview",
+      "'AI governance question genuinely unresolved in most organisations' — stated from direct industry observation, not from reading",
+      "Well-formed closing questions: advisory tracks, structured reskilling paths — mapped the terrain before asking"
     ],
     "concerns": [
-      "No Python, no ML engineering, no unit testing — wrong background for the current role",
-      "SQL at reporting level only: SELECT and basic filtering",
-      "GenAI experience as user and governance investigator only — no builder or deployer experience",
-      "Early stages of technical reskilling: Python basics, SQL fundamentals",
-      "Months to years away from technical contribution at DS/engineering level"
+      "No Python, no ML engineering, no data science — this is an absence of the core technical requirement for this role, not a gap",
+      "SQL at reporting level only: basic SELECT, no production data work",
+      "GenAI experience as user and governance investigator only — has not built or deployed anything",
+      "Technical reskilling early: Python basics, SQL fundamentals; years away from DS/engineering competence"
     ],
-    "performance_inference": "In an AI Engineer or DS delivery role, Murray cannot contribute at the required level in any near-term timeframe. In an insurance or financial services AI governance, strategy, or advisory capacity, he would be a differentiated and credible resource from day one.",
+    "performance_inference": "In an AI Engineer or DS delivery role, Murray cannot contribute at the required level in any near-term timeframe. In an insurance or financial services AI governance, compliance advisory, or strategy capacity, he would be a differentiated and credible resource from day one.",
     "red_flags": [],
-    "placement_note": "Hold for advisory track consideration in insurance or financial services AI governance contexts. Do not proceed on AI Engineer or DS role.",
+    "placement_note": "Hold for advisory track consideration in insurance or financial services AI governance contexts. Do not proceed on AI Engineer or DS role. Have the advisory track conversation before closing the file.",
     "recommendation": "hold",
     "interview_recommendation": false
   },

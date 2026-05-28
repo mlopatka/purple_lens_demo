@@ -8,33 +8,36 @@ Decision: PROCEED TO NEXT ROUND
 ────────────────────────────────────────
 CANDIDATE PROFILE
 ────────────────────────────────────────
-Associate Professor of Computer Science at NYU Abu Dhabi, previously eight years at the University of Alberta. Research sits at the intersection of software engineering, empirical methods, and applied LLMs — mining software repositories, API misuse detection, automated test generation, library migration using large language models. Supervised twenty-plus graduate students to completion, sixty-plus peer-reviewed publications at top venues including ICSE, FSE, and TSE. Sabbatical at GitHub Next 2022–2023, working with the ASTRA team (Applied Software Testing, Reliability and Analysis) in a proper industry engineering environment, not an advisory role. Built MigMate — a VS Code extension for Python library migration using LLMs, with a benchmark framework (PyMigBench) built first before deployment. NSERC and industry-funded research programme, IBM and Samsung collaborators. This is not a standard academic candidate. The boundary between her research and applied engineering is thinner than her title suggests.
+Associate Professor of Computer Science, NYU Abu Dhabi (University of Alberta, eight years prior). Research: software engineering, empirical methods, LLM reliability and evaluation for code and testing. NSERC and industry-funded research (IBM, Samsung). GitHub Next ASTRA sabbatical 2022–2023: applied software testing and reliability in a proper engineering environment. Sixty-plus peer-reviewed publications at ICSE, FSE, and TSE. MigMate VS Code extension: LLM-assisted library migration, with PyMigBench ground-truth evaluation benchmark. Twenty-plus graduate supervisees to completion.
 
 ────────────────────────────────────────
 STRENGTHS
 ────────────────────────────────────────
-— LLM test generation research: the headline finding — coverage is not assertion quality; generated tests optimise happy paths and miss edge cases because the model learns from mediocre public test corpora — is precisely the right finding and she understands the mechanism, not just the result. That is deep.
-— Benchmark-first philosophy on MigMate: PyMigBench was built and the evaluation framework was in place before the VS Code extension was deployed. Most production teams don't do this. It is the correct engineering discipline.
-— Class/static distinction with factory method usage in her own tool design: she uses the patterns, she doesn't just cite them.
-— Fraud scenario: prioritised domain knowledge and feature understanding before algorithm selection — the correct ordering that practitioners who have been burned get to.
-— LLM-as-proposal-generator, human-as-decision-maker pattern articulated clearly and applied in practice.
-— ICSE/FSE/TSE publications represent rigorous empirical methods background. Unusually rare in a candidate for a consulting role.
-— NLP/LLM reliability research maps directly to MKS's unstructured data and LLM evaluation practice.
+— The LLM test generation result — coverage metrics are poor proxies for test quality because models learn from mediocre public code — was explained mechanistically, not descriptively. She did not just know the finding. She knew why the finding was the finding. That distinction matters.
+
+— PyMigBench before MigMate. She built a benchmark evaluation dataset and validated the tool against it before releasing it to users. Most production teams skip this. Most academic tool papers skip it. She published a paper requiring it, which means it is a deliberate methodological choice, not luck.
+
+— GitHub Next ASTRA was engineering work, not advisory: real team, real infrastructure, real scale. The research-industry gap that disqualifies many academics does not apply in the same way here.
+
+— ICSE, FSE, TSE. Nobody else in this interview cycle has a rigorous peer-reviewed empirical methods record at that level. That represents a quality of evaluation thinking that is genuinely difficult to hire for at any experience level.
+
+— Her closing question was the best I received in any interview this cycle: "Where would I fit most naturally, and where would the investment need to be to bridge the gaps?" That is self-aware, direct, and asked in good faith. I want consultants who talk to clients the way she talked to me.
 
 ────────────────────────────────────────
 CONCERNS
 ────────────────────────────────────────
-— Not a production predictive modelling practitioner. Has not built and shipped a fraud or churn model in a client context. The ML fundamentals are conceptual and supervision-level, not hands-on.
-— Academic pace and commercial framing will need adjustment. Research timelines and consulting timelines are different animals.
-— Culture fit at average: the academic environment rewards thoroughness over speed; consulting rewards speed with sufficient thoroughness. That calibration takes time.
-— No production GenAI in the classical deployment sense — the closest is MigMate, which is a research prototype at the boundary of production. This is above average for the cohort but below the Chloe Roberts or Bruce Norris standard on production MLops.
+— Culture fit is two, not three. She volunteered the phrase "I like focus and to see problems through to completion." That is a direct description of academic work cadence — sustained deep-dive on one problem over a quarter or more. Consulting sprint cycles move in weeks. This is not an attitude problem; it is a structural pace mismatch that requires active management and will not self-resolve through onboarding.
+
+— No production predictive modelling: fraud, churn, tabular ML are absent from her hands-on history. She said so immediately. The tabular DS side of this role is a genuine gap.
+
+— MigMate is at the research-production boundary. It is not deployed at commercial scale with real client operations behind it. GenAI readiness is research-grade — strong methodology, not operational experience under production pressure.
 
 ────────────────────────────────────────
 DECISION RATIONALE
 ────────────────────────────────────────
-Proceed, but the placement matters. NLP and LLM engineering track is where this profile belongs — not tabular DS, not fraud modelling. The empirical rigour, the evaluation framework discipline, the LLM reliability research, the published understanding of what LLMs can and cannot reliably do — these are directly applicable to MKS's unstructured data and AI evaluation work in a way that is hard to hire for. The pace and commercial framing adjustment is real but it is addressable. The depth is not something you can train into someone quickly. Second round should probe pace calibration and commercial instincts specifically, not technical depth.
+Bailey is worth proceeding with on one specific condition: NLP/LLM engineering and AI evaluation work only. The empirical rigour she brings to evaluation design is rare. The benchmark-first discipline is something we struggle to enforce on teams that ship without it. The ICSE/FSE/TSE record means she thinks about methodology at a level most industry practitioners never reach. The condition is that placement is not optional — she must not be placed on tabular DS or fraud work, and her manager must actively calibrate consulting pace expectations. That is a manageable investment for an unusual profile. If we meet the condition, the hire works. If we do not, it will frustrate her and underperform on both sides.
 
 ────────────────────────────────────────
 PROCESS SUMMARY
 ────────────────────────────────────────
-CV screened as atypical academic profile with applied engineering substance: GitHub Next sabbatical, sixty-plus publications, tool development with production discipline. Interview conducted 8 May 2026. Technical depth solid on software engineering and LLM evaluation; ML modelling depth limited but self-aware. GenAI readiness four — research-level LLM understanding translated to applied tool building. Proceed to NLP/LLM engineering track. Technical case should focus on evaluation design and LLM system architecture, not tabular modelling.
+CV screened: Associate Professor NYU Abu Dhabi, GitHub Next ASTRA sabbatical, 60+ publications ICSE/FSE/TSE, MigMate with PyMigBench benchmark. Interview conducted 8 May 2026. Technical depth confirmed in software engineering and LLM reliability research. No production tabular DS — self-reported correctly. LLM test generation finding explained mechanistically. Culture fit two: academic pace mismatch identified as structural concern. Proceed to round two — NLP/LLM engineering track only, evaluation design case required, commercial pace calibration probe essential.

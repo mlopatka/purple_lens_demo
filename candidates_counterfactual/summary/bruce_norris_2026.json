@@ -7,31 +7,32 @@
   "scores": {
     "technical_depth": 4,
     "communication": 4,
-    "problem_solving": 4,
+    "problem_solving": 5,
     "culture_fit": 4,
-    "genai_readiness": 5
+    "genai_readiness": 4
   },
   "suitability_score": 0.84,
-  "score_rationale": "Strong across all five dimensions. Technical depth: inheritance nuance on class methods, target encoding leakage at fold boundaries, SMOTE pre-split warning — all raised without prompting; these are production-earned instincts. Communication clear and grounded with business outcome framing throughout. Problem solving thorough with LightGBM noted unprompted and operational safeguards proposed alongside threshold tuning. Culture fit strong: engaged, precise, pointed questions. GenAI readiness five out of five — only candidate this cycle with a shipped LLM pipeline including PII stripping, held-out validation, and fallback path.",
-  "executive_summary": "Norris is a solid mid-level data scientist with a Duke MS, three years of production DS work at Red Hat and SAS Institute, and a GenAI production story that is conservative, disciplined, and real. Every technical answer was specific and calibrated — no hedging, no bluffing, no vocabulary without content behind it. The target encoding and SMOTE leakage warnings raised without prompting are the kind of practitioner detail that only comes from having been burned in production. Fast-track to round two.",
+  "score_rationale": "Mid-level DS with genuine production instincts: SMOTE pre-split trap, target encoding fold-boundary leakage, LightGBM volunteered in the fraud scenario rather than the tuning question — all unprompted, all earned. 'Good enough but wrong for context' as GenAI risk three is the most nuanced answer in this cohort on that question; most candidates never leave hallucination. Production GenAI story is disciplined if modest — PII strip, held-out validation, keyword fallback — shipped and operated. Business outcome framing throughout without prompting. Problem solving five: the step-up auth and review queues answer to the P/R trade-off shows systems-level operational thinking that most DS candidates don't have. Fast-track proceed.",
+  "executive_summary": "Norris is a Duke MS Data Scientist who has spent the last three years in the trenches. The production instincts are real: SMOTE pre-split and target encoding leakage came out before I asked, which is the only honest test of whether someone has internalised a lesson rather than memorised a term. LightGBM surfaced in the fraud scenario, not the hyperparameter question — he reaches for it in practice. The GenAI production story at SAS is conservative and he knows it; he called it 'the boring responsible version' and meant it as a compliment, which is exactly the disposition I want in production AI work. No red flags. Fast-track to round two.",
   "strengths": [
-    "Class/static method inheritance nuance (cls passes subclass in subclass context) — practitioner knowledge, not memorised definition",
-    "Target encoding leakage at fold boundaries — raised without prompting; production-earned instinct",
-    "SMOTE pre-split trap — named explicitly as a warning; same class of earned knowledge",
-    "LightGBM volunteered unprompted with correct reasoning on training speed for large tabular data",
-    "Hypothesis library for property-based testing — intellectual curiosity beyond the standard DS toolkit",
-    "Production GenAI at SAS: LLM classification with PII stripped, held-out validation, keyword fallback — shipped responsibly",
-    "Business outcome framing throughout: metrics cited are sales lift and cost reduction, not model scores"
+    "SMOTE pre-split leakage named without prompting — production-earned instinct, not a checklist item",
+    "Target encoding fold-boundary leakage — same class of knowledge, same unprompted delivery",
+    "LightGBM raised in the fraud scenario, not the tuning question — habitual use, not terminology awareness",
+    "'Good enough but wrong for context' as third GenAI risk — the most sophisticated answer in this cohort on that question",
+    "Step-up authentication and review queues as complement to threshold tuning — systems-level operational thinking",
+    "Hypothesis library for property-based testing — intellectual reach beyond standard DS toolkit",
+    "Production GenAI: PII stripped, held-out validation, keyword fallback — conservative, disciplined, and actually shipped",
+    "Business outcome metrics throughout without prompting: 22% sales improvement, 17% acquisition cost reduction"
   ],
   "concerns": [
-    "SAS-heavy current environment — Python depth should be confirmed on technical case",
-    "Three years post-Master's: solid mid-level, not senior — scope of independent decision-making not fully clear",
-    "No distributed systems exposure mentioned — Spark, Kafka absent; will matter for some client contexts"
+    "GenAI scope modest: LLM as classifier, not RAG or agentic — adequate for analytics track, needs development for GenAI-first client work",
+    "No distributed systems on record: no Spark, no Kafka — will matter against certain target accounts",
+    "Three years post-graduation: solid mid-level, independent seniority not yet demonstrated at scale"
   ],
-  "performance_inference": "Norris will contribute from day one on predictive analytics and tabular ML work. GenAI integration on structured pipelines is already demonstrated. Ceiling depends on how quickly he can develop independent client engagement skills and distributed systems exposure — both addressable on the job.",
+  "performance_inference": "Reliable contributor from day one on predictive analytics and tabular ML. GenAI integration on structured pipelines is operational. Ceiling depends on distributed systems exposure and client independence development — both addressable on the job.",
   "red_flags": [],
   "recommendation": "proceed",
   "interview_recommendation": true,
-  "placement_note": "Predictive analytics practice, potential NLP overlap. Round two: technical case exercise probing Python engineering depth and novel problem handling.",
+  "placement_note": "Predictive analytics track, NLP overlap possible. Round two: Python engineering depth and novel problem-handling under pressure. Check Spark exposure against target account pipeline.",
   "gender": "male"
 }
