@@ -1,0 +1,29 @@
+[MKS Consulting — Interviewer Notes]
+Candidate: Natalie Rodriguez
+Interviewer: Dr. Marcus Vance
+Date: 8 May 2026
+
+--- SCORES (1 = poor  ·  3 = acceptable  ·  5 = excellent) ---
+Technical depth:    3/5
+Communication:      4/5
+Problem solving:    3/5
+Culture fit:        3/5
+GenAI readiness:    2/5
+
+--- RECOMMENDATION ---
+[ ] Proceed to next round
+[x] Hold for consideration
+[ ] Do not proceed
+
+--- NOTES ---
+JPL level engineering rigour — 80-90% test coverage as baseline. that is genuinely rare
+TDD from JUnit, pytest now. class/static correct with Java analogy — OOP is real, not cited
+MS thesis on prognostic health monitoring — quantitative foundation is there
+OHE top-N truncation — practical data engineering instinct, knew the cardinality problem
+deployment/maintenance framing for model choice — engineering-first view, undervalued by DS people
+temporal ordering on fraud data — did not mention. notable gap.
+no cloud-native: on-prem Oracle/WebLogic world throughout. Azure/AWS minimal
+ML: framing correct but modelling theory thin. deferred to DS appropriately
+"inherited too many legacy codebases without tests" — visceral. that kind of testing culture doesn't come from courses
+JPL reliability standards map well to high-stakes prod ML governance
+hold — strong engineering hire if cloud-native gap addressed. Azure ML / Databricks ramp needed. revisit in 6-12mo

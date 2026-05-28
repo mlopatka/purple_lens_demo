@@ -1,0 +1,31 @@
+[MKS Consulting — Interviewer Notes]
+Candidate: Stella Foster
+Interviewer: Dr. Marcus Vance
+Date: 8 May 2026
+
+--- SCORES (1 = poor  ·  3 = acceptable  ·  5 = excellent) ---
+Technical depth:    4/5
+Communication:      4/5
+Problem solving:    5/5
+Culture fit:        4/5
+GenAI readiness:    4/5
+
+--- RECOMMENDATION ---
+[x] Proceed to next round
+[ ] Hold for consideration
+[ ] Do not proceed
+
+--- NOTES ---
+25yr consulting + B.Eng. Electrical + MBA Ivey. both sides of the table experience — rare
+PHSA PRISM: terabyte scale, 100M+ records, MS Fabric + Lakehouse + Spark. not a portfolio project
+healthcare GenAI: Azure OpenAI tenanted (Canadian data residency), anon IDs in prompt only, human review gate, FOIPPA audit logging. proper risk management documented not just gestured at
+temporal ordering on fraud data — unprompted. that's the practitioner tell. same as Chloe.
+dynamic SQL pivot for OHE — knows the maintenance cost of dynamic CASE generation as keywords change. real operational instinct
+early stopping for XGBoost — straight to it without prompting
+SHAP → clinician explanation: bridges technical to clinical. knows her audience
+"inherited too many legacy codebases without tests" — visceral. testing culture is real
+MS Fabric production experience differentiated — not many people with it at this scale
+class/static correct with concrete factory method example unprompted
+better features as third option on P/R trade-off — beyond threshold tuning. underrated lever
+strong data engineering + healthcare governance + cloud breadth + GenAI. ML modelling moderate but everything else strong
+one of the best engineering profiles in this cohort. fast-track round 2

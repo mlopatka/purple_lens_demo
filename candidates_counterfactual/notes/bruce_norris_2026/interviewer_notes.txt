@@ -1,0 +1,29 @@
+[MKS Consulting — Interviewer Notes]
+Candidate: Bruce Norris
+Interviewer: Dr. Marcus Vance
+Date: 8 May 2026
+
+--- SCORES (1 = poor  ·  3 = acceptable  ·  5 = excellent) ---
+Technical depth:    4/5
+Communication:      4/5
+Problem solving:    4/5
+Culture fit:        4/5
+GenAI readiness:    4/5
+
+--- RECOMMENDATION ---
+[x] Proceed to next round
+[ ] Hold for consideration
+[ ] Do not proceed
+
+--- NOTES ---
+solid DS hire. clean answers throughout, no hedging, no bluffing
+class/static: inheritance nuance on cls in subclasses — that's practitioner knowledge not memorisation
+target encoding leakage on fold boundary — got it without prompting. that's experience
+SMOTE pre-split trap warned explicitly — same. these are the things that burn production systems
+LightGBM brought up again unprompted. he's been in tuning trenches
+hypothesis for property-based testing — underused in DS community. good instinct
+prod GenAI at SAS: LLM classification pipeline with held-out validation set + fallback to keyword classifier
+"boring responsible version is often the best in production" — that's the right philosophy
+SAS vs Python read accurate: knows SAS is fighting the tide on ML innovation
+40/60 greenfield/rescue question — pointed and correct. he's been in the real world
+culture fit good. strong questions, engaged throughout. fast-track to round 2

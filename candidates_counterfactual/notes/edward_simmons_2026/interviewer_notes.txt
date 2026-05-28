@@ -1,0 +1,28 @@
+[MKS Consulting — Interviewer Notes]
+Candidate: Edward Simmons
+Interviewer: Dr. Marcus Vance
+Date: 8 May 2026
+
+--- SCORES (1 = poor  ·  3 = acceptable  ·  5 = excellent) ---
+Technical depth:    3/5
+Communication:      4/5
+Problem solving:    3/5
+Culture fit:        4/5
+GenAI readiness:    2/5
+
+--- RECOMMENDATION ---
+[ ] Proceed to next round
+[x] Hold for consideration
+[ ] Do not proceed
+
+--- NOTES ---
+Howard University CS, 3.8 GPA, graduating May 2026 — timing could work for a summer start
+Microsoft Explorer programme — cross-functional, deliberate. good early signal for someone wanting to span DS + strategy
+class/static clean. fraud: imbalance first — right instinct. PCA noted + volunteered interpretability concern — ahead of where he usually is
+noted SMOTE, stratified split — concepts there. hyperparameter tuning thin — learning not doing
+honest about unittest vs pytest gap. honest about GenAI production gap. consistent self-assessment throughout
+F-beta score — reached for it. SHAP — awareness from reading
+media/journalism minor: good communicator, said it helps translate technical to non-technical. probably true
+learning-short-circuit risk of GenAI — he mentioned it. rare for a student to flag that honestly
+not a ready hire for senior DS. entry-level or structured mentorship track
+check graduation timing. if summer start possible worth round 2

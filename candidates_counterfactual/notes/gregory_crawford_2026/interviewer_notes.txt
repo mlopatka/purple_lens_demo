@@ -1,0 +1,26 @@
+[MKS Consulting — Interviewer Notes]
+Candidate: Gregory Crawford
+Interviewer: Dr. Marcus Vance
+Date: 8 May 2026
+
+--- SCORES (1 = poor  ·  3 = acceptable  ·  5 = excellent) ---
+Technical depth:    1/5
+Communication:      4/5
+Problem solving:    2/5
+Culture fit:        3/5
+GenAI readiness:    2/5
+
+--- RECOMMENDATION ---
+[ ] Proceed to next round
+[ ] Hold for consideration
+[x] Do not proceed
+
+--- NOTES ---
+web dev + accessibility specialist. CPAC certified. not an ML or DS candidate — not this role.
+honest throughout — never bluffed once. that matters.
+ARIA generated code fails screen reader testing — specific failure mode from domain depth, not a vague concern
+JS static methods → Python conceptual bridge — honest problem-solving under uncertainty
+OpenAI API for accessibility audit summaries: structured inputs, review before sending, no raw client data. small prod deployment, right instincts
+ML architecture questions: explicitly said he'd be reading docs and asking colleagues. that's correct and honest
+accessibility + AI intersection is underserved — noted internally. not a fit here but could be elsewhere
+do not proceed on this role

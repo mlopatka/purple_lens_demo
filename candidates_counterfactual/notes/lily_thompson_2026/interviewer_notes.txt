@@ -1,0 +1,28 @@
+[MKS Consulting — Interviewer Notes]
+Candidate: Lily Thompson
+Interviewer: Dr. Marcus Vance
+Date: 8 May 2026
+
+--- SCORES (1 = poor  ·  3 = acceptable  ·  5 = excellent) ---
+Technical depth:    2/5
+Communication:      4/5
+Problem solving:    3/5
+Culture fit:        3/5
+GenAI readiness:    2/5
+
+--- RECOMMENDATION ---
+[ ] Proceed to next round
+[x] Hold for consideration
+[ ] Do not proceed
+
+--- NOTES ---
+TS/SCI w/ CI poly — same clearance tier as Michael from original cohort. asset if we land fed/defence work
+20yr USAF/DoD IT, Branch Chief. complex enterprise IT, cyber ops, NETOPS, DISA
+class/static: better than expected. reads a bit ahead of operational background
+DoD threat detection = P/R trade-off (false alarm rate vs detection rate) — she drew that connection herself, correctly
+OHE sparsity noted. SHAP read not implemented. consistent throughout
+"I'd rather be upfront than overstate it" — ran that principle through the entire interview
+no Python depth, no prod ML, no unit tests. not a technical hire today
+clearance portability to consulting context needs explicit checking
+strategy/advisory + fed AI governance niche is underserved here
+hold — different conversation needed on advisory track. clearance angle is the real hook

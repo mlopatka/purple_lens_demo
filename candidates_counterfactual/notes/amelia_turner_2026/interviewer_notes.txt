@@ -1,0 +1,28 @@
+[MKS Consulting — Interviewer Notes]
+Candidate: Amelia Turner
+Interviewer: Dr. Marcus Vance
+Date: 8 May 2026
+
+--- SCORES (1 = poor  ·  3 = acceptable  ·  5 = excellent) ---
+Technical depth:    1/5
+Communication:      5/5
+Problem solving:    3/5
+Culture fit:        4/5
+GenAI readiness:    2/5
+
+--- RECOMMENDATION ---
+[ ] Proceed to next round
+[x] Hold for consideration
+[ ] Do not proceed
+
+--- NOTES ---
+meteorologist. infrasound/wave dynamics MS thesis. 20yr forecasting, director at Surfline. not a programmer — period.
+no sklearn, no model training, no unit tests. stayed in her lane, didn't bluff
+BUT: NWP ensemble uncertainty ≈ ML confidence intervals — she bridged that herself. surprised me
+false alarm fatigue analogy for P/R trade-off — best framing I've heard in this cohort. going in my notes permanently
+class/static conceptual shape correct. OOP practice thin but reasoning was honest
+SMOTE/XGBoost vocabulary absent. she knew her limits and named them each time
+high-stakes physical prediction, probabilistic forecasting, statistical skill scores — real rigour
+domain consulting track is plausible: climate risk, environmental analytics, coastal/marine industry clients
+not a technical hire today. a different role conversation is needed
+hold — worth 20min follow-up call on advisory track

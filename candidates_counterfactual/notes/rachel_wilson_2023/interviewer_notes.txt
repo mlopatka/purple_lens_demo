@@ -1,0 +1,30 @@
+[MKS Consulting — Interviewer Notes]
+Candidate: Rachel Wilson
+Interviewer: Dr. Marcus Vance
+Date: 8 May 2026
+
+--- SCORES (1 = poor  ·  3 = acceptable  ·  5 = excellent) ---
+Technical depth:    1/5
+Communication:      5/5
+Problem solving:    4/5
+Culture fit:        3/5
+GenAI readiness:    3/5
+
+--- RECOMMENDATION ---
+[ ] Proceed to next round
+[x] Hold for consideration
+[ ] Do not proceed
+
+--- NOTES ---
+not an engineer or a DS. knows it. doesn't pretend.
+BUT: generative design from incubation to Fusion 360 production is actual ML in a physical system. DARPA, Mercedes F1, NASA JPL — high-stakes physical AI not software-native demos
+"premature closure" as GenAI risk — design thinking applied to AI adoption. haven't heard it phrased that way before.
+Pareto front for P/R — came from physical optimisation background. correct framing, precise vocabulary
+constraint space ≈ feature selection — lateral analogy from generative design that actually holds
+material properties encoding ≈ OHE — unexpected bridge, correct
+craft atrophy risk from LLM overuse in engineering teams — underrated concern
+"a system not trusted won't be used" on explainability — this is the truth practitioners consistently undervalue
+hard constraint enforcement + uncertainty quantification in Fusion 360 production — actual risk management in a physical deployment
+LLM for design brief interpretation (prototyping stage only, not production) — honest about where it is
+hold — senior advisory/innovation track. AI for physical systems, manufacturing, simulation engagements specifically
+pure DS/eng role is wrong. different conversation needed.

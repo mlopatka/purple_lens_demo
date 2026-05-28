@@ -15,6 +15,7 @@ __pycache__/
 
 # CV source files — cv_text is persisted in output/*.json
 candidates/cv/
+candidates_counterfactual/cv/
 
 # Name mapping reveals the anonymization scheme
 candidates/name_mapping.json

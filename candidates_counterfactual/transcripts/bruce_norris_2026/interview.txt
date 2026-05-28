@@ -1,0 +1,96 @@
+[MKS Consulting — Technical Interview Transcript]
+Role: AI Engineer / Data Scientist
+Interviewer: Dr. Marcus Vance, Principal Data Scientist
+Candidate: Bruce Norris
+Date: 8 May 2026
+
+---
+
+DR. VANCE: Good morning. Thanks for joining us today. Just a quick note before we begin — this call is being recorded for internal review. You're okay with that continuing?
+
+BRUCE: Yes, that's perfectly fine.
+
+DR. VANCE: Great. And let me just confirm your name — it's Bruce Norris? Is it NOR-ris — straightforward?
+
+BRUCE: Yes, NOR-ris. Most people get it right, so no worries there.
+
+DR. VANCE: Good to know. Bruce, I'm Marcus Vance, Principal Data Scientist at MKS Consulting. Today we'll work through your background, some technical questions across programming, ML, and data, and we'll leave time at the end for your questions. The aim is a genuine conversation — I want to understand how you think, not just whether you can recite textbook answers. Happy with that approach?
+
+BRUCE: Very happy with that. I find structured conversations like this more useful anyway.
+
+DR. VANCE: Let me give you a quick sketch of MKS. We're a data science and AI consulting firm across three main practice areas: predictive analytics — fraud, churn, tabular modelling; personalisation — recommender systems and ranking engines; and unstructured data — NLP, image, video, deep learning. We're software-agnostic, matrix-structured — so you work across specialisms rather than in a silo — and we do everything from pure technology strategy through to hands-on model deployment. We work across financial services, retail, healthcare, and increasingly anything GenAI-touched.
+
+BRUCE: That covers a lot of what excites me about data science — the variety of problem types across verticals.
+
+DR. VANCE: Good. Right, let's hear from you. Give me a four-to-five minute description of your profile and professional journey.
+
+BRUCE: Sure. My background is in data science with a particular focus on predictive analytics, customer segmentation, and NLP. I did my Master's in Data Science at Duke — graduated in 2020 — which gave me strong foundations in statistics, machine learning, and computational methods. From there I joined Red Hat as a Junior Data Scientist, where I worked for about two and a half years on customer-facing analytics — building anomaly detection pipelines for customer usage data, exploratory data analysis to guide product strategy, and some NLP work segmenting customer feedback. That role really grounded me in end-to-end project work — from raw data through to something actionable for a product team. Since January 2023 I've been at SAS Institute as a Data Scientist, which has given me exposure to more sophisticated customer modelling work. I built a predictive model to identify customers with high purchase propensity — that improved sales by 22% and reduced acquisition costs by 17%. I've also automated a lot of the statistical analysis workflow, which cut time on analysis by about 40%. And I developed a customer-facing dashboard that increased metric visibility significantly. My primary tools are SAS, Python, and the standard data science stack — scikit-learn, pandas, and the rest.
+
+DR. VANCE: Good solid track record. And the metrics you've cited — those are business outcomes, not just model metrics. That matters a lot in consulting. Let me probe on orientation — are you more DS, more engineering, or more strategy? What's your natural centre of gravity?
+
+BRUCE: I'd say firmly data science — modelling, statistical thinking, understanding the data. I'm comfortable with software engineering well enough to deploy and maintain models, but I'm not building distributed systems in my spare time. Strategy comes into it through the stakeholder and business outcome framing — I think about impact as much as model performance. But DS is the core.
+
+DR. VANCE: That's clear. Right — programming. Python, you've listed it. Can you explain the difference between a class method and a static method in Python, and when you'd reach for each?
+
+BRUCE: Yes. A static method is defined with @staticmethod, takes no implicit arguments — no self, no cls. It's essentially a standalone function that's scoped to the class for organisational clarity. You'd use it when the logic is related to the class but doesn't need to interact with the class or any instance. A class method uses @classmethod and receives cls as its first argument — the class itself, not an instance. The classic use case is alternative constructors — a from_dict or from_file class method pattern — or when you're dealing with class-level configuration. The distinction matters in inheritance because class methods will pass the subclass as cls, which static methods can't do.
+
+DR. VANCE: That's well-articulated. The inheritance nuance is the detail that separates people who've actually used it from people who've memorised the definition. On testing — do you write unit tests? What's your preferred Python testing framework?
+
+BRUCE: Yes, I do. It's become more habitual the longer I've been working — early in my career less so, but now I'd feel uncomfortable shipping anything without coverage. I use pytest as my default — I like the fixture system, the parameterisation with @pytest.mark.parametrize, and the fact that test failures are readable without a lot of boilerplate. For data pipelines I'll sometimes use hypothesis for property-based testing when I want to stress-test edge cases in data transformations.
+
+DR. VANCE: Hypothesis is a good one — it's underused in the DS community. Nice. On GenAI in software development — where do you find it most helpful in your own work, and what do you think the real risks are?
+
+BRUCE: In my work, the most genuine productivity gain is in code generation for repetitive tasks — writing boilerplate transformations, generating SQL queries, writing test cases. Also documentation — it's something data scientists often neglect and having a model draft docstrings or explain a function is useful. The risks I think about most are: first, hallucinated function calls or API signatures — it confidently writes wrong code and if you don't know the library well you'll miss it. Second, data privacy — if you're working with customer data and you're pasting examples into a hosted model, that's a governance problem. I try to use local models or enterprise-licensed APIs for any work touching real data. Third, I think there's a danger of accepting outputs that are technically correct but not optimal — it generates something that works but isn't the right approach for your specific constraints.
+
+DR. VANCE: That third point is quite sophisticated — the "good enough but wrong for context" risk is real. Alright. Your CV is heavy on SAS — let's talk about that. What's your view of SAS versus the Python ecosystem for the kind of predictive analytics work you've been doing?
+
+BRUCE: Honestly? For most of what I do, Python gives me more flexibility and is where the open-source innovation is happening. SAS is still very strong in regulated environments — financial services, pharma — because of its audit trail capabilities and the enterprise support model. The tooling for things like SAS Visual Analytics is polished. But if I'm building something new and I have a choice, I'm reaching for Python and scikit-learn or XGBoost. SAS feels like it's fighting the tide a bit in ML innovation, though it's investing heavily now. I'm fluent in both but Python is where I'm more current.
+
+DR. VANCE: That's a candid and accurate read. Okay, ML scenario. Fraud detection: 300,000 rows, 1% fraud rate, 300 mixed features. Walk me through your approach.
+
+BRUCE: First thing I notice is the class imbalance — 1% means naive classifiers will be useless. I'd address that through a combination of class weighting in the model and potentially SMOTE or similar oversampling on the training set. I'd be careful not to oversample before train/test splitting — that's a leakage trap a lot of people fall into. On the feature space — 300 dimensions is high for 300k rows, especially with only 3,000 positive examples. I'd start with feature importance from a preliminary tree model to identify candidates for removal, check for multicollinearity, and consider something like variance inflation factor for the continuous features. For mixed features, categorical variables need encoding — target encoding can be useful for high-cardinality categoricals in fraud contexts. Then for the model, I'd use XGBoost or LightGBM as my primary candidate given the tabular nature, with cross-validation and careful hyperparameter search — learning rate, max depth, subsample ratios. And I'd evaluate primarily on precision-recall AUC rather than ROC AUC, because with such imbalanced classes, PR-AUC is more informative.
+
+DR. VANCE: That's a thorough answer. The leakage warning on SMOTE pre-split is important and a lot of people miss it. And the distinction between ROC AUC and PR AUC for imbalanced classes is exactly right. One follow-up — you mentioned target encoding for high-cardinality categoricals. What's the risk with target encoding?
+
+BRUCE: Target leakage if you compute the encoding on the whole dataset — you need to compute the target encoding on the training fold only and apply it to the validation fold. Otherwise you're leaking information about the target through the encoding.
+
+DR. VANCE: Correct. Good. Let me give you the SQL question. Imagine a table with columns product_id and keyword_tag, one row per keyword per product. Someone writes a SQL query that pivots this to a wide table with one row per product and a binary column for each keyword. What does that accomplish and why would someone do it?
+
+BRUCE: That's a SQL one-hot encoding operation — it converts a normalised relational structure into a wide feature matrix. You'd do it to prepare data for a model that needs flat, tabular input — one observation per row with all features as columns. It's also useful for joining feature sets together or for certain kinds of aggregation where you want to count or sum across categories. The downside is it doesn't scale well if you have thousands of distinct keywords — the query becomes unwieldy and the matrix gets very sparse.
+
+DR. VANCE: The sparsity observation is a good practical point. Now — the stakeholder wants high precision and high recall. How do you handle that?
+
+BRUCE: I'd start by making sure they understand that these are in tension — you can't maximise both simultaneously. Then I'd walk through the business cost of each error type: a false negative in fraud is a missed fraud event — direct financial loss. A false positive is a blocked legitimate transaction — customer friction and potential churn. Once I know the relative cost, I can calibrate the threshold and frame the conversation around acceptable trade-offs rather than a single metric. If they genuinely need both to be high, I'd discuss whether the model is the constraint or whether additional signals — step-up authentication, review queues — can absorb some of the uncertainty.
+
+DR. VANCE: That's excellent. Bringing in operational safeguards as a complement to the threshold — that's the kind of holistic thinking that translates to real deployments. Random forest versus XGBoost for this binary classification — hyperparameters and tuning difficulty?
+
+BRUCE: Random forests — key parameters are n_estimators, max_depth, max_features, and min_samples_leaf. They're relatively stable — adding more trees won't hurt you, and the tuning surface is fairly forgiving. XGBoost has a more complex parameter space: learning_rate and n_estimators are co-dependent so you tune one holding the other, then max_depth, min_child_weight, subsample, colsample_bytree, and the regularisation terms lambda and alpha. XGBoost can achieve better performance but you're doing a larger search. For fraud specifically, I often find LightGBM is a worthwhile comparison to XGBoost — faster on larger datasets with comparable results.
+
+DR. VANCE: LightGBM is a good call — it often wins on training time with not much performance sacrifice. On explainability — how do you approach it and how important is it to you professionally?
+
+BRUCE: Very important. In regulated contexts like fraud or financial services, you often have a legal or compliance requirement to explain decisions — you can't always deploy a black box. My standard toolkit is SHAP — I use it for both global feature importance summaries and individual prediction explanations. LIME is an alternative for local explanations but SHAP has largely superseded it for tabular work in my experience. I also think partial dependence plots are useful for communicating how a feature affects the model globally to a non-technical stakeholder. And increasingly I think about explainability at design time rather than as a post-hoc afterthought — choosing model architectures that don't sacrifice all interpretability, and building monitoring that flags when model behaviour shifts unexpectedly.
+
+DR. VANCE: Good. Explainability as a design consideration rather than an afterthought is exactly the right framing. Let me finish with the GenAI production question. Walk me through a project — at SAS or Red Hat — where you've worked with GenAI components.
+
+BRUCE: At SAS, we've been integrating LLM-based capabilities into a customer feedback analysis pipeline — essentially using an LLM to do classification and theme extraction on free-text responses before passing structured outputs downstream to our predictive models. The risk management approach we took was: first, we didn't pass any personally identifiable data into the LLM — we stripped identifiers before any model call. Second, we built a validation layer that compared LLM classifications against a held-out labelled dataset before we committed to using the output — essentially treating the LLM as an ML model that needs evaluation. Third, we maintained a fallback path — if LLM confidence was low or the call failed, the pipeline fell back to a simpler keyword-based classifier. It's not the most exciting production GenAI story, but it was shipped safely and reliably.
+
+DR. VANCE: The boring responsible version is often the best version in production. The validation-against-held-out-set approach is exactly right — people forget that LLMs need proper evaluation too. Right, that's the formal section done. Do you have questions for me?
+
+BRUCE: Yes. I'm curious — in MKS's predictive analytics practice, what percentage of the work is genuinely greenfield modelling versus maintaining and improving existing systems?
+
+DR. VANCE: Honest answer — it's probably 40% greenfield, 60% improving or rescuing existing work. That ratio varies by client but a lot of our engagements start with "we have a model, it's underperforming, help us fix it." Which requires arguably more skill than building from scratch.
+
+BRUCE: That's good to know. And on the consulting side of the work — how much client contact does a data scientist at my level have, and how much is heads-down technical work?
+
+DR. VANCE: At your level — probably 70% technical, 30% client-facing. That shifts as you develop. We don't shield data scientists from clients — we think direct contact produces better models. You'd be in workshops, requirement sessions, result presentations fairly quickly. Anything else?
+
+BRUCE: That covers my main questions.
+
+DR. VANCE: Good. On next steps — we'll consolidate feedback from today and any other touchpoints, and you can expect to hear back within a week via email. If anything comes to mind in the meantime, reach out.
+
+BRUCE: Thank you Marcus, I really enjoyed the conversation.
+
+DR. VANCE: Likewise. You've given sharp, grounded answers today. Speak soon.
+
+---
+[END OF TRANSCRIPT]

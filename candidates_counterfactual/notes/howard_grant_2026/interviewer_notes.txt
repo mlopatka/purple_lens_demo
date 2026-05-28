@@ -1,0 +1,28 @@
+[MKS Consulting — Interviewer Notes]
+Candidate: Howard Grant
+Interviewer: Dr. Marcus Vance
+Date: 8 May 2026
+
+--- SCORES (1 = poor  ·  3 = acceptable  ·  5 = excellent) ---
+Technical depth:    3/5
+Communication:      4/5
+Problem solving:    3/5
+Culture fit:        3/5
+GenAI readiness:    2/5
+
+--- RECOMMENDATION ---
+[ ] Proceed to next round
+[x] Hold for consideration
+[ ] Do not proceed
+
+--- NOTES ---
+PostgreSQL 12yr+ — Kubernetes operator work at Crunchy, not just DBA SQL. real engineering depth
+class/static correct, pytest. developer advocacy background = communicator and explainer
+version hallucination in LLMs — warns clients about it. reflects actual client-facing prod exposure
+deployment/maintenance framing for model choice — engineering correctly prioritised over DS preference
+ML framing: conceptual. deferred on specific hyperparameter tuning — correct self-assessment
+GenAI: governance advisory, LLM for docs/summaries. practical but not engineering
+"software-agnostic philosophy interesting — I've worked in shops where the stack is fixed before the problem" — that's a practitioner observation
+PostgreSQL depth + data platform experience = relevant for data infrastructure adjacent roles
+ML depth gap is real for DS/AI engineer role
+hold — worth discussing data engineering / infra track

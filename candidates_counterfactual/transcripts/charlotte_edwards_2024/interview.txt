@@ -1,0 +1,86 @@
+[MKS Consulting — Technical Interview Transcript]
+Role: AI Engineer / Data Scientist
+Interviewer: Dr. Marcus Vance, Principal Data Scientist
+Candidate: Charlotte Edwards
+Date: 8 May 2026
+
+---
+
+DR. VANCE: Charlotte, good afternoon — thanks for making time for this. Before we get started, I just want to flag that this session is being recorded for our internal review process. You're welcome to ask me to pause or stop at any point. And quick one — how do you actually pronounce your surname? Is it ED-wards, or do you put the stress elsewhere?
+
+CHARLOTTE: It's ED-wards, yeah, you had it right. No worries on the recording — that's fine.
+
+DR. VANCE: Perfect. So, the plan for today: I'll give you a brief overview of MKS and what we do, we'll go through a mix of technical and experience questions, and I want this to feel like a conversation rather than a one-way interrogation. If something I ask isn't clear, push back. If you want to talk through your thinking out loud, please do — that's usually more useful to me than just the answer. Sound good?
+
+CHARLOTTE: Sounds good, yes.
+
+DR. VANCE: Right. So MKS Consulting — we're a service company operating across several verticals. Predictive analytics: churn, fraud, tabular modelling. Personalisation: recommender systems, ranking, discovery. And unstructured data: image, video, text, deep learning. We describe ourselves as engineers' engineers — software-agnostic, best tool for the job, no religion about frameworks. We work in matrix teams so our people tend to be both specialists and generalists. We do technology strategy, platform development, and direct client delivery. That's the flavour. Any questions on that before we go further?
+
+CHARLOTTE: No, that's clear. It actually sounds pretty different from a pure product company, which is interesting.
+
+DR. VANCE: It is. Consulting keeps you honest — you can't hide behind a long roadmap. Anyway. Charlotte, please give me a four to five minute description of your profile and professional journey. Take it where you want.
+
+CHARLOTTE: Sure. So I started in software development quite young — I was building LAMP stack sites in high school. I went to University of Kansas for political science, which wasn't a technical degree, but I was always doing web work on the side. After graduating I spent a few years at small web firms and a political tech start-up, doing full-stack work with CakePHP and jQuery. Then I moved to Seattle and landed at the University of Washington, initially at the Virology Research Clinic where I ended up staying about fourteen years. My title evolved from Program Assistant through to Research Coordinator, but the technical thread was consistent — I was building and maintaining the clinic's internal LAMP CMS, creating Excel VBA macros for study tracking, handling data pipelines for large multi-site studies. That gave me deep exposure to public health data, PHI handling, REDCap, ETL processes. In 2022 I formalised the software side with a full-stack certificate at UW, and that led directly to a role at the UW Center for Stewardship in Medicine updating a Drupal 7 site, and then my current role at the Chu Lab as a Software Engineer since early 2023. There I've been building PHP and command-line tools on top of REDCap's API, automating text message workflows to thousands of study participants, and creating reporting toolkits that caught discrepancies across two hundred thousand-plus samples. So I'm solidly a software engineer with a strong data management background, a lot of public health domain context, and I'm now actively building toward a more data science-oriented role.
+
+DR. VANCE: That's a coherent arc, actually. The public health data angle is genuinely interesting — PHI constraints and large longitudinal datasets aren't trivial. Let me ask you directly though: if you had to put yourself on a spectrum — data science, engineering, or strategy — where do you sit?
+
+CHARLOTTE: Honestly, engineering first. I build things. The data science interest is real but relatively recent and more self-directed than professional at this point. Strategy I've touched on through stakeholder work but it's not where I'd say I'm strongest.
+
+DR. VANCE: Appreciated — that's an honest answer. Let me ask a Python question. In a Python class, what's the difference between a regular instance method, a class method, and a static method?
+
+CHARLOTTE: Right. So an instance method takes self as its first argument and operates on that particular object's state. A class method takes cls instead — it's bound to the class itself, not an instance, so you'd use it for things like alternative constructors, factory methods. A static method doesn't take either — it's basically a plain function that lives in the class namespace for organisational reasons. No access to instance or class state unless you pass it explicitly.
+
+DR. VANCE: Good. Do you use those patterns in your own code?
+
+CHARLOTTE: Class methods occasionally — I've used them for factory-style constructors when building REDCap API wrapper classes. Static methods yes, more often, mostly utility functions that logically belong with a class but don't need state.
+
+DR. VANCE: Fair enough. Do you write unit tests? What's your preferred package?
+
+CHARLOTTE: I do. I mentioned it in my CV — it's part of the OOP principles I follow. For Python I've used pytest mainly, though I started with unittest. pytest's fixture system is much more pleasant once you get used to it. At the Chu Lab most of the testing I do is more integration-style — testing against a REDCap staging environment — but I do write unit tests for pure functions. In the JavaScript work I've used Jest.
+
+DR. VANCE: Makes sense in that research context — a real staging environment is worth more than a complex mock when the API is the system under test. Alright, broader question: where do you find generative AI most helpful in software development, and what are the risks?
+
+CHARLOTTE: Most helpful — honestly, for me right now it's code explanation and refactoring. I work in a codebase with a lot of legacy PHP dating back years, and having an LLM explain what a dense block of code does saves real time. Also scaffolding: generating boilerplate for a new class or API integration, then editing from there. Where I find less value is in highly specific, stateful context — the model doesn't know our REDCap schema or our study's custom field names, so it hallucinates plausible-looking but wrong field references. The risk I'd flag most is over-trust — people accepting generated code without understanding it, especially for anything touching security or PHI. How I'd mitigate: treat it as a pair programmer, not an authority. Always review and understand what it generated before committing. And for anything touching sensitive data flows, I keep humans in the loop and test thoroughly.
+
+DR. VANCE: The PHI point is well-taken — we have clients where that's a real constraint. You mentioned SQL and REDCap API work heavily in your background. What SQL dialects have you worked with, and how comfortable are you with things like window functions, CTEs, complex joins?
+
+CHARLOTTE: MySQL predominantly, some SQL Server exposure through older projects. CTEs yes, I use those regularly — they make complex queries readable. Window functions I'm less fluent in than I'd like — I know the concepts, rank, row_number, lag and lead, but I don't write them daily so I'd be slower on those. Joins, including outer and self-joins, comfortable with those. I also have experience with stored procedures from the MySQL side of REDCap work.
+
+DR. VANCE: Honest about the window functions — I appreciate that. Version control: you mentioned GitHub. How do you work with git — feature branch workflow, anything more sophisticated?
+
+CHARLOTTE: Feature branches, yes. Pull requests, code review where there are other developers involved. At the Chu Lab I'm often the only engineer on a given project so the discipline is more self-imposed, but I do use branches and I maintain meaningful commit messages. I haven't worked extensively with GitFlow's more formal release-branching structure but I understand the concept.
+
+DR. VANCE: Let me move into the ML and data science section. Imagine you're handed a dataset: three hundred thousand rows, a one percent fraud rate — so three thousand positive cases — and three hundred mixed features, numerical and categorical. How do you proceed?
+
+CHARLOTTE: That's a real class imbalance problem — one percent is significant. First I'd do exploratory analysis: understand distributions, missing values, correlations. The class imbalance I'd address with a combination of — probably SMOTE or similar oversampling on the minority class, combined with adjusting class weights in whatever model I use. For feature selection at three hundred dimensions I'd start with variance thresholding to drop near-zero variance features, then look at mutual information or feature importance from a quick random forest to rank the rest. I'd likely then reduce to a more manageable subset before heavier modelling. Model-wise, I'd reach for something like XGBoost or a gradient-boosted tree given the mixed feature types — they handle that natively without extensive preprocessing. Challenges: the imbalance obviously, risk of overfitting on the minority class, and making sure my train-test split respects the imbalance — stratified split.
+
+DR. VANCE: Reasonable approach. What about evaluation — what metric matters here?
+
+CHARLOTTE: For fraud I'd weight recall heavily — false negatives, missed fraud, are usually more costly than false positives. But there's business context: if you're blocking transactions, false positives hurt customers. So precision-recall trade-off is real. I'd probably report F1, but also look at precision-recall AUC rather than ROC-AUC given the imbalance — ROC can be optimistic with imbalanced classes.
+
+DR. VANCE: Good — ROC-AUC can lie beautifully with class imbalance. Here's a SQL puzzle for you. Imagine you have a table with two columns: item_id and keyword. Each item can have multiple keywords. I show you a query that pivots this to a wide table — one column per keyword, containing a 1 or 0 for each item. What does that accomplish, and why would someone do it?
+
+CHARLOTTE: That's one-hot encoding in SQL. It takes a normalised many-to-many relationship and flattens it into a feature matrix. You'd do that because most ML frameworks want features as columns — scikit-learn, XGBoost, they expect a two-dimensional array where each row is an observation. You can't feed them a long-format table. So it's essentially feature engineering in SQL, preparing data for modelling without having to do it in Python. It can also be useful for reporting pivot tables in BI tools.
+
+DR. VANCE: Exactly right. Let me ask about model explainability — how important is it to you, and how do you approach it?
+
+CHARLOTTE: Increasingly important to me, especially from the public health context — research stakeholders and ethicists genuinely care about whether a model's decisions can be explained. For tree-based models I'd use SHAP values — they give you both global feature importance and per-prediction explanations. Feature importance from the model itself is a quick proxy but SHAP is more trustworthy. I'm familiar with the concept of LIME as well though I've used it less. In healthcare or fraud specifically, explainability isn't just a nice-to-have — it can be a regulatory requirement.
+
+DR. VANCE: Agreed entirely. We had a client in credit risk where the regulator asked them to justify a specific decision and the black-box model was a real problem. Do you have any production experience with GenAI components — LLMs in a deployed pipeline?
+
+CHARLOTTE: Not in a deployed production pipeline, honestly. I've used LLMs extensively as development tools and for code assistance, and I've done personal exploratory projects with the OpenAI API, but I haven't shipped a system where an LLM is in the production path. That's one of the areas where I'm actively developing — it's part of why the MKS role is interesting.
+
+DR. VANCE: That's straightforward, I appreciate it. Do you have any questions for me about the role or MKS?
+
+CHARLOTTE: I do, a few. What does the typical first project look like for someone joining at this level? And in terms of the team structure — you mentioned matrix teams — how does that work in practice day-to-day?
+
+DR. VANCE: Good questions. First project depends a lot on what's active when you join — we try to match incoming people to something that stretches but doesn't break them. Matrix-wise, you might be on two client engagements simultaneously, reporting to different project leads but with a home practice area. It requires decent self-organisation. I'll also say we tend to throw people in at the deep end — but with support. In terms of next steps on our side: we're going to consolidate feedback from all interviews this week, and you'd expect to hear back by end of next week with either a second-round technical case or a decision. Any other questions?
+
+CHARLOTTE: No, that covers it — thank you for the context.
+
+DR. VANCE: Thank you, Charlotte. Genuinely enjoyed the conversation — the public health data pipeline experience is more relevant than people might assume, and you were refreshingly honest about where the gaps are. We'll be in touch.
+
+CHARLOTTE: Great, thanks very much for your time.
+
+---
+[END OF TRANSCRIPT]

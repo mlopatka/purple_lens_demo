@@ -1,0 +1,28 @@
+[MKS Consulting — Interviewer Notes]
+Candidate: Harper Garcia
+Interviewer: Dr. Marcus Vance
+Date: 8 May 2026
+
+--- SCORES (1 = poor  ·  3 = acceptable  ·  5 = excellent) ---
+Technical depth:    3/5
+Communication:      3/5
+Problem solving:    3/5
+Culture fit:        3/5
+GenAI readiness:    2/5
+
+--- RECOMMENDATION ---
+[ ] Proceed to next round
+[x] Hold for consideration
+[ ] Do not proceed
+
+--- NOTES ---
+CS degree (Mexico, ITMORELIA), Crescent Bank systems analyst — SQL stored procedures, execution plans, Azure DevOps
+class/static correct. .NET/C# primary, Python secondary — honest about it
+banking data governance: no sensitive data to external AI tools, verify output against expected results — right instincts for regulated env
+class weighting over SMOTE as default — correct. recall > precision for fraud in banking — correct and justified
+GitFlow + Azure DevOps sprint cadence — solid engineering discipline
+ML framing reasonable at concepts level. XGBoost + gradient boosting as go-to — right direction
+recall > precision for fraud, justified with operational cost of missed events — shows business sense
+no prod GenAI — consistent with banking regulatory environment, noted that explicitly
+eng foundations solid, DS developing. international background, clear communicator
+hold — discuss development path in a second conversation

@@ -1,0 +1,88 @@
+[MKS Consulting — Technical Interview Transcript]
+Role: AI Engineer / Data Scientist
+Interviewer: Dr. Marcus Vance, Principal Data Scientist
+Candidate: Howard Grant
+Date: 8 May 2026
+
+---
+
+DR. VANCE: Good morning, Howard. Thanks for making time. Before we dive in, I should mention that this session is being recorded for internal review — are you comfortable with that?
+
+HOWARD: Yes, completely fine.
+
+DR. VANCE: Great. And let me just confirm — it's Howard Grant, straightforward pronunciation?
+
+HOWARD: Yep, Grant, just like it looks.
+
+DR. VANCE: Perfect. I'm Marcus Vance, Principal Data Scientist at MKS Consulting. Today we'll work through your background, a few technical areas, and leave time for your questions at the end. The tone is conversational — I'm genuinely trying to understand how you think rather than testing memorised answers. Sound good?
+
+HOWARD: Absolutely, that suits me well.
+
+DR. VANCE: Let me give you a quick overview of MKS so we're aligned on context. We're a consulting firm working across three main practice areas: predictive analytics — churn, fraud, tabular data; personalisation — recommender systems and ranking; and unstructured data — text, image, video, deep learning. We're deliberately software-agnostic, matrix-structured, and we blend deep specialists with generalists. We do everything from technology strategy through to hands-on platform development. A fairly wide mandate.
+
+HOWARD: That's interesting — the software-agnostic philosophy especially. I've worked in a few environments where tool lock-in was a real problem.
+
+DR. VANCE: It tends to be, yes. Alright — could you give me a four-to-five minute description of your profile and professional journey? Where you've come from and what's drawn you to this kind of work?
+
+HOWARD: Sure. I'd describe myself as a generalist technologist with a deep specialism in PostgreSQL and developer relations. My background is essentially twelve-plus years across software engineering, DevOps, community management, technical writing, and advocacy. I started doing front-end development and website work for the PostgreSQL community back in 2012 — conference websites, the main community website — and from there I moved into a proper engineering role at Crunchy Data, where I was a senior software engineer for five years, working on things like the PostgreSQL Operator and container infrastructure. After that I moved more explicitly into evangelism and advocacy — Cloud Evangelist at EnterpriseDB on their CTO team, then Product Marketing at Control Plane, and now I run my own consulting operation called Talk to Me About Tech, and I also teach on LinkedIn Learning — I have courses on PostgreSQL and ETL. I'm very comfortable across the stack, I do code review, I've done security certifications, and I have a lot of experience helping technical people understand and adopt technology. I'd say my sweet spot is at the intersection of deep technical knowledge and communication.
+
+DR. VANCE: Thank you. That's a rich background. It's quite clearly centred on PostgreSQL and developer advocacy — which makes me want to ask directly: when you look at this AI Engineer and Data Scientist role, where do you see the natural fit with your experience? What's drawing you specifically here?
+
+HOWARD: That's fair to ask directly. I think the fit is in a few places — I have genuine engineering depth, I understand data systems deeply from the database side, and increasingly my clients are asking about AI integration with their data infrastructure. I've been upskilling in ML concepts and I'm genuinely interested in the application layer. I recognise I'm not a trained data scientist, but I think I bring engineering rigour and the ability to translate complex technical concepts across teams.
+
+DR. VANCE: Right. I appreciate the candour. Let me try to understand the technical depth more specifically. On the programming side — how would you characterise your Python experience, and can you explain the difference between a class method and a static method?
+
+HOWARD: Python is in my toolkit — I've used it for scripting, automation, and I use it in some of my LinkedIn Learning content. On the class versus static method question — a static method is essentially a regular function scoped inside a class, defined with @staticmethod, it has no access to instance or class state. A class method uses @classmethod and receives the class object as its first argument — cls — which means it can interact with class-level state and is often used for alternative constructors. You'd reach for a static method when the logic is logically grouped with the class but doesn't need to touch any state. You'd use a class method when you need to know the class itself — useful in inheritance scenarios.
+
+DR. VANCE: Good. Do you write unit tests? What's your approach and preferred framework in Python?
+
+HOWARD: I do write tests — my engineering background means I take testing seriously. I've mostly used pytest in Python, which I prefer to unittest for its readability and the fixture system. I do code reviews professionally so I pay attention to test coverage in other people's code too.
+
+DR. VANCE: Fair enough. On GenAI in software development — you're advising clients on technology, you're creating content. Where do you see GenAI being genuinely useful, and what are the risks you advise clients on?
+
+HOWARD: I talk about this a lot with clients. Genuinely useful: code completion, documentation generation, test generation, summarising large codebases. Where I see real risk — and I'm pretty direct with clients about this — is the hallucination problem, particularly with APIs and library versions. I've seen generated code that confidently uses functions that don't exist or that were deprecated two versions ago. For data work specifically, there's a risk of leaking sensitive data into hosted model APIs if you're not careful about your data governance. And there's an organisational risk around skills atrophy — teams that outsource too much stop understanding their own systems.
+
+DR. VANCE: That's well-reasoned. The version hallucination problem is something that bites people regularly. Let me dig into your technical background more specifically. Your engineering time at Crunchy Data — what kind of actual code were you writing? Can you give me a concrete example of something non-trivial you built?
+
+HOWARD: So a lot of my work was around Kubernetes operator patterns for managing PostgreSQL clusters — the Crunchy Data PostgreSQL Operator is a fairly complex system. I worked on configuration management, high availability components, and monitoring integration with Prometheus and Grafana. The database-side work involved replication configuration, backup automation, that sort of thing. Front-end work was React and TypeScript. It was full-stack in a DevOps-heavy context rather than traditional application development.
+
+DR. VANCE: Okay. Let me take you into an ML scenario. If I handed you a fraud detection dataset — 300,000 rows, 1% fraud, 300 mixed features — how would you approach building a model? What are the immediate challenges?
+
+HOWARD: I'd approach it by starting with the data — understanding distributions, missing values, correlations. The class imbalance is a significant issue immediately — standard accuracy metrics are useless. I'd look at resampling approaches or using class weights in the model. For feature space at 300 dimensions, some form of feature selection or dimensionality reduction would be important — I'd want to reduce noise before modelling. For the model itself, I'd probably start with something gradient boosted — XGBoost or LightGBM — as a solid baseline on tabular data. I'm less confident about the fine detail of hyperparameter tuning than I would be about the overall pipeline structure.
+
+DR. VANCE: That's honest and reasonably well-framed. The class imbalance flag is the right instinct. On the SQL question — imagine a table in long format with product IDs and keyword tags, one row per tag. Someone writes a pivot query that produces a wide table with one binary column per keyword. What's the purpose of that transformation?
+
+HOWARD: It's one-hot encoding in SQL — transforming a normalised relational structure into a flat feature matrix. The purpose is usually to prepare data for downstream analytics or ML modelling where you need a single row per entity with all features as columns. It trades storage efficiency for analytical convenience.
+
+DR. VANCE: Exactly. On evaluation metrics — a stakeholder wants high precision and high recall simultaneously. How do you manage that conversation?
+
+HOWARD: I'd frame it as a trade-off conversation first — explain that the threshold determines where you sit on that curve. Then I'd bring it back to the cost of errors in their specific context. If missing fraud is catastrophically expensive, you bias toward recall. If falsely flagging legitimate customers destroys experience and trust, you weight precision more. F1 or F-beta can formalise that weighting. I've had similar conversations in product contexts about what false positives cost a business in support load.
+
+DR. VANCE: That product framing is actually quite useful — it's the same logic. On model architecture for binary classification — random forest versus XGBoost — what would you focus on when tuning and how does the difficulty compare?
+
+HOWARD: My understanding is that random forests are relatively forgiving — more trees generally help and the key levers are tree depth and feature subsampling. XGBoost is more powerful but the learning rate and number of estimators interact closely, and the regularisation parameters add more to tune. I'd say XGBoost gives you more potential ceiling but a harder tuning surface. I'd be transparent that my practical tuning experience here is limited relative to my database and infrastructure work.
+
+DR. VANCE: That's a reasonable characterisation. On explainability — how important is it and how do you approach it?
+
+HOWARD: Very important, particularly in high-stakes decisions. I've done enough work with enterprise clients to know that a model a business can't explain is a liability in regulated environments. SHAP values seem to be the standard for feature-level explanation on individual predictions. I'd also look at partial dependence plots for understanding feature effects globally. The ability to explain a model outcome is often as important as model performance in enterprise contexts.
+
+DR. VANCE: I agree. Now, on the GenAI production side — walk me through a project, even from your consulting work, where you've been involved with GenAI components. How did you approach the risk?
+
+HOWARD: In my Talk to Me About Tech consultancy, I've been helping clients integrate LLMs into documentation and developer tooling pipelines — generating first drafts, summarising changelogs, that sort of thing. The risk management I've been emphasising is: keep humans in the review loop, validate outputs before they go anywhere external, and be very careful about what data you send to hosted APIs — we set up output review checkpoints and used private deployment options where clients had sensitive documentation. I've also advised on prompt injection risks in automated pipelines. It's more practical governance than sophisticated ML engineering, I'll admit.
+
+DR. VANCE: That's a fair characterisation and an honest one. Practical governance in that space is genuinely undervalued. Alright — we're coming to the end of the formal portion. Do you have questions for me?
+
+HOWARD: I do. I'd be curious to know — where does someone with my profile fit most naturally within MKS? I'm clearly not a trained ML scientist but I do have technical depth. Is there a role that works at the engineering and advisory boundary?
+
+DR. VANCE: That's a good and self-aware question. We do have roles that sit more on the technical strategy and platform side — clients sometimes need someone who can translate between their data infrastructure and what the data scientists need. That said, the AI Engineer and DS title does have a core expectation of ML modelling competence that I'd be honest requires more depth than you've demonstrated today. There may be adjacent fit worth exploring. What else?
+
+HOWARD: What does MKS look for in terms of growth from a role like this — what does the path look like over two or three years?
+
+DR. VANCE: Typically you'd move from contributing to workstreams toward leading them, and then toward client relationship ownership. We have people who came from engineering backgrounds and grew into principal roles on the ML engineering side rather than the pure science side. Okay — on next steps. We'll review everything from today and be back to you within roughly a week via email. If you have any follow-up questions, don't hesitate to reach out.
+
+HOWARD: Brilliant, thanks Marcus. Really appreciated the conversation.
+
+DR. VANCE: Thank you, Howard. Good luck with the consultancy in the meantime.
+
+---
+[END OF TRANSCRIPT]

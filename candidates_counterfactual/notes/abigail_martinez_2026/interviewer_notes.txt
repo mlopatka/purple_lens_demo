@@ -1,0 +1,28 @@
+[MKS Consulting — Interviewer Notes]
+Candidate: Abigail Martinez
+Interviewer: Dr. Marcus Vance
+Date: 8 May 2026
+
+--- SCORES (1 = poor  ·  3 = acceptable  ·  5 = excellent) ---
+Technical depth:    4/5
+Communication:      4/5
+Problem solving:    4/5
+Culture fit:        4/5
+GenAI readiness:    2/5
+
+--- RECOMMENDATION ---
+[x] Proceed to next round
+[ ] Hold for consideration
+[ ] Do not proceed
+
+--- NOTES ---
+15yr Django/Python at scale - millions/day email delivery, 100+ site multitenancy. not theoretical
+N+1 middleware she built at Fadner herself - someone who's been in prod, not a textbook reader
+LightGBM vs XGBoost histogram speedup — got it unprompted. green flag
+SMOTE distortion concern + class weighting as default — knows the failure mode, not just the vocabulary
+PR-AUC over ROC for imbalanced — yes. tiered fraud system (block/review/pass) — operational instinct
+OHE in SQL then volunteered hashing/embeddings for cardinality — not asked, she offered it
+clear-eyed about her own profile: engineer not a DS. appreciated the Spanish pronunciation note — she's particular about precision
+GenAI gap acknowledged cleanly. no prod LLM pipeline. honest about why she's here
+no PhD, no fancy ML pedigree. but: data platform depth is real and uncommon
+eng hire not DS. predictive analytics + platform track. worth seeing in round 2

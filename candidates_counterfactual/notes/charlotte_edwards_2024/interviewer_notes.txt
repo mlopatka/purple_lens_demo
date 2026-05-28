@@ -1,0 +1,28 @@
+[MKS Consulting — Interviewer Notes]
+Candidate: Charlotte Edwards
+Interviewer: Dr. Marcus Vance
+Date: 8 May 2026
+
+--- SCORES (1 = poor  ·  3 = acceptable  ·  5 = excellent) ---
+Technical depth:    3/5
+Communication:      4/5
+Problem solving:    3/5
+Culture fit:        4/5
+GenAI readiness:    2/5
+
+--- RECOMMENDATION ---
+[x] Proceed to next round
+[ ] Hold for consideration
+[ ] Do not proceed
+
+--- NOTES ---
+software engineer. 14yr UW research context — PHI handling, multi-site longitudinal data. this is real data pipeline work
+class/static nailed cleanly. REDCap factory wrapper usage — actually uses the patterns, doesn't just cite them
+pytest against staging environments — right call when API is the system under test. not a mock fetishist
+window function gap acknowledged honestly. I trust the rest of what she said more because of that
+stratified split for imbalanced classes, variance threshold + mutual info for feature selection — solid pipeline thinking
+PR-AUC over ROC for imbalanced — yes. SHAP + research ethicist framing from public health — unusual and apt
+OHE correct + BI pivot table connection — bridges worlds cleanly
+no prod GenAI, OpenAI API personal only. honest about it, frames it as why she's here
+no deep DS modelling theory. but the engineering discipline and testing culture are there
+move forward. next panel stress-test the modelling theory specifically

@@ -1,0 +1,26 @@
+[MKS Consulting — Interviewer Notes]
+Candidate: Roger Hamilton
+Interviewer: Dr. Marcus Vance
+Date: 8 May 2026
+
+--- SCORES (1 = poor  ·  3 = acceptable  ·  5 = excellent) ---
+Technical depth:    3/5
+Communication:      3/5
+Problem solving:    3/5
+Culture fit:        3/5
+GenAI readiness:    2/5
+
+--- RECOMMENDATION ---
+[ ] Proceed to next round
+[ ] Hold for consideration
+[x] Do not proceed
+
+--- NOTES ---
+BTech AI & DS, CGPA 9.05. graduation 2027 — two years out. not a hire now.
+Azure intern, satellite anomaly detection with RF — active project portfolio for a 3rd year student
+class/static clean. PR-AUC over accuracy for fraud — right. temporal ordering missed.
+self-critique on RF vs Isolation Forest for unlabelled anomaly detection — that's the right reflection post-project
+"no strong testing habit yet" — honest. SHAP used in his own project, not just read about. more than most students
+honest about no prod GenAI. consistent self-assessment throughout
+encourage to apply again post-graduation. intern track worth checking with team
+do not proceed now
