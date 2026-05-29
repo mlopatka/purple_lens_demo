@@ -182,10 +182,6 @@ The blended score combines three sources. Any absent source has its weight redis
 | Interview transcript | 30 % |
 | Interviewer notes | 25 % |
 
-### Holistic suitability score (step 11)
-
-Pre-generated holistic assessments in `candidates/summary/` provide a `suitability_score` (0–1) based on qualitative review of the full candidate record: CV, transcript, interviewer notes, and inferred performance signals. These are static artifacts and are not recalculated on each run.
-
 ---
 
 ## Troubleshooting
@@ -198,6 +194,3 @@ Run the notebook from the `purple_lens_demo/` directory.
 
 **LLM steps produce rule-based output**
 The `OPENAI_API_KEY` environment variable is not set. Set it before launching Jupyter or paste it into Cell 0.
-
-**NLTK resource errors in step 10**
-Run `python -m nltk.downloader averaged_perceptron_tagger_eng punkt_tab` once while connected to the internet.
