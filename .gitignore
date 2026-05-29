@@ -19,3 +19,4 @@ candidates_counterfactual/cv/
 
 # Name mapping reveals the anonymization scheme
 candidates/name_mapping.json
+.DS_Store
