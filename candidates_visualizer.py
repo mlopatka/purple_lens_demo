@@ -211,10 +211,10 @@ def plot_score_histogram_by_group(
     for i, (label, colour, mu, sigma) in enumerate(gaussian_params):
         ax.annotate(
             f"{label}:  μ={mu:.2f}  σ={sigma:.2f}",
-            xy=(0.98, 0.97 - i * 0.09),
+            xy=(0.98, 0.97 - i * 0.18),
             xycoords="axes fraction",
             ha="right", va="top",
-            fontsize=9,
+            fontsize=18,
             color=colour,
             fontweight="bold",
             bbox=dict(boxstyle="round,pad=0.2", fc="white", ec="none", alpha=0.6),
@@ -222,12 +222,13 @@ def plot_score_histogram_by_group(
 
     # ── 5. Cosmetics ─────────────────────────────────────────────────────────
     ax.set_xlim(x_range)
-    ax.set_xlabel(xlabel, fontsize=12)
-    ax.set_ylabel("Density (normalised)", fontsize=12)
-    ax.set_title(title, fontsize=14, fontweight="bold")
+    ax.set_xlabel(xlabel, fontsize=24)
+    ax.set_ylabel("Density (normalised)", fontsize=24)
+    ax.set_title(title, fontsize=28, fontweight="bold")
     ax.spines[["top", "right"]].set_visible(False)
     ax.yaxis.grid(True, linestyle="--", alpha=0.4)
     ax.set_axisbelow(True)
+    ax.tick_params(labelsize=20)
 
     # Legend: histogram patches + a note about the curve
     handles, labels_leg = ax.get_legend_handles_labels()
@@ -235,13 +236,13 @@ def plot_score_histogram_by_group(
         facecolor="none", edgecolor="grey", linestyle="-",
         linewidth=1.5, label="Gaussian fit (loose)"
     )
-    ax.legend(handles=handles + [curve_patch], fontsize=10, framealpha=0.8)
+    ax.legend(handles=handles + [curve_patch], fontsize=20, framealpha=0.8)
 
     if skipped:
         ax.annotate(
             f"({skipped} candidate(s) with missing scores excluded)",
             xy=(0.99, 0.01), xycoords="axes fraction",
-            ha="right", va="bottom", fontsize=8, color="grey",
+            ha="right", va="bottom", fontsize=16, color="grey",
         )
 
     plt.tight_layout()
