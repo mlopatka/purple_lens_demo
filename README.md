@@ -215,18 +215,16 @@ Pre-generated assessments in `candidates/summary/` and `candidates_counterfactua
 
 ---
 
-## Known cleanup items
+## Available helpers (not wired into current cells)
 
-The setup cell imports several functions that are not called anywhere in the current notebook. They are available for manual use but are not part of the active analysis:
+The setup cell imports several functions that are not called in the current notebook analysis flow. They remain in `pipeline_helpers.py` and are available for manual use:
 
-| Import | Note |
-|--------|------|
-| `anonymize_pronouns_for_candidates` | Unused — pronoun anonymisation not wired into current cells |
-| `anonymize_names_for_candidates` | Unused — name anonymisation not wired into current cells |
-| `load_name_dictionary` | Unused — required only if name anonymisation is re-enabled |
-| `plot_adjective_histogram` | Unused — evaluator language now uses a local notebook implementation |
-| `plot_score_histogram` | Unused — score plots use `plot_score_histogram_by_group` |
-| `plot_evaluator_adjectives_by_group` | Unused — replaced by local `_count_adj` / `_render_adj_panel` |
+| Import | Purpose |
+|--------|---------|
+| `anonymize_pronouns_for_candidates` | Replaces gendered pronouns with neutral equivalents across all text fields |
+| `anonymize_names_for_candidates` | Replaces listed names using `data/name_dict.json` |
+| `load_name_dictionary` | Loads `name_dict.json`; required before calling `anonymize_names_for_candidates` |
+| `extract_adjectives` | Returns adjective tokens from a text string (used by the evaluator language cell) |
 
 ---
 
