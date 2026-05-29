@@ -228,6 +228,17 @@ The setup cell imports several functions that are not called in the current note
 
 ---
 
+## Credits
+
+This repository is an implementation of the study originally designed and published by:
+
+**Benazir Abigail de la Rosa Munoz, Natalia Usme, Alexandra Gonzalez, Ulises Valdez, and Sergio Ferro**  
+{benazir_de_la_rosa,natalia_usme,alexandra_gonzalez,ulises_valdez,sergio_ferro}@epam.com
+
+📄 [Artificial Intelligence – COMIA 2025; 17th Mexican Congress, Mexico City, Mexico, May 12–16, 2025, Proceedings, Part I](https://link.springer.com/book/10.1007/978-3-031-97907-1)
+
+---
+
 ## Troubleshooting
 
 **`No CV files found`**  
